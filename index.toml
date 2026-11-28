@@ -13681,12 +13681,12 @@ metafile = true
 
 [[files]]
 file = "mods/gaby-battleui-0-8-0.pw.toml"
-hash = "51f1aba772c22de3b0424cdf6b028dcb828ad9153431765c6e476e9318d6621e"
+hash = "a8567e7278586dccab08774d3e1575732f01ba9eec254bbe41d0de7a7d0c1bf3"
 metafile = true
 
 [[files]]
 file = "mods/gaby-core-0-8-0.pw.toml"
-hash = "5c3c5ce6f9052a815bfd05504af429ba287a6275d0357b0b8d8988f9062d2806"
+hash = "2a2a18d337ff40651b32994afb22f0664da4fbe138c9b7c4e30b60644a1872e2"
 metafile = true
 
 [[files]]
@@ -13706,7 +13706,7 @@ metafile = true
 
 [[files]]
 file = "mods/grandteleport-neoforge-1-21-1-neoforge-1-0-1.pw.toml"
-hash = "44f7698940d1b8e69ce93c5f415cca168ee5333c7b8dcc639d721b106216b001"
+hash = "27582ef5694d75e0740618b2a9237846df5c961134a2498fb47db1c6b53ceef3"
 metafile = true
 
 [[files]]
