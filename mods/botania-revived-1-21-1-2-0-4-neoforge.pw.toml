@@ -1,0 +1,8 @@
+name = "Botania-Revived-1.21.1-2.0.4-NeoForge"
+filename = "Botania-Revived-1.21.1-2.0.4-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9695/259/Botania-Revived-1.21.1-2.0.4-NeoForge.jar"
+hash-format = "sha1"
+hash = "00ebd14c970335dc695c06631cbd299dff12a60c"
