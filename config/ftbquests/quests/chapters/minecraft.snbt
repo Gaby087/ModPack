@@ -1576,7 +1576,7 @@
   {
    "id": "7F920E274F38910E",
    "x": 15.0,
-   "y": 20.1,
+   "y": 21.0,
    "icon": {
     "id": "minecraft:map",
     "count": 1
@@ -1602,9 +1602,193 @@
    "dependencies": []
   },
   {
+   "id": "22D012C934AA9BF5",
+   "x": 16.5,
+   "y": 1.2,
+   "icon": {
+    "id": "envelope:mailbox",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "envelope:adventure/overworld_wide_web",
+     "criterion": "",
+     "id": "42B3D5670CCDCC90"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "150B8E30CE5431E8",
+     "type": "command",
+     "command": "/gaby book pay {p} 22D012C934AA9BF5",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "7F920E274F38910E"
+   ],
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "1821D49E5704A08F",
+   "x": 18.0,
+   "y": 0.0,
+   "icon": {
+    "id": "envelope:tattered_letter",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "envelope:adventure/foxtile_environment",
+     "criterion": "",
+     "id": "1B5D6024ECF2130E"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "34998CAD1B183CCC",
+     "type": "command",
+     "command": "/gaby book pay {p} 1821D49E5704A08F",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "22D012C934AA9BF5"
+   ]
+  },
+  {
+   "id": "7C6190B6CDEF0D10",
+   "x": 18.0,
+   "y": 1.2,
+   "icon": {
+    "id": "minecraft:spider_eye",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "envelope:adventure/pigeons_and_bats",
+     "criterion": "",
+     "id": "2230361653056224"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "70084382F614A277",
+     "type": "command",
+     "command": "/gaby book pay {p} 7C6190B6CDEF0D10",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "22D012C934AA9BF5"
+   ]
+  },
+  {
+   "id": "2B37B1D79E7E216C",
+   "x": 18.0,
+   "y": 2.4,
+   "icon": {
+    "id": "envelope:sealed_package",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "envelope:adventure/what_is_my_purpose",
+     "criterion": "",
+     "id": "6646CF897E20C741"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7BC9C54D6B7F9ADE",
+     "type": "command",
+     "command": "/gaby book pay {p} 2B37B1D79E7E216C",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "22D012C934AA9BF5"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "79860E21E4A42DF5",
+   "x": 16.5,
+   "y": 32.4,
+   "icon": {
+    "id": "envelope:paper_box",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "envelope:adventure/soft_landing",
+     "criterion": "",
+     "id": "2AFD0B8FB86EEC3E"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5804018559AB203D",
+     "type": "command",
+     "command": "/gaby book pay {p} 79860E21E4A42DF5",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "7F920E274F38910E"
+   ],
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "6DA21C42D115AD70",
+   "x": 16.5,
+   "y": 33.6,
+   "icon": {
+    "id": "minecraft:weathered_chiseled_copper",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "envelope:adventure/system_failure",
+     "criterion": "",
+     "id": "4E9F3EDC29CD4974"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6CE611A66F900A52",
+     "type": "command",
+     "command": "/gaby book pay {p} 6DA21C42D115AD70",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "7F920E274F38910E"
+   ],
+   "hide_dependency_lines": true
+  },
+  {
    "id": "5325F963CA920F8A",
    "x": 16.5,
-   "y": 28.8,
+   "y": 34.8,
    "icon": {
     "id": "minecraft:sculk_sensor",
     "count": 1
@@ -1635,7 +1819,7 @@
   {
    "id": "4BC06DFF10337C9C",
    "x": 16.5,
-   "y": 30.0,
+   "y": 36.0,
    "icon": {
     "id": "minecraft:armadillo_scute",
     "count": 1
@@ -1666,7 +1850,7 @@
   {
    "id": "4207D1C4FC1F237E",
    "x": 16.5,
-   "y": 31.2,
+   "y": 37.2,
    "icon": {
     "id": "minecraft:crafter",
     "count": 1
@@ -1697,7 +1881,7 @@
   {
    "id": "3A64D656E58DBA43",
    "x": 16.5,
-   "y": 32.4,
+   "y": 38.4,
    "icon": {
     "id": "minecraft:water_bucket",
     "count": 1
@@ -1728,7 +1912,7 @@
   {
    "id": "75C598DDFD3A0CA8",
    "x": 16.5,
-   "y": 33.6,
+   "y": 39.6,
    "icon": {
     "id": "minecraft:honey_block",
     "count": 1
@@ -1759,7 +1943,7 @@
   {
    "id": "64E4A6531668FCBF",
    "x": 16.5,
-   "y": 3.0,
+   "y": 6.6,
    "icon": {
     "id": "minecraft:iron_sword",
     "count": 1
@@ -1790,7 +1974,7 @@
   {
    "id": "5C8782E5706E57B4",
    "x": 18.0,
-   "y": 0.0,
+   "y": 3.6,
    "icon": {
     "id": "minecraft:diamond_sword",
     "count": 1
@@ -1822,7 +2006,7 @@
   {
    "id": "68997030D97AEF42",
    "x": 18.0,
-   "y": 1.2,
+   "y": 4.8,
    "icon": {
     "id": "minecraft:sculk_catalyst",
     "count": 1
@@ -1854,7 +2038,7 @@
   {
    "id": "13129081123EBD81",
    "x": 18.0,
-   "y": 3.0,
+   "y": 6.6,
    "icon": {
     "id": "minecraft:bow",
     "count": 1
@@ -1884,7 +2068,7 @@
   {
    "id": "2BF7C054137BD310",
    "x": 19.5,
-   "y": 2.4,
+   "y": 6.0,
    "icon": {
     "id": "minecraft:target",
     "count": 1
@@ -1916,7 +2100,7 @@
   {
    "id": "342A676F0FEEEAEB",
    "x": 19.5,
-   "y": 3.6,
+   "y": 7.2,
    "icon": {
     "id": "minecraft:arrow",
     "count": 1
@@ -1948,7 +2132,7 @@
   {
    "id": "7FB0BDF2DEEE96EC",
    "x": 18.0,
-   "y": 4.8,
+   "y": 8.4,
    "icon": {
     "id": "minecraft:trident",
     "count": 1
@@ -1978,7 +2162,7 @@
   {
    "id": "630F4811E1F9C0DC",
    "x": 19.5,
-   "y": 4.8,
+   "y": 8.4,
    "icon": {
     "id": "minecraft:trident",
     "count": 1
@@ -2008,7 +2192,7 @@
   {
    "id": "5C1FF57D2114C6B9",
    "x": 18.0,
-   "y": 6.0,
+   "y": 9.6,
    "icon": {
     "id": "minecraft:totem_of_undying",
     "count": 1
@@ -2040,7 +2224,7 @@
   {
    "id": "43F275A39AE90F05",
    "x": 16.5,
-   "y": 34.8,
+   "y": 40.8,
    "icon": {
     "id": "minecraft:lightning_rod",
     "count": 1
@@ -2071,7 +2255,7 @@
   {
    "id": "41C71B0ADB56EE5B",
    "x": 16.5,
-   "y": 9.6,
+   "y": 13.2,
    "icon": {
     "id": "minecraft:chiseled_tuff",
     "count": 1
@@ -2096,13 +2280,12 @@
    ],
    "dependencies": [
     "7F920E274F38910E"
-   ],
-   "hide_dependency_lines": true
+   ]
   },
   {
    "id": "449DEFEFA34F619F",
    "x": 18.0,
-   "y": 7.2,
+   "y": 10.8,
    "icon": {
     "id": "minecraft:wind_charge",
     "count": 1
@@ -2134,7 +2317,7 @@
   {
    "id": "2B9E7DE105F62A40",
    "x": 18.0,
-   "y": 8.4,
+   "y": 12.0,
    "icon": {
     "id": "minecraft:copper_bulb",
     "count": 1
@@ -2164,7 +2347,7 @@
   {
    "id": "13EE272F4B1960BB",
    "x": 18.0,
-   "y": 9.6,
+   "y": 13.2,
    "icon": {
     "id": "minecraft:mace",
     "count": 1
@@ -2196,7 +2379,7 @@
   {
    "id": "5FA25BC3BC59FA3E",
    "x": 18.0,
-   "y": 10.8,
+   "y": 14.4,
    "icon": {
     "id": "minecraft:trial_key",
     "count": 1
@@ -2226,7 +2409,7 @@
   {
    "id": "3E5008C4422812A4",
    "x": 19.5,
-   "y": 10.8,
+   "y": 14.4,
    "icon": {
     "id": "minecraft:ominous_trial_key",
     "count": 1
@@ -2258,7 +2441,7 @@
   {
    "id": "1DDA331E1EA4D0C8",
    "x": 18.0,
-   "y": 12.0,
+   "y": 15.6,
    "icon": {
     "id": "minecraft:wind_charge",
     "count": 1
@@ -2288,7 +2471,7 @@
   {
    "id": "7754A7531630909D",
    "x": 16.5,
-   "y": 14.399999999999999,
+   "y": 18.0,
    "icon": {
     "id": "minecraft:crossbow",
     "count": 1
@@ -2318,7 +2501,7 @@
   {
    "id": "204BFFBBF1EA3F56",
    "x": 18.0,
-   "y": 13.2,
+   "y": 16.8,
    "icon": {
     "id": "minecraft:crossbow",
     "count": 1
@@ -2351,7 +2534,7 @@
   {
    "id": "76171EFFF7E33E43",
    "x": 18.0,
-   "y": 14.4,
+   "y": 18.0,
    "icon": {
     "id": "minecraft:crossbow",
     "count": 1
@@ -2383,7 +2566,7 @@
   {
    "id": "6AB8292FC19DD3B4",
    "x": 18.0,
-   "y": 15.6,
+   "y": 19.2,
    "icon": {
     "id": "minecraft:crossbow",
     "count": 1
@@ -2412,8 +2595,8 @@
   },
   {
    "id": "274BA33D13AD2A9D",
-   "x": 16.5,
-   "y": 36.0,
+   "x": 18.0,
+   "y": 32.4,
    "icon": {
     "id": "minecraft:chiseled_bookshelf",
     "count": 1
@@ -2444,7 +2627,7 @@
   {
    "id": "153AC9C947D5D16D",
    "x": 16.5,
-   "y": 16.8,
+   "y": 20.4,
    "icon": {
     "id": "minecraft:brush",
     "count": 1
@@ -2474,7 +2657,7 @@
   {
    "id": "3E9C5EE415282A7D",
    "x": 18.0,
-   "y": 16.8,
+   "y": 20.4,
    "icon": {
     "id": "minecraft:decorated_pot",
     "count": 1
@@ -2504,7 +2687,7 @@
   {
    "id": "7F2272DE59ACB0E4",
    "x": 16.5,
-   "y": 19.2,
+   "y": 22.8,
    "icon": {
     "id": "minecraft:red_bed",
     "count": 1
@@ -2534,7 +2717,7 @@
   {
    "id": "166A459F94048C46",
    "x": 18.0,
-   "y": 18.0,
+   "y": 21.6,
    "icon": {
     "id": "minecraft:diamond_boots",
     "count": 1
@@ -2566,7 +2749,7 @@
   {
    "id": "2997E8FD0B4A27E0",
    "x": 18.0,
-   "y": 19.2,
+   "y": 22.8,
    "icon": {
     "id": "minecraft:jukebox",
     "count": 1
@@ -2596,7 +2779,7 @@
   {
    "id": "7711991561DD7130",
    "x": 18.0,
-   "y": 20.4,
+   "y": 24.0,
    "icon": {
     "id": "minecraft:leather_boots",
     "count": 1
@@ -2626,7 +2809,7 @@
   {
    "id": "1E2328A08658A08D",
    "x": 16.5,
-   "y": 21.6,
+   "y": 25.2,
    "icon": {
     "id": "minecraft:spyglass",
     "count": 1
@@ -2656,7 +2839,7 @@
   {
    "id": "573C56D6A894FA4C",
    "x": 18.0,
-   "y": 21.6,
+   "y": 25.2,
    "icon": {
     "id": "minecraft:spyglass",
     "count": 1
@@ -2686,7 +2869,7 @@
   {
    "id": "2CE71B36808542CC",
    "x": 19.5,
-   "y": 21.6,
+   "y": 25.2,
    "icon": {
     "id": "minecraft:spyglass",
     "count": 1
@@ -2716,7 +2899,7 @@
   {
    "id": "6A5869D7D98FFC60",
    "x": 16.5,
-   "y": 24.0,
+   "y": 27.6,
    "icon": {
     "id": "minecraft:emerald",
     "count": 1
@@ -2746,7 +2929,7 @@
   {
    "id": "4BBAAAFD37111A90",
    "x": 18.0,
-   "y": 22.8,
+   "y": 26.4,
    "icon": {
     "id": "minecraft:carved_pumpkin",
     "count": 1
@@ -2778,7 +2961,7 @@
   {
    "id": "15B4B1A9CBBB25DF",
    "x": 18.0,
-   "y": 24.0,
+   "y": 27.6,
    "icon": {
     "id": "minecraft:emerald",
     "count": 1
@@ -2808,7 +2991,7 @@
   {
    "id": "540C7D65FD25C7FA",
    "x": 18.0,
-   "y": 25.2,
+   "y": 28.8,
    "icon": {
     "id": "supplementaries:globe",
     "count": 1
@@ -2839,7 +3022,7 @@
   {
    "id": "4CD8554343F2AC4F",
    "x": 16.5,
-   "y": 26.4,
+   "y": 30.0,
    "icon": {
     "id": "minecraft:dune_armor_trim_smithing_template",
     "count": 1
@@ -2864,12 +3047,13 @@
    ],
    "dependencies": [
     "7F920E274F38910E"
-   ]
+   ],
+   "hide_dependency_lines": true
   },
   {
    "id": "35AD7277D8BD91FB",
    "x": 18.0,
-   "y": 26.4,
+   "y": 30.0,
    "icon": {
     "id": "minecraft:silence_armor_trim_smithing_template",
     "count": 1
@@ -2901,7 +3085,7 @@
   {
    "id": "2F1B98284F8F4271",
    "x": 16.5,
-   "y": 27.6,
+   "y": 31.2,
    "icon": {
     "id": "minecraft:white_banner",
     "count": 1
@@ -2927,12 +3111,13 @@
    "dependencies": [
     "7F920E274F38910E"
    ],
-   "hide_text_until_complete": true
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
   },
   {
    "id": "16EFA47DAE7C07C7",
    "x": 18.0,
-   "y": 27.6,
+   "y": 31.2,
    "icon": {
     "id": "minecraft:white_banner",
     "count": 1
@@ -2964,8 +3149,8 @@
   },
   {
    "id": "2641B5B96DA330F4",
-   "x": 16.5,
-   "y": 37.2,
+   "x": 18.0,
+   "y": 33.6,
    "icon": {
     "id": "supplementaries:way_sign_oak",
     "count": 1
@@ -2996,7 +3181,7 @@
   {
    "id": "32093615D665D904",
    "x": 15.0,
-   "y": 40.2,
+   "y": 43.8,
    "icon": {
     "id": "biomesoplenty:fir_sapling",
     "count": 1
@@ -3024,7 +3209,7 @@
   {
    "id": "4C2437FD0DA9E530",
    "x": 16.5,
-   "y": 40.2,
+   "y": 43.8,
    "icon": {
     "id": "biomesoplenty:bop_icon",
     "count": 1
@@ -3056,7 +3241,7 @@
   {
    "id": "1A798B546896F972",
    "x": 22.5,
-   "y": 11.4,
+   "y": 13.799999999999999,
    "icon": {
     "id": "minecraft:hay_block",
     "count": 1
@@ -3082,9 +3267,134 @@
    "dependencies": []
   },
   {
+   "id": "324114196D806A96",
+   "x": 24.0,
+   "y": 1.2,
+   "icon": {
+    "id": "envelope:oak_pigeonhole",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "envelope:husbandry/just_dont_smoke_it",
+     "criterion": "",
+     "id": "3F049FEA7DC0E435"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "29B4992C8A9003E1",
+     "type": "command",
+     "command": "/gaby book pay {p} 324114196D806A96",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "1A798B546896F972"
+   ],
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "4268113C8080AB02",
+   "x": 25.5,
+   "y": 0.0,
+   "icon": {
+    "id": "minecraft:campfire",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "envelope:husbandry/and_you_did_it_anyway",
+     "criterion": "",
+     "id": "7FC9C434AB80D7B6"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6F27D54C81905817",
+     "type": "command",
+     "command": "/gaby book pay {p} 4268113C8080AB02",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "324114196D806A96"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "18B021F2B4C5CE3E",
+   "x": 25.5,
+   "y": 1.2,
+   "icon": {
+    "id": "minecraft:dirt",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "envelope:husbandry/dirt_to_diamonds",
+     "criterion": "",
+     "id": "15CFC4FE0DB4B9E8"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7F9F574DABFDCF17",
+     "type": "command",
+     "command": "/gaby book pay {p} 18B021F2B4C5CE3E",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "324114196D806A96"
+   ],
+   "shape": "gear",
+   "size": 1.5,
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "16ABCB32E68B20D9",
+   "x": 25.5,
+   "y": 2.4,
+   "icon": {
+    "id": "minecraft:tnt",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "envelope:husbandry/its_filthy_in_there",
+     "criterion": "",
+     "id": "2A5F409880B828CD"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "469B93EFAFBEAD09",
+     "type": "command",
+     "command": "/gaby book pay {p} 16ABCB32E68B20D9",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "324114196D806A96"
+   ]
+  },
+  {
    "id": "4620F9C21826BC32",
    "x": 24.0,
-   "y": 0.0,
+   "y": 3.6,
    "icon": {
     "id": "minecraft:cookie",
     "count": 1
@@ -3116,7 +3426,7 @@
   {
    "id": "1184F06773C120C8",
    "x": 25.5,
-   "y": 0.0,
+   "y": 3.6,
    "icon": {
     "id": "minecraft:note_block",
     "count": 1
@@ -3147,7 +3457,7 @@
   {
    "id": "2B409EEE188DE612",
    "x": 24.0,
-   "y": 1.2,
+   "y": 4.8,
    "icon": {
     "id": "minecraft:wheat",
     "count": 1
@@ -3178,7 +3488,7 @@
   {
    "id": "1C27538DC1577C2C",
    "x": 25.5,
-   "y": 1.2,
+   "y": 4.8,
    "icon": {
     "id": "minecraft:golden_carrot",
     "count": 1
@@ -3210,7 +3520,7 @@
   {
    "id": "45DFFA255849258E",
    "x": 24.0,
-   "y": 2.4,
+   "y": 6.0,
    "icon": {
     "id": "minecraft:fishing_rod",
     "count": 1
@@ -3235,13 +3545,12 @@
    ],
    "dependencies": [
     "1A798B546896F972"
-   ],
-   "hide_dependency_lines": true
+   ]
   },
   {
    "id": "6C96D866B3FDD43F",
    "x": 25.5,
-   "y": 2.4,
+   "y": 6.0,
    "icon": {
     "id": "minecraft:pufferfish_bucket",
     "count": 1
@@ -3271,7 +3580,7 @@
   {
    "id": "75BC2AE4E99E5376",
    "x": 27.0,
-   "y": 2.4,
+   "y": 6.0,
    "icon": {
     "id": "minecraft:axolotl_bucket",
     "count": 1
@@ -3301,7 +3610,7 @@
   {
    "id": "50CEB6A5F6F32995",
    "x": 28.5,
-   "y": 2.4,
+   "y": 6.0,
    "icon": {
     "id": "minecraft:tropical_fish_bucket",
     "count": 1
@@ -3331,7 +3640,7 @@
   {
    "id": "54E81F4078ECA8AB",
    "x": 24.0,
-   "y": 15.6,
+   "y": 19.2,
    "icon": {
     "id": "minecraft:glow_ink_sac",
     "count": 1
@@ -3362,7 +3671,7 @@
   {
    "id": "122F6A8AAF4CD8BF",
    "x": 24.0,
-   "y": 3.6,
+   "y": 7.2,
    "icon": {
     "id": "minecraft:sniffer_egg",
     "count": 1
@@ -3393,7 +3702,7 @@
   {
    "id": "242D8AE4876FE85D",
    "x": 25.5,
-   "y": 3.6,
+   "y": 7.2,
    "icon": {
     "id": "minecraft:torchflower_seeds",
     "count": 1
@@ -3424,7 +3733,7 @@
   {
    "id": "551F29BFCF0755B2",
    "x": 27.0,
-   "y": 3.6,
+   "y": 7.2,
    "icon": {
     "id": "minecraft:pitcher_pod",
     "count": 1
@@ -3455,7 +3764,7 @@
   {
    "id": "7EBA1A808362E8DF",
    "x": 24.0,
-   "y": 6.0,
+   "y": 9.600000000000001,
    "icon": {
     "id": "minecraft:wheat",
     "count": 1
@@ -3485,7 +3794,7 @@
   {
    "id": "57D4520A432F0556",
    "x": 25.5,
-   "y": 4.8,
+   "y": 8.4,
    "icon": {
     "id": "minecraft:apple",
     "count": 1
@@ -3517,7 +3826,7 @@
   {
    "id": "229C968AD5E6B96A",
    "x": 25.5,
-   "y": 6.0,
+   "y": 9.6,
    "icon": {
     "id": "minecraft:netherite_hoe",
     "count": 1
@@ -3549,7 +3858,7 @@
   {
    "id": "2C35313FFD6E5FB6",
    "x": 25.5,
-   "y": 7.2,
+   "y": 10.8,
    "icon": {
     "id": "minecraft:suspicious_stew",
     "count": 1
@@ -3582,7 +3891,7 @@
   {
    "id": "28F3DDFB4BA548AB",
    "x": 24.0,
-   "y": 16.8,
+   "y": 20.4,
    "icon": {
     "id": "minecraft:oak_boat",
     "count": 1
@@ -3613,7 +3922,7 @@
   {
    "id": "3320779BD5DE9E70",
    "x": 24.0,
-   "y": 8.4,
+   "y": 12.0,
    "icon": {
     "id": "minecraft:honey_bottle",
     "count": 1
@@ -3643,7 +3952,7 @@
   {
    "id": "266FDA371480277C",
    "x": 25.5,
-   "y": 8.4,
+   "y": 12.0,
    "icon": {
     "id": "minecraft:honeycomb",
     "count": 1
@@ -3673,7 +3982,7 @@
   {
    "id": "2C4577B086686067",
    "x": 27.0,
-   "y": 8.4,
+   "y": 12.0,
    "icon": {
     "id": "minecraft:stone_axe",
     "count": 1
@@ -3703,7 +4012,7 @@
   {
    "id": "7457BCF04B0754C6",
    "x": 24.0,
-   "y": 18.0,
+   "y": 21.6,
    "icon": {
     "id": "minecraft:bee_nest",
     "count": 1
@@ -3734,7 +4043,7 @@
   {
    "id": "7F9023D7849E4540",
    "x": 24.0,
-   "y": 9.6,
+   "y": 13.2,
    "icon": {
     "id": "minecraft:tadpole_bucket",
     "count": 1
@@ -3764,7 +4073,7 @@
   {
    "id": "7592B9B83C002EED",
    "x": 25.5,
-   "y": 9.6,
+   "y": 13.2,
    "icon": {
     "id": "minecraft:lead",
     "count": 1
@@ -3794,7 +4103,7 @@
   {
    "id": "2DD91749CD48A9E5",
    "x": 27.0,
-   "y": 9.6,
+   "y": 13.2,
    "icon": {
     "id": "minecraft:verdant_froglight",
     "count": 1
@@ -3826,7 +4135,7 @@
   {
    "id": "27FDA523D63824E3",
    "x": 24.0,
-   "y": 12.600000000000001,
+   "y": 16.2,
    "icon": {
     "id": "minecraft:lead",
     "count": 1
@@ -3856,7 +4165,7 @@
   {
    "id": "63545BFF475F199B",
    "x": 25.5,
-   "y": 10.8,
+   "y": 14.4,
    "icon": {
     "id": "minecraft:cod",
     "count": 1
@@ -3888,7 +4197,7 @@
   {
    "id": "691EBB5E2D7250DC",
    "x": 25.5,
-   "y": 12.0,
+   "y": 15.6,
    "icon": {
     "id": "minecraft:shears",
     "count": 1
@@ -3918,7 +4227,7 @@
   {
    "id": "76893694A6A4D9E9",
    "x": 25.5,
-   "y": 13.2,
+   "y": 16.8,
    "icon": {
     "id": "minecraft:wolf_armor",
     "count": 1
@@ -3948,7 +4257,7 @@
   {
    "id": "3E1D56B027ED902F",
    "x": 25.5,
-   "y": 14.4,
+   "y": 18.0,
    "icon": {
     "id": "minecraft:bone",
     "count": 1
@@ -3980,7 +4289,7 @@
   {
    "id": "3C9998923EDDBDCE",
    "x": 24.0,
-   "y": 19.2,
+   "y": 22.8,
    "icon": {
     "id": "supplementaries:slingshot",
     "count": 1
@@ -4014,7 +4323,7 @@
   {
    "id": "76C153019EC64B36",
    "x": 24.0,
-   "y": 20.4,
+   "y": 24.0,
    "icon": {
     "id": "supplementaries:soap",
     "count": 1
@@ -4046,7 +4355,7 @@
   {
    "id": "4797E32739DC978F",
    "x": 24.0,
-   "y": 21.6,
+   "y": 25.2,
    "icon": {
     "id": "supplementaries:turn_table",
     "count": 1
@@ -4078,7 +4387,7 @@
   {
    "id": "701308DA9B3463D7",
    "x": 24.0,
-   "y": 22.8,
+   "y": 26.4,
    "icon": {
     "id": "supplementaries:wrench",
     "count": 1

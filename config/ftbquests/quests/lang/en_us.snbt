@@ -4366,6 +4366,226 @@
   "Build an Expedition Base into an airship and use it: you respawn on the ship, and aboard the Pad's Pokémon Center heals with no wait and opens your PC, no licences needed."
  ],
  "reward.5C4583DB06F12E43.title": "$4,000 · 2× Hyper Potion",
+ "quest.337BDA3155BA11C3.title": "Starting The Nuclear Journey",
+ "quest.337BDA3155BA11C3.quest_desc": [
+  "Unlock the basics of nuclear energy and get your first uranium powder"
+ ],
+ "reward.39F989281F219620.title": "$3,000 · 2× Super Potion",
+ "quest.11CCD3825DECFEE7.title": "Automating Uranium",
+ "quest.11CCD3825DECFEE7.quest_desc": [
+  "Obtain some uranium powder using the automatic uranium processing\n§7(Hidden Advancement)"
+ ],
+ "reward.68DD152E0B0E36EE.title": "$12,300 · 2× Rare Candy · 2× Exp. Candy L",
+ "quest.4DE1618C68DE9924.title": "Crushing It",
+ "quest.4DE1618C68DE9924.quest_desc": [
+  "Mine nitrate ore or crush limestone to obtain nitrate"
+ ],
+ "reward.57DD8A8C8082C8FD.title": "$3,700 · 2× Hyper Potion",
+ "quest.72675C6E0ACE9A9C.title": "Getting Concentrated",
+ "quest.72675C6E0ACE9A9C.quest_desc": [
+  "Smelt nitrate in a blast furnace to obtain nitrogen concentrate"
+ ],
+ "reward.112D53A6C10476A5.title": "$4,300 · 2× Hyper Potion",
+ "quest.717B09095BB0C332.title": "Chill Out",
+ "quest.717B09095BB0C332.quest_desc": [
+  "Cool down nitrogen concentrate to prepare it for liquefaction"
+ ],
+ "reward.5E76AE2CD2E7C738.title": "$5,000 · 2× Hyper Potion",
+ "quest.5AA0AE145BD04760.title": "Absolute Zero",
+ "quest.5AA0AE145BD04760.quest_desc": [
+  "Mix cooled nitrogen concentrate to obtain liquid nitrogen"
+ ],
+ "reward.64BAC88FD067FE8C.title": "$5,700 · 2× Hyper Potion",
+ "quest.77E7CBABFC13EADD.title": "I can't Feel My Feet Anymore",
+ "quest.77E7CBABFC13EADD.quest_desc": [
+  "Swim in the liquid nitrogen for the first time\n§7(Hidden Advancement)"
+ ],
+ "reward.4C1B964AACED84F8.title": "$21,200 · 3× Rare Candy · 3× Max Revive",
+ "quest.440EE4B000A532F6.title": "Coal Dust",
+ "quest.440EE4B000A532F6.quest_desc": [
+  "Crush coal or charcoal to obtain coal dust, a key crafting material"
+ ],
+ "reward.709F9F235F955F5C.title": "$3,700 · 2× Hyper Potion",
+ "quest.4A4FB79D3F0F4E56.title": "Graphene",
+ "quest.4A4FB79D3F0F4E56.quest_desc": [
+  "Press coal dust to create graphene"
+ ],
+ "reward.4CF9A23A2DEC94F1.title": "$4,300 · 2× Hyper Potion",
+ "quest.4673BE796FE5AFB6.title": "Don't Forget Those Ones",
+ "quest.4673BE796FE5AFB6.quest_desc": [
+  "Combine graphene and steel ingots in a mechanical crafter to make graphite rods"
+ ],
+ "reward.33FAEB324D7B0BC8.title": "$5,000 · 2× Hyper Potion",
+ "quest.329B99F4A47989E0.title": "Steel Ingot",
+ "quest.329B99F4A47989E0.quest_desc": [
+  "Combine coal dust and iron ingots to create steel ingots"
+ ],
+ "reward.4347CD02EB90E880.title": "$4,300 · 2× Hyper Potion",
+ "quest.549EBA3C262AC447.title": "Does That Make Smoke?",
+ "quest.549EBA3C262AC447.quest_desc": [
+  "Craft an Enriching Campfire"
+ ],
+ "reward.4B8A2A7C38106790.title": "$3,700 · 2× Hyper Potion",
+ "quest.110093A9B1A959A5.title": "Raw Lead",
+ "quest.110093A9B1A959A5.quest_desc": [
+  "Obtain some raw lead by mining lead ore"
+ ],
+ "reward.413BC86524C6BF8D.title": "$3,700 · 2× Hyper Potion",
+ "quest.423908C10F9D1AB2.title": "Lead Ingot",
+ "quest.423908C10F9D1AB2.quest_desc": [
+  "Smelt a raw lead to obtain a lead ingot"
+ ],
+ "reward.48BAC727A7A036B5.title": "$4,300 · 2× Hyper Potion",
+ "quest.2C259ACAC73A6F29.title": "Anti Radiation Armor",
+ "quest.2C259ACAC73A6F29.quest_desc": [
+  "Craft your first anti-radiation armor piece to protect yourself from radiation"
+ ],
+ "reward.348231A7AC52F552.title": "$5,000 · 2× Hyper Potion",
+ "quest.59E620A4C35180B1.title": "Best Keep Yourself Covered",
+ "quest.59E620A4C35180B1.quest_desc": [
+  "Equip anti-radiation armor for the first time"
+ ],
+ "reward.19BF131F9022EA66.title": "$5,700 · 2× Hyper Potion",
+ "quest.3F9F744DA1C6BF31.title": "Pimp My Armor",
+ "quest.3F9F744DA1C6BF31.quest_desc": [
+  "Dye your anti radiation armor to any color"
+ ],
+ "reward.6D99128A5455DA90.title": "$5,700 · 2× Hyper Potion",
+ "quest.7FB9655556464B5C.title": "Reinforced Glass",
+ "quest.7FB9655556464B5C.quest_desc": [
+  "Craft some reinforced glass for the first time"
+ ],
+ "reward.3DDA235DD18AB00C.title": "$5,000 · 2× Hyper Potion",
+ "quest.44EAB4ED773A3436.title": "Thorium's Glow",
+ "quest.44EAB4ED773A3436.quest_desc": [
+  "Mine thorium ore to obtain raw thorium for further processing"
+ ],
+ "reward.27131838A6241383.title": "$3,700 · 2× Hyper Potion",
+ "quest.524254A9C2F93D6B.title": "Powdered Thorium",
+ "quest.524254A9C2F93D6B.quest_desc": [
+  "Crush raw thorium into dust to prepare for further refining"
+ ],
+ "reward.3878EA57E748A256.title": "$4,300 · 2× Hyper Potion",
+ "quest.62FD5403D902F735.title": "Molten Thorium",
+ "quest.62FD5403D902F735.quest_desc": [
+  "Obtain some thorium liquid by mixing thorium dust"
+ ],
+ "reward.13D1048A678E3958.title": "$5,000 · 2× Hyper Potion",
+ "quest.1A5F27CF4F802F4B.title": "Compacted Thorium",
+ "quest.1A5F27CF4F802F4B.quest_desc": [
+  "Compact thorium liquid to create a thorium ingot"
+ ],
+ "reward.4383EF2B79C6CD2D.title": "$5,700 · 2× Hyper Potion",
+ "quest.51DE2811CE25FC8E.title": "What A Blue Stick",
+ "quest.51DE2811CE25FC8E.quest_desc": [
+  "Craft a thorium rod for the first time"
+ ],
+ "reward.3B9E01F642322E29.title": "$6,400 · 2× Exp. Candy L",
+ "quest.14E346884BC09F2A.title": "The Raw Power",
+ "quest.14E346884BC09F2A.quest_desc": [
+  "Mine uranium ore to obtain raw uranium for further processing"
+ ],
+ "reward.1CF7F4921D54C8BD.title": "$3,700 · 2× Hyper Potion",
+ "quest.4F3A106FDF59C752.title": "Powdered Uranium",
+ "quest.4F3A106FDF59C752.quest_desc": [
+  "Crush raw uranium into powder to prepare for further refining"
+ ],
+ "reward.271F54AD8A15778F.title": "$4,300 · 2× Hyper Potion",
+ "quest.1D4C3F9065D6F3D0.title": "Turning Solid To Liquid",
+ "quest.1D4C3F9065D6F3D0.quest_desc": [
+  "Obtain some uranium liquid by mixing uranium powder"
+ ],
+ "reward.12AD522E74B2016B.title": "$5,000 · 2× Hyper Potion",
+ "quest.40A9EB09EB48E485.title": "The Yellowcake Process",
+ "quest.40A9EB09EB48E485.quest_desc": [
+  "Compact uranium liquid to create yellowcake"
+ ],
+ "reward.3A22D965EFCC49F5.title": "$5,700 · 2× Hyper Potion",
+ "quest.797CABDB1A93E400.title": "What Did You Expect",
+ "quest.797CABDB1A93E400.quest_desc": [
+  "Bro..... you did what ??\n§7(Hidden Advancement)"
+ ],
+ "reward.33A15A87FE7D81AA.title": "$21,200 · 3× Rare Candy · 3× Max Revive",
+ "quest.18D51D4398FAF6C2.title": "Enhancing Yellowcake",
+ "quest.18D51D4398FAF6C2.quest_desc": [
+  "Use a fan to enrich yellowcake and make it more powerful"
+ ],
+ "reward.5B276C4AA6D72167.title": "$6,400 · 2× Exp. Candy L",
+ "quest.3A6E8C96D1F78CEC.title": "The Power Of The Atom",
+ "quest.3A6E8C96D1F78CEC.quest_desc": [
+  "Create your first uranium rod using enriched yellowcake in a mechanical crafter"
+ ],
+ "reward.6FAA554D6C1DB1E4.title": "$7,000 · 2× Exp. Candy L",
+ "quest.15E5E14823F60A92.title": "The Power Of The Reactor",
+ "quest.15E5E14823F60A92.quest_desc": [
+  "Craft a reactor casing to begin building your nuclear reactor"
+ ],
+ "reward.7C109E29FF00759E.title": "$3,700 · 2× Hyper Potion",
+ "quest.66CA2B438019DFCF.title": "Feeding The Reactor",
+ "quest.66CA2B438019DFCF.quest_desc": [
+  "Craft a Reactor Rod Input to feed heating and cooling rods into your reactor"
+ ],
+ "reward.21C8C487919F505A.title": "$4,300 · 2× Hyper Potion",
+ "quest.29BEDAC080F0BBB1.title": "Fueling The Reactor",
+ "quest.29BEDAC080F0BBB1.quest_desc": [
+  "Craft a Reactor Fluid Input to feed liquid coolant into your reactor"
+ ],
+ "reward.6709A6314566E8F5.title": "$5,000 · 2× Hyper Potion",
+ "quest.342B307D5331B195.title": "Unlimited Power",
+ "quest.342B307D5331B195.quest_desc": [
+  "Craft a Reactor Output to extract the energy produced by your reactor"
+ ],
+ "reward.76079B55EE0D0DD5.title": "$5,700 · 2× Hyper Potion",
+ "quest.2E426B46C61F04C7.title": "Controller Of The Core",
+ "quest.2E426B46C61F04C7.quest_desc": [
+  "Craft a reactor controller to manage and regulate your reactor"
+ ],
+ "reward.2FA8D1186FE8524B.title": "$4,300 · 2× Hyper Potion",
+ "quest.1A09FFDD3E09257A.title": "No Time To Die",
+ "quest.1A09FFDD3E09257A.quest_desc": [
+  "Stop the reactor before the KABOOOM !"
+ ],
+ "reward.7E402332F076C470.title": "$5,000 · 2× Hyper Potion",
+ "quest.271ACD3E16C3E9B0.title": "Blueprint For Power",
+ "quest.271ACD3E16C3E9B0.quest_desc": [
+  "Craft a reactor blueprint to design the layout of rods in your reactor"
+ ],
+ "reward.25AB2CEC2E420566.title": "$5,000 · 2× Hyper Potion",
+ "quest.24444BD14E7983D9.title": "Reactor Controller T1",
+ "quest.24444BD14E7983D9.quest_desc": [
+  "Build a tier 1 Nuclear Reactor"
+ ],
+ "reward.23AE75873E127532.title": "$16,700 · 2× Rare Candy · 2× Exp. Candy L",
+ "quest.6C7CF28E316654C1.title": "Reactor Controller T2",
+ "quest.6C7CF28E316654C1.quest_desc": [
+  "Build a tier 2 Nuclear Reactor"
+ ],
+ "reward.19B65B75C1675C9B.title": "$19,000 · 2× Rare Candy · 2× Exp. Candy L",
+ "quest.7C1C53705C5EE0F6.title": "Reactor Controller T3",
+ "quest.7C1C53705C5EE0F6.quest_desc": [
+  "Build a tier 3 Nuclear Reactor"
+ ],
+ "reward.4C90C38033A27829.title": "$21,200 · 3× Rare Candy · 3× Max Revive",
+ "quest.6D6430007E040954.title": "Core Of Power",
+ "quest.6D6430007E040954.quest_desc": [
+  "Craft the reactor core to harness the full energy of your nuclear reactor"
+ ],
+ "reward.1B7CF34646FA73D3.title": "$4,300 · 2× Hyper Potion",
+ "quest.796F92774774DE2B.title": "Cooling The Reactor",
+ "quest.796F92774774DE2B.quest_desc": [
+  "Craft a reactor cooler to cool your reactor"
+ ],
+ "reward.2592F32DC4829529.title": "$5,000 · 2× Hyper Potion",
+ "quest.27E9A372CFB7D969.title": "Reactor Frame",
+ "quest.27E9A372CFB7D969.quest_desc": [
+  "Craft a reactor frame to build your nuclear reactor"
+ ],
+ "reward.4C9E12A1053DE1BB.title": "$5,700 · 2× Hyper Potion",
+ "quest.6C3B9904688FBBBE.title": "It Makes So Much Noise !",
+ "quest.6C3B9904688FBBBE.quest_desc": [
+  "sound the alarm for the first time"
+ ],
+ "reward.1B4F0F0729EB39E6.title": "$4,300 · 2× Hyper Potion",
  "quest.7CEA84644D774ED3.title": "Modern Foundry In Training",
  "quest.7CEA84644D774ED3.quest_desc": [
   "Craft Materials and You, the introduction book into Modern Foundry"
@@ -4841,6 +5061,36 @@
   "Adventure, exploration and combat"
  ],
  "reward.190CE70B0FA94854.title": "$300 · 3× Potion",
+ "quest.22D012C934AA9BF5.title": "Overworld Wide Web",
+ "quest.22D012C934AA9BF5.quest_desc": [
+  "Place a Mailbox"
+ ],
+ "reward.150B8E30CE5431E8.title": "$1,500 · 3× Potion",
+ "quest.1821D49E5704A08F.title": "Foxtile Environment",
+ "quest.1821D49E5704A08F.quest_desc": [
+  "Obtain a Tattered Letter"
+ ],
+ "reward.34998CAD1B183CCC.title": "$2,500 · 2× Super Potion",
+ "quest.7C6190B6CDEF0D10.title": "The Pigeons and the Bats",
+ "quest.7C6190B6CDEF0D10.quest_desc": [
+  "Deliver mail by both Pigeon and Bat from the same mailbox"
+ ],
+ "reward.70084382F614A277.title": "$2,500 · 2× Super Potion",
+ "quest.2B37B1D79E7E216C.title": "What Is My Purpose?",
+ "quest.2B37B1D79E7E216C.quest_desc": [
+  "Deliver a Package full of blocks"
+ ],
+ "reward.7BC9C54D6B7F9ADE.title": "$2,500 · 2× Super Potion",
+ "quest.79860E21E4A42DF5.title": "Soft Landing",
+ "quest.79860E21E4A42DF5.quest_desc": [
+  "Fall on Paper Box from height of 100 or more blocks"
+ ],
+ "reward.5804018559AB203D.title": "$1,500 · 3× Potion",
+ "quest.6DA21C42D115AD70.title": "System Failure",
+ "quest.6DA21C42D115AD70.quest_desc": [
+  "Step foot on a Collapsed Mail Hub"
+ ],
+ "reward.6CE611A66F900A52.title": "$1,500 · 3× Potion",
  "quest.5325F963CA920F8A.title": "Sneak 100",
  "quest.5325F963CA920F8A.quest_desc": [
   "Sneak near a Sculk Sensor or Warden to prevent it from detecting you"
@@ -5081,6 +5331,26 @@
   "The world is full of friends and food"
  ],
  "reward.424FCDED29A3E261.title": "$300 · 3× Potion",
+ "quest.324114196D806A96.title": "Just Don't Smoke It",
+ "quest.324114196D806A96.quest_desc": [
+  "Place a Pigeonhole"
+ ],
+ "reward.29B4992C8A9003E1.title": "$1,200 · 3× Potion",
+ "quest.4268113C8080AB02.title": "And You Did It Anyway...",
+ "quest.4268113C8080AB02.quest_desc": [
+  "Smoke a Pigeonhole"
+ ],
+ "reward.6F27D54C81905817.title": "$2,000 · 2× Super Potion",
+ "quest.18B021F2B4C5CE3E.title": "Dirt to Diamonds",
+ "quest.18B021F2B4C5CE3E.quest_desc": [
+  "Find a Diamond in Pigeonhole waste"
+ ],
+ "reward.7F9F574DABFDCF17.title": "$20,000 · 2× Max Revive · 3× Rare Candy",
+ "quest.16ABCB32E68B20D9.title": "It's Filthy in There",
+ "quest.16ABCB32E68B20D9.quest_desc": [
+  "Find a Pigeon in a... peculiar place"
+ ],
+ "reward.469B93EFAFBEAD09.title": "$2,000 · 2× Super Potion",
  "quest.4620F9C21826BC32.title": "You've Got a Friend in Me",
  "quest.4620F9C21826BC32.quest_desc": [
   "Have an Allay deliver items to you"
@@ -5728,7 +5998,7 @@
  "quest.29B7C6C4A8F53674.quest_desc": [
   "Are you the storm that is approaching? Unleash Judgement Cut End with Yamato."
  ],
- "reward.15AFDE816CAC5BB8.title": "$70,400 · 1× Ability Patch · 5× Exp. Candy XL · 1× Music Disc",
+ "reward.15AFDE816CAC5BB8.title": "$70,400 · 1× Ability Patch · 5× Exp. Candy XL · 1× Bury The Light (feat. Victor Borba)",
  "quest.1592837CB00AAA71.title": "Nights of Terror",
  "quest.1592837CB00AAA71.quest_desc": [
   "Complete a Night of Terror: turn them on in your Trainer Pad, defeat 10 of its monsters and see the dawn."
@@ -6576,6 +6846,291 @@
   "Obtain a Ghostly Pickaxe from an Underminer."
  ],
  "reward.670FEC67EA637CAD.title": "$1,500 · 3× Potion",
+ "quest.52AA8CFEE59B874D.title": "Simply Swords",
+ "quest.52AA8CFEE59B874D.quest_desc": [
+  "Runic powers await you."
+ ],
+ "reward.25B67EB22B6F951C.title": "$1,300 · 3× Potion",
+ "quest.24E5F33C0D4AAC4E.title": "Rune Etching",
+ "quest.24E5F33C0D4AAC4E.quest_desc": [
+  "Obtain a runic weapon."
+ ],
+ "reward.7D9BBD12D4B65FDF.title": "$2,700 · 2× Super Potion",
+ "quest.347FF47C0A88B7E9.title": "Arcane Empowerment",
+ "quest.347FF47C0A88B7E9.quest_desc": [
+  "Find the unique weapon Arcanethyst."
+ ],
+ "reward.7F55450EDCE3F91A.title": "$4,000 · 2× Hyper Potion",
+ "quest.339AF8257F63D0BE.title": "Paint the Seas Red",
+ "quest.339AF8257F63D0BE.quest_desc": [
+  "Find the unique weapon Bloodwake."
+ ],
+ "reward.1EC2EB4A32246E8F.title": "$4,000 · 2× Hyper Potion",
+ "quest.201CFD6237DAA217.title": "Spore Galore",
+ "quest.201CFD6237DAA217.quest_desc": [
+  "Find the unique weapon Bramblethorn."
+ ],
+ "reward.59DC4B160E539E1D.title": "$4,000 · 2× Hyper Potion",
+ "quest.2ECEF71E5D09497E.title": "Blast Protection Not Included",
+ "quest.2ECEF71E5D09497E.quest_desc": [
+  "Find the unique weapon Brimstone Claymore."
+ ],
+ "reward.63EBBE30D99B8699.title": "$4,000 · 2× Hyper Potion",
+ "quest.429B9F962B06872B.title": "Window to another realm",
+ "quest.429B9F962B06872B.quest_desc": [
+  "Find the unique weapon Caelestis."
+ ],
+ "reward.22EFECFEF25B6F0B.title": "$4,000 · 2× Hyper Potion",
+ "quest.25F07EAA2EE71E1B.title": "Wiggle Warband",
+ "quest.25F07EAA2EE71E1B.quest_desc": [
+  "Find the unique weapon Chomp'olotl."
+ ],
+ "reward.146E1004E496538F.title": "$4,000 · 2× Hyper Potion",
+ "quest.16B6BF66365C359A.title": "Loose the Dawn",
+ "quest.16B6BF66365C359A.quest_desc": [
+  "Find the unique weapon Dawnquiver."
+ ],
+ "reward.1CE145D7F0AF088E.title": "$40,100 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.2D7B73AD9675338C.title": "Ancient Relic",
+ "quest.2D7B73AD9675338C.quest_desc": [
+  "Obtain the unique weapon Decaying relic."
+ ],
+ "reward.2EF748F7319A3E0D.title": "$4,000 · 2× Hyper Potion",
+ "quest.71F3093A013AC3C4.title": "Ancient Technology",
+ "quest.71F3093A013AC3C4.quest_desc": [
+  "Obtain the unique weapon Magiblade."
+ ],
+ "reward.31692FC074A85CB0.title": "$5,400 · 2× Hyper Potion",
+ "quest.6B87259B5BD65C24.title": "Ancient Technology",
+ "quest.6B87259B5BD65C24.quest_desc": [
+  "Obtain the unique weapon Magiscythe."
+ ],
+ "reward.261571E9C7DA87B5.title": "$5,400 · 2× Hyper Potion",
+ "quest.6D4B6BDD9DB24BC5.title": "Ancient Technology",
+ "quest.6D4B6BDD9DB24BC5.quest_desc": [
+  "Obtain the unique weapon Magispear."
+ ],
+ "reward.35D8323086D66A17.title": "$5,400 · 2× Hyper Potion",
+ "quest.1217052BF164D1A7.title": "Batteries Not Included",
+ "quest.1217052BF164D1A7.quest_desc": [
+  "Find the unique weapon Dormant Relic."
+ ],
+ "reward.4D729B5E13B5D977.title": "$4,000 · 2× Hyper Potion",
+ "quest.76E53B132397AD5D.title": "From The Abyss",
+ "quest.76E53B132397AD5D.quest_desc": [
+  "Obtain the unique weapon Harbinger."
+ ],
+ "reward.4A8D5EEA74345DBB.title": "$5,400 · 2× Hyper Potion",
+ "quest.138E0B348B511946.title": "Sanctified",
+ "quest.138E0B348B511946.quest_desc": [
+  "Obtain the unique weapon Sunfire."
+ ],
+ "reward.184ECEB1541DEA8E.title": "$5,400 · 2× Hyper Potion",
+ "quest.501C83259C13738A.title": "The Ire in Fire",
+ "quest.501C83259C13738A.quest_desc": [
+  "Find the unique weapon Emberblade."
+ ],
+ "reward.2A7DB3054F042B02.title": "$4,000 · 2× Hyper Potion",
+ "quest.289DA1A6E88A9390.title": "Fire Hazard",
+ "quest.289DA1A6E88A9390.quest_desc": [
+  "Find the unique weapon Emberlash."
+ ],
+ "reward.150770A6580CC0B0.title": "$4,000 · 2× Hyper Potion",
+ "quest.18DBAA8BB57E6B4C.title": "Weather Controller",
+ "quest.18DBAA8BB57E6B4C.quest_desc": [
+  "Obtain the unique weapon Enigma."
+ ],
+ "reward.1C2C470FD0D3CCD8.title": "$4,000 · 2× Hyper Potion",
+ "quest.5ECC1A85C0D93336.title": "Is this thing alive?",
+ "quest.5ECC1A85C0D93336.quest_desc": [
+  "Find the unique weapon Flamewind."
+ ],
+ "reward.7074D37CA50F1B49.title": "$4,000 · 2× Hyper Potion",
+ "quest.281B5988F3EB2640.title": "Ice Cubed",
+ "quest.281B5988F3EB2640.quest_desc": [
+  "Find the unique weapon Frostfall."
+ ],
+ "reward.13E70CC1E8B1ED4F.title": "$4,000 · 2× Hyper Potion",
+ "quest.32B72C851A9FE82D.title": "Forged in Flames",
+ "quest.32B72C851A9FE82D.quest_desc": [
+  "Find the unique weapon Hearthflame."
+ ],
+ "reward.4C9DFCE6C1D3DE2E.title": "$4,000 · 2× Hyper Potion",
+ "quest.1AB257CD93034092.title": "NOT THE BEES!",
+ "quest.1AB257CD93034092.quest_desc": [
+  "Find the unique weapon Hiveheart."
+ ],
+ "reward.59758125015A92E5.title": "$4,000 · 2× Hyper Potion",
+ "quest.61DFFC8353B1D19C.title": "Listen Close",
+ "quest.61DFFC8353B1D19C.quest_desc": [
+  "Find the unique weapon Icewhisper."
+ ],
+ "reward.5B4CA5A2FA1262C1.title": "$4,000 · 2× Hyper Potion",
+ "quest.215C2A209914406A.title": "Walking on Thin Ice",
+ "quest.215C2A209914406A.quest_desc": [
+  "Find the unique weapon Livyatan."
+ ],
+ "reward.6C7905B7D05F1755.title": "$4,000 · 2× Hyper Potion",
+ "quest.16F6B63968D916C2.title": "Maybe Don't Touch it",
+ "quest.16F6B63968D916C2.quest_desc": [
+  "Find the unique weapon Longsword of the Plague."
+ ],
+ "reward.280001AFB6D088F1.title": "$4,000 · 2× Hyper Potion",
+ "quest.18C9A18D3BC58D43.title": "It Comes Back, Right?",
+ "quest.18C9A18D3BC58D43.quest_desc": [
+  "Find the unique weapon Mjolnir."
+ ],
+ "reward.3CD66B85DF93B068.title": "$4,000 · 2× Hyper Potion",
+ "quest.64DF24CCE6A849FA.title": "Not Too Hot to Handle",
+ "quest.64DF24CCE6A849FA.quest_desc": [
+  "Find the unique weapon Molten Edge."
+ ],
+ "reward.35D51D804CC15346.title": "$4,000 · 2× Hyper Potion",
+ "quest.1FB1ABC9B06206C3.title": "Biceps Required",
+ "quest.1FB1ABC9B06206C3.quest_desc": [
+  "Find the unique weapon Ribboncleaver."
+ ],
+ "reward.577555D14F6E5666.title": "$4,000 · 2× Hyper Potion",
+ "quest.1F3374D42C4A7AF8.title": "Hold the Line",
+ "quest.1F3374D42C4A7AF8.quest_desc": [
+  "Find the unique weapon Riftmane."
+ ],
+ "reward.3F4EBECCA39CA6AD.title": "$40,100 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.29C8C0B06E74AB10.title": "From The Shadows",
+ "quest.29C8C0B06E74AB10.quest_desc": [
+  "Find the unique weapon Shadowsting."
+ ],
+ "reward.6FFE47AAB127F919.title": "$4,000 · 2× Hyper Potion",
+ "quest.2B86A8D99B063864.title": "Wake Up!",
+ "quest.2B86A8D99B063864.quest_desc": [
+  "Find the unique weapon Slumbering Lichblade."
+ ],
+ "reward.6BB38995B0A8A475.title": "$4,000 · 2× Hyper Potion",
+ "quest.1D7288107F5BEF7B.title": "Awake At Last!",
+ "quest.1D7288107F5BEF7B.quest_desc": [
+  "Obtain the unique weapon Awakened Lichblade."
+ ],
+ "reward.561308241D9BED94.title": "$5,400 · 2× Hyper Potion",
+ "quest.731C46F8F1227E2A.title": "Keeper of Souls",
+ "quest.731C46F8F1227E2A.quest_desc": [
+  "Find the unique weapon Soulkeeper."
+ ],
+ "reward.2F7770503D4F860F.title": "$4,000 · 2× Hyper Potion",
+ "quest.45555657694DC230.title": "Burner of Souls",
+ "quest.45555657694DC230.quest_desc": [
+  "Find the unique weapon Soul Pyre."
+ ],
+ "reward.229517BEC2833C55.title": "$4,000 · 2× Hyper Potion",
+ "quest.4DFA6F43A19007B0.title": "Render of Souls",
+ "quest.4DFA6F43A19007B0.quest_desc": [
+  "Find the unique weapon Soulrender."
+ ],
+ "reward.1AD522695BBC2E54.title": "$4,000 · 2× Hyper Potion",
+ "quest.5CEDD75861FAFEF2.title": "That Which Walks Behind",
+ "quest.5CEDD75861FAFEF2.quest_desc": [
+  "Find the unique weapon Soulstalker."
+ ],
+ "reward.2A1E865F618276DE.title": "$53,600 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.30EC2C50A5B1DBF1.title": "Stealer of Souls",
+ "quest.30EC2C50A5B1DBF1.quest_desc": [
+  "Find the unique weapon Soulstealer."
+ ],
+ "reward.5336605E128C7CEF.title": "$4,000 · 2× Hyper Potion",
+ "quest.5A7AB7B5E2F06F19.title": "Cosmic Fury",
+ "quest.5A7AB7B5E2F06F19.quest_desc": [
+  "Find the unique weapon Star's Edge."
+ ],
+ "reward.5F55655FFB7E27A7.title": "$4,000 · 2× Hyper Potion",
+ "quest.1818CF20D3BFD220.title": "Bringer of Storms",
+ "quest.1818CF20D3BFD220.quest_desc": [
+  "Find the unique weapon Stormbringer."
+ ],
+ "reward.791F8C7405AAE235.title": "$4,000 · 2× Hyper Potion",
+ "quest.10C62CC5073277E6.title": "Lightning Strikes Twice",
+ "quest.10C62CC5073277E6.quest_desc": [
+  "Find the unique weapon Storm's Edge."
+ ],
+ "reward.26904B39F1C6CC4D.title": "$4,000 · 2× Hyper Potion",
+ "quest.79B9DA7B2A9886B8.title": "Remain Grounded",
+ "quest.79B9DA7B2A9886B8.quest_desc": [
+  "Find the unique weapon Stormscale."
+ ],
+ "reward.2B5729E6D6A5C820.title": "$4,000 · 2× Hyper Potion",
+ "quest.146F76583CF903B0.title": "Lightning in a Bottle",
+ "quest.146F76583CF903B0.quest_desc": [
+  "Find the unique weapon Ionbound Stormscale."
+ ],
+ "reward.21F605B0F603F293.title": "$53,600 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.1790BDBF1F4C8AE8.title": "Engineering Marvel",
+ "quest.1790BDBF1F4C8AE8.quest_desc": [
+  "Obtain the unique weapon Sword on a Stick."
+ ],
+ "reward.4A68078510DB3ADA.title": "$4,000 · 2× Hyper Potion",
+ "quest.7C9B13E787717A75.title": "Weather Warning",
+ "quest.7C9B13E787717A75.quest_desc": [
+  "Find the unique weapon Tempest."
+ ],
+ "reward.3EECFCA1EAA44EC6.title": "$4,000 · 2× Hyper Potion",
+ "quest.36A6BF7014367985.title": "Always Watching",
+ "quest.36A6BF7014367985.quest_desc": [
+  "Find the unique weapon The Watcher."
+ ],
+ "reward.50B6C07EBA476A37.title": "$4,000 · 2× Hyper Potion",
+ "quest.7EC0814760EBDADF.title": "All-Consuming",
+ "quest.7EC0814760EBDADF.quest_desc": [
+  "Find the unique weapon The Devourer."
+ ],
+ "reward.197E1C8FE040FA41.title": "$53,600 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.456D4B68A6885769.title": "Thunder Time",
+ "quest.456D4B68A6885769.quest_desc": [
+  "Find the unique weapon Thunderbrand."
+ ],
+ "reward.465A4BE2F6B48873.title": "$4,000 · 2× Hyper Potion",
+ "quest.25A5A744E8925AF3.title": "Getting it Twisted",
+ "quest.25A5A744E8925AF3.quest_desc": [
+  "Find the unique weapon Twisted Blade."
+ ],
+ "reward.2A1BF74C8D942BDC.title": "$4,000 · 2× Hyper Potion",
+ "quest.1A0EE46C77FB744C.title": "Eyes Open",
+ "quest.1A0EE46C77FB744C.quest_desc": [
+  "Find the unique weapon Watching Warglaive."
+ ],
+ "reward.3F8063A092F7E43A.title": "$4,000 · 2× Hyper Potion",
+ "quest.32D440088D19434A.title": "Wax On",
+ "quest.32D440088D19434A.quest_desc": [
+  "Find the unique weapon Waxweaver."
+ ],
+ "reward.68F4B2AE9A6292C1.title": "$4,000 · 2× Hyper Potion",
+ "quest.41673D8AEB9C73AF.title": "Can you hear it?",
+ "quest.41673D8AEB9C73AF.quest_desc": [
+  "Find the unique weapon Whisperwind."
+ ],
+ "reward.10649950D17C12C9.title": "$4,000 · 2× Hyper Potion",
+ "quest.3601063E5745480F.title": "The Wind Screams Back",
+ "quest.3601063E5745480F.quest_desc": [
+  "Find the unique weapon Dreadwhisper."
+ ],
+ "reward.26EF5E3A8120CC8E.title": "$53,600 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.4634AC61E0829881.title": "Wax Off",
+ "quest.4634AC61E0829881.quest_desc": [
+  "Find the unique weapon Wickpiercer."
+ ],
+ "reward.5931F8C0E8DFF477.title": "$4,000 · 2× Hyper Potion",
+ "quest.7496A9094FE2E635.title": "The Wick Goes Dark",
+ "quest.7496A9094FE2E635.quest_desc": [
+  "Find the unique weapon Gloampiercer."
+ ],
+ "reward.39AF9ACC21DFC2D3.title": "$53,600 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.285F7C5F3F50004B.title": "Spectral Fury",
+ "quest.285F7C5F3F50004B.quest_desc": [
+  "Find the unique weapon Wraithfang."
+ ],
+ "reward.3019D1157069CC7A.title": "$4,000 · 2× Hyper Potion",
+ "quest.143168D84B2941C7.title": "Hunger Beyond Death",
+ "quest.143168D84B2941C7.quest_desc": [
+  "Find the unique weapon Wraithmaw."
+ ],
+ "reward.40BFB0FF4D66D608.title": "$53,600 · 1× Ability Capsule · 5× Rare Candy",
  "quest.1DBA49E67135AAD1.title": "Mites, Mr.Steve ! Zillions of 'em !",
  "quest.1DBA49E67135AAD1.quest_desc": [
   "Explore the Gloopstone Lands"
@@ -7236,5 +7791,474 @@
   "Money gambled at L.G.G.: 5,000,000.",
   "A Trainer Card medal: the card shows it too."
  ],
- "reward.55D287432AFE38B8.title": "For the glory"
+ "reward.55D287432AFE38B8.title": "For the glory",
+ "chapter.72992D91381C77D9.title": "Magic",
+ "chapter.72992D91381C77D9.chapter_subtitle": [
+  "Botania's mana and the spells it feeds: Iron's Spells and Frieren's staff."
+ ],
+ "quest.2A985B6FD18BBA1D.title": "Botania",
+ "quest.2A985B6FD18BBA1D.quest_desc": [
+  "Magic, Tech. Naturally"
+ ],
+ "reward.5E9F5A1BC2E5BB29.title": "$700 · 3× Potion",
+ "quest.251EE553EC270B48.title": "Noisy Lover Soul",
+ "quest.251EE553EC270B48.quest_desc": [
+  "Craft a Cacophonium to mildly infuriate your foes"
+ ],
+ "reward.565557CF6A345FD7.title": "$1,300 · 3× Potion",
+ "quest.782F24DB12D4CE10.title": "Sky of Beginning",
+ "quest.782F24DB12D4CE10.quest_desc": [
+  "Pick up a Mystical Flower from the world"
+ ],
+ "reward.75C853AFA23CBFAB.title": "$1,300 · 3× Potion",
+ "quest.2E47D82D21B19586.title": "Electric Magic",
+ "quest.2E47D82D21B19586.quest_desc": [
+  "Make a generating flower in a Petal Apothecary"
+ ],
+ "reward.689A9BF685E57444.title": "$2,000 · 2× Super Potion",
+ "quest.466B0D73037A5F5A.title": "Vivid Wave",
+ "quest.466B0D73037A5F5A.quest_desc": [
+  "Craft a Mana Pool to store Mana"
+ ],
+ "reward.3C1914ED7EECB36E.title": "$2,000 · 2× Super Potion",
+ "quest.1A2E39E5F5FC3563.title": "Inner Arts",
+ "quest.1A2E39E5F5FC3563.quest_desc": [
+  "Craft any variety of Trinket and wear it"
+ ],
+ "reward.1DCD2A8B2D032787.title": "$2,700 · 2× Super Potion",
+ "quest.1E94C520CAA4A8D5.title": "Segments Blue",
+ "quest.1E94C520CAA4A8D5.quest_desc": [
+  "Craft an Assembly Halo to facilitate crafting"
+ ],
+ "reward.6CB0AD11D5DB12B7.title": "$2,700 · 2× Super Potion",
+ "quest.2BA22DCD4D632986.title": "Odds and Ends",
+ "quest.2BA22DCD4D632986.quest_desc": [
+  "Create a Mana Enchanter to have better control over enchanting"
+ ],
+ "reward.2A271FB788D38D05.title": "$2,700 · 2× Super Potion",
+ "quest.74016FB079DFDF82.title": "An Ecstatic Vivace",
+ "quest.74016FB079DFDF82.quest_desc": [
+  "Make a functional flower in a Petal Apothecary"
+ ],
+ "reward.13AD276C43513460.title": "$2,700 · 2× Super Potion",
+ "quest.395F1622539B562E.title": "World Domination How-To",
+ "quest.395F1622539B562E.quest_desc": [
+  "Create a Minecart with Mana Pool for long range Mana transport"
+ ],
+ "reward.3CC344F506066CF9.title": "$2,700 · 2× Super Potion",
+ "quest.113DC55C3F3772A8.title": "Rotten Heresy and Chocolate",
+ "quest.113DC55C3F3772A8.quest_desc": [
+  "Infuse and eat a delicious Biscuit of Totality"
+ ],
+ "reward.387E252146EFE758.title": "$2,700 · 2× Super Potion",
+ "quest.1323783CBB4FB7B2.title": "Imagination Forest",
+ "quest.1323783CBB4FB7B2.quest_desc": [
+  "Create Manaweave Robes to power up your Rods"
+ ],
+ "reward.655D7ECEE816A667.title": "$2,700 · 2× Super Potion",
+ "quest.6FEE033B2801F8C3.title": "Drop Pop Candy",
+ "quest.6FEE033B2801F8C3.quest_desc": [
+  "Use a Runic Altar to create a Rune"
+ ],
+ "reward.79A2499E65599F72.title": "$2,700 · 2× Super Potion",
+ "quest.25373F5F486DBF0F.title": "Childhood Blues",
+ "quest.25373F5F486DBF0F.quest_desc": [
+  "Craft a Botanical Brewery and use it to create a Brew of any kind"
+ ],
+ "reward.5CB424D599526531.title": "$3,300 · 2× Hyper Potion",
+ "quest.4CA88463E5254F74.title": "Rockbell",
+ "quest.4CA88463E5254F74.quest_desc": [
+  "Craft a dirty sti- er... Rod of the Lands"
+ ],
+ "reward.29D42C6458924D43.title": "$3,300 · 2× Hyper Potion",
+ "quest.2387B9BB4542FECF.title": "M'aider Stranded Girl",
+ "quest.2387B9BB4542FECF.quest_desc": [
+  "Craft and fire a Mana Blaster"
+ ],
+ "reward.16EA648858AA71A9.title": "$3,300 · 2× Hyper Potion",
+ "quest.1D5629C2F46C7C03.title": "Romeo and Cinderella",
+ "quest.1D5629C2F46C7C03.quest_desc": [
+  "Create a Pollidisiac; get love in the air"
+ ],
+ "reward.21F65CA17B1E1A72.title": "$3,300 · 2× Hyper Potion",
+ "quest.4169F32B79678B45.title": "Dancer in the Dark",
+ "quest.4169F32B79678B45.quest_desc": [
+  "Conjure a Terrasteel Ingot using a Terrestrial Agglomeration Plate"
+ ],
+ "reward.6F91863B33CE6F3F.title": "$3,300 · 2× Hyper Potion",
+ "quest.1118DE1019EB7EF6.title": "World Calling",
+ "quest.1118DE1019EB7EF6.quest_desc": [
+  "Open a portal to the realm of Alfheim"
+ ],
+ "reward.58E4282999394278.title": "$4,000 · 2× Hyper Potion",
+ "quest.3CAE175B1A15AFD2.title": "Deep Sea Girl",
+ "quest.3CAE175B1A15AFD2.quest_desc": [
+  "Create a Bubbell to allow for underwater base creation"
+ ],
+ "reward.297F8F1854D5E23D.title": "$4,700 · 2× Hyper Potion",
+ "quest.1E98A5035EC14A25.title": "Imitation Air",
+ "quest.1E98A5035EC14A25.quest_desc": [
+  "Collect a Bottle of Ender Air"
+ ],
+ "reward.160F642F29F8103B.title": "$4,700 · 2× Hyper Potion",
+ "quest.24240E0060F62BE8.title": "Packet Hero",
+ "quest.24240E0060F62BE8.quest_desc": [
+  "Craft a block that makes use of the Corporea Network"
+ ],
+ "reward.4F22CB87F0DBC307.title": "$5,400 · 2× Hyper Potion",
+ "quest.7402D1180D6258B0.title": "World's End Dancehall",
+ "quest.7402D1180D6258B0.quest_desc": [
+  "Craft some Luminizers and use them for transport"
+ ],
+ "reward.4D572896315B2ACE.title": "$5,400 · 2× Hyper Potion",
+ "quest.3C3C19737FE00D08.title": "Dead and Seek",
+ "quest.3C3C19737FE00D08.quest_desc": [
+  "Summon and slay a Gaia Guardian for a Ritual of Gaia"
+ ],
+ "reward.297FCAD1C8A49A5E.title": "$4,700 · 2× Hyper Potion",
+ "quest.459FD0E80EB31411.title": "Donut Hole",
+ "quest.459FD0E80EB31411.quest_desc": [
+  "Create a Dandelifeon and challenge your mind with it"
+ ],
+ "reward.383CAC63FC807B52.title": "$5,400 · 2× Hyper Potion",
+ "quest.289DD3A6925B99F9.title": "Under of Fragments",
+ "quest.289DD3A6925B99F9.quest_desc": [
+  "Craft a Manastorm Charge, ignite it on a far away place"
+ ],
+ "reward.2CD777DB9659AF26.title": "$5,400 · 2× Hyper Potion",
+ "quest.14C0800B1550E993.title": "I can take off my (redacted)",
+ "quest.14C0800B1550E993.quest_desc": [
+  "Use a Life Aggregator to transport a Monster Spawner"
+ ],
+ "reward.488D01CF24BD644A.title": "$5,400 · 2× Hyper Potion",
+ "quest.40866BC367AED26E.title": "Heart Shooter",
+ "quest.40866BC367AED26E.quest_desc": [
+  "Craft and adorn a Flügel Tiara with Flügel Wings"
+ ],
+ "reward.7C149915790F31B9.title": "$5,400 · 2× Hyper Potion",
+ "quest.540B8A5F4F4A1455.title": "Heisei Cataclysm",
+ "quest.540B8A5F4F4A1455.quest_desc": [
+  "Create a Heisei Dream to cause havoc on mobs"
+ ],
+ "reward.67A7D8717D88D074.title": "$4,700 · 2× Hyper Potion",
+ "quest.6523DA7476C5543E.title": "After-School Stride",
+ "quest.6523DA7476C5543E.quest_desc": [
+  "Create a Kekimurus to help produce large quantities of Mana"
+ ],
+ "reward.66B626782199516E.title": "$4,700 · 2× Hyper Potion",
+ "quest.499903D41E8FBCEB.title": "Remote Paranoia",
+ "quest.499903D41E8FBCEB.quest_desc": [
+  "Arm yourself with a weapon made of Terrasteel"
+ ],
+ "reward.19A991D270AA38BA.title": "$4,000 · 2× Hyper Potion",
+ "quest.2D6F1FAF16DF9296.title": "Live Drive",
+ "quest.2D6F1FAF16DF9296.quest_desc": [
+  "Make a Spark to help transfer Mana around"
+ ],
+ "reward.5FAA3317F11FC5C8.title": "$2,700 · 2× Super Potion",
+ "quest.26125AD5EA578719.title": "Just Be Friends",
+ "quest.26125AD5EA578719.quest_desc": [
+  "Make a Tiny Potato and pet it"
+ ],
+ "reward.70BB7513B07B4A1A.title": "$2,700 · 2× Super Potion",
+ "quest.2E36938B2F8CC3C2.title": "A Realistical Logical Ideologist",
+ "quest.2E36938B2F8CC3C2.quest_desc": [
+  "Open a Lexica Botania and have a look through the entries"
+ ],
+ "reward.37C4F150E3014F8B.title": "$1,300 · 3× Potion",
+ "quest.4D9E19FD63B5BC19.title": "Botania Challenges",
+ "quest.4D9E19FD63B5BC19.quest_desc": [
+  "Challenges for the advanced botanist"
+ ],
+ "reward.16598D7231612568.title": "$5,000 · 2× Hyper Potion",
+ "quest.28D90D7DFC026FB8.title": "That's Why I Baked Bread",
+ "quest.28D90D7DFC026FB8.quest_desc": [
+  "Send the elves bread"
+ ],
+ "reward.2B8122AA39B0316A.title": "$60,300 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.4BB2704D350E8853.title": "King",
+ "quest.4BB2704D350E8853.quest_desc": [
+  "Kill one of every Loonium-spawned monster"
+ ],
+ "reward.1F1179F14E01407A.title": "$60,300 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.55221B1886362025.title": "At the Mercy of a Dream",
+ "quest.55221B1886362025.quest_desc": [
+  "Summon and slay an empowered Gaia Guardian in a Ritual of Gaia II"
+ ],
+ "reward.5698788D05ACBC85.title": "$60,300 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.236F1FBE54918EA8.title": "Angel of Death",
+ "quest.236F1FBE54918EA8.quest_desc": [
+  "Be rewarded the Eye of the Flügel for a heroic feat"
+ ],
+ "reward.4F803AA7133536CD.title": "$68,700 · 1× Ability Patch · 5× Exp. Candy XL",
+ "quest.372DA1DCE4B8972A.title": "Innocentia",
+ "quest.372DA1DCE4B8972A.quest_desc": [
+  "Be rewarded The Fruit of Grisaia for a heroic feat"
+ ],
+ "reward.2D58822A79C6A5FB.title": "$68,700 · 1× Ability Patch · 5× Exp. Candy XL",
+ "quest.5525495E79B52AD0.title": "A Fake, Fake Psychotropic",
+ "quest.5525495E79B52AD0.quest_desc": [
+  "Be rewarded the Key of the King's Law for a heroic feat"
+ ],
+ "reward.7AD994CE869DB6A7.title": "$68,700 · 1× Ability Patch · 5× Exp. Candy XL",
+ "quest.3BF143B92B406702.title": "Arithmetic",
+ "quest.3BF143B92B406702.quest_desc": [
+  "Be rewarded the Ring of Loki for a heroic feat"
+ ],
+ "reward.1E31D33DA7AC7110.title": "$68,700 · 1× Ability Patch · 5× Exp. Candy XL",
+ "quest.7A2BF372E07511B8.title": "Hand in Hand",
+ "quest.7A2BF372E07511B8.quest_desc": [
+  "Place over 255 additional blocks at once with the Ring of Loki"
+ ],
+ "reward.1A0DE45B236719EB.title": "$78,800 · 1× Ability Patch · 5× Exp. Candy XL",
+ "quest.2EEF610D34A2177C.title": "Lost Time Memory",
+ "quest.2EEF610D34A2177C.quest_desc": [
+  "Be rewarded the Ring of Odin for a heroic feat"
+ ],
+ "reward.43DF5C27E1BCA1E3.title": "$68,700 · 1× Ability Patch · 5× Exp. Candy XL",
+ "quest.24E2D37DCB818796.title": "Decorator",
+ "quest.24E2D37DCB818796.quest_desc": [
+  "Put to use The Pinkinator"
+ ],
+ "reward.24E24B540B2FEF6B.title": "$68,700 · 1× Ability Patch · 5× Exp. Candy XL",
+ "quest.58C02B86D05DC887.title": "One Step Layered",
+ "quest.58C02B86D05DC887.quest_desc": [
+  "Be rewarded the Ring of Thor for a heroic feat"
+ ],
+ "reward.1033EC8C27634D7E.title": "$68,700 · 1× Ability Patch · 5× Exp. Candy XL",
+ "quest.22714D86F95D947E.title": "Mythologia's End",
+ "quest.22714D86F95D947E.quest_desc": [
+  "Slay a Gaia Guardian without wearing any armor at any point during the fight"
+ ],
+ "reward.12BB913A8089D2F9.title": "$60,300 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.5F782B216C43BF6B.title": "Out of Step",
+ "quest.5F782B216C43BF6B.quest_desc": [
+  "Raise the ground up to the sky with a Power XX Shard of Laputa"
+ ],
+ "reward.305FBCFE8B60648D.title": "$60,300 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.6365A73A9AEA9919.title": "Deja Vu",
+ "quest.6365A73A9AEA9919.quest_desc": [
+  "Discover the Daybloom Motif or Nightshade Motif"
+ ],
+ "reward.63F68E6A51B5FED2.title": "$60,300 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.2BB4CD2DE9DB3D10.title": "A Tale of Six Trillion Years and a Night",
+ "quest.2BB4CD2DE9DB3D10.quest_desc": [
+  "Dig through the world using a rank SS Terra Shatterer"
+ ],
+ "reward.2F03FC31A5684714.title": "$60,300 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.13B9CD7B62142510.title": "Invader Girl",
+ "quest.13B9CD7B62142510.quest_desc": [
+  "Successfully request 65,536 of a single item in a Corporea Index"
+ ],
+ "reward.36C501EFE9302451.title": "$60,300 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.55334B2DA13B4C16.title": "Blessing",
+ "quest.55334B2DA13B4C16.quest_desc": [
+  "Celebrate Tiny Potato's Birthday on July 19th"
+ ],
+ "reward.339932FED4539957.title": "$60,300 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.13DBFD2CC13D8040.title": "Iron's Spells 'n Spellbooks",
+ "quest.13DBFD2CC13D8040.quest_desc": [
+  "There's more than meets the eye to this world..."
+ ],
+ "reward.62EF5056BC33EEDD.title": "$1,000 · 3× Potion",
+ "quest.66F0D22DF4F5BD2A.title": "Tools of the Trade",
+ "quest.66F0D22DF4F5BD2A.quest_desc": [
+  "Acquire any type of ink."
+ ],
+ "reward.4DEB3CB657B55263.title": "$1,800 · 2× Super Potion",
+ "quest.4B6B0D2D990DC89D.title": "Premium!",
+ "quest.4B6B0D2D990DC89D.quest_desc": [
+  "Acquire legendary ink."
+ ],
+ "reward.51CFB9E837764E6B.title": "$26,700 · 2× Max Revive · 3× Rare Candy",
+ "quest.4E490DEEE110B299.title": "Quaint Scribe",
+ "quest.4E490DEEE110B299.quest_desc": [
+  "Craft an Inscription Table"
+ ],
+ "reward.70396E8B6D1FD787.title": "$1,800 · 2× Super Potion",
+ "quest.66E76E19189957F5.title": "New Age Librarian",
+ "quest.66E76E19189957F5.quest_desc": [
+  "Craft a Scroll Forge"
+ ],
+ "reward.376E9008B5BF6675.title": "$8,900 · 3× Hyper Potion · 5× Ultra Ball",
+ "quest.339906C17286FFF2.title": "It's Purple!",
+ "quest.339906C17286FFF2.quest_desc": [
+  "Craft an Arcane Anvil"
+ ],
+ "reward.375273FFCEC878FA.title": "$36,800 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.26961FF80353F47C.title": "And so a Quest Begins!",
+ "quest.26961FF80353F47C.quest_desc": [
+  "Craft a wayward compass, and find out where it leads..."
+ ],
+ "reward.4680B19C880B192A.title": "$6,100 · 3× Hyper Potion · 5× Ultra Ball",
+ "quest.67386F4D45E815FF.title": "Dungeon Delving",
+ "quest.67386F4D45E815FF.quest_desc": [
+  "Enter the Catacombs"
+ ],
+ "reward.45A379286E3EB31F.title": "$2,700 · 2× Super Potion",
+ "quest.3261D1728F86D056.title": "Magery",
+ "quest.3261D1728F86D056.quest_desc": [
+  "Equip a spell book."
+ ],
+ "reward.69590E4690183BB5.title": "$1,800 · 2× Super Potion",
+ "quest.5B04EEA1C2166B02.title": "Defunct Machinery",
+ "quest.5B04EEA1C2166B02.quest_desc": [
+  "Obtain a Blaze Instruction Manual."
+ ],
+ "reward.4B738B5E20C19F65.title": "$2,700 · 2× Super Potion",
+ "quest.3D0EC50DDF558D08.title": "Necronomicon",
+ "quest.3D0EC50DDF558D08.quest_desc": [
+  "Acquire the Dead King's unique tome of tricks."
+ ],
+ "reward.683F0C4A97307681.title": "$26,700 · 2× Max Revive · 3× Rare Candy",
+ "quest.6577D30E3CD677F2.title": "Grimoire of Evokation",
+ "quest.6577D30E3CD677F2.quest_desc": [
+  "Obtain the unique spell book from the illagers."
+ ],
+ "reward.3DE9F563507F130B.title": "$26,700 · 2× Max Revive · 3× Rare Candy",
+ "quest.26ECF2A873E4E11B.title": "Knowledge Unchained",
+ "quest.26ECF2A873E4E11B.quest_desc": [
+  "Craft the Ironbound Tome."
+ ],
+ "reward.23D51C26DE1ACF04.title": "$2,700 · 2× Super Potion",
+ "quest.4F974287B7434D30.title": "Getting the Hang of It",
+ "quest.4F974287B7434D30.quest_desc": [
+  "Craft an Apprentice's Spell Book."
+ ],
+ "reward.738F45D098652A68.title": "$3,700 · 2× Hyper Potion",
+ "quest.15BCD40742A6702F.title": "Master Enchanter",
+ "quest.15BCD40742A6702F.quest_desc": [
+  "Craft an Enchanted Spell Book."
+ ],
+ "reward.3A7B8DFF44E7DB41.title": "$15,100 · 2× Rare Candy · 2× Exp. Candy L",
+ "quest.5A270CD31744657B.title": "A piece of Yourself",
+ "quest.5A270CD31744657B.quest_desc": [
+  "Craft the Vampiric Spellbook"
+ ],
+ "reward.494496675B889403.title": "$53,600 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.272B365DA25BA719.title": "Elder Power",
+ "quest.272B365DA25BA719.quest_desc": [
+  "Craft the Dragonskin Spell Book."
+ ],
+ "reward.3027E3864CA07B92.title": "$53,600 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.6B834C0BD61AD240.title": "Cold to the Touch",
+ "quest.6B834C0BD61AD240.quest_desc": [
+  "Craft the Frostbranded Book"
+ ],
+ "reward.7407EB01386FAE58.title": "$53,600 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.7DEDE1ABE2122757.title": "Ancient Knowledge",
+ "quest.7DEDE1ABE2122757.quest_desc": [
+  "Restore the Ancient Codex."
+ ],
+ "reward.44258AD3FAA75C3A.title": "$53,600 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.773D118C8A97D52D.title": "How long's this been here?",
+ "quest.773D118C8A97D52D.quest_desc": [
+  "Obtain a Rotten Spell Book."
+ ],
+ "reward.77612DB74B149EA7.title": "$2,700 · 2× Super Potion",
+ "quest.2EE5B73C916EF27C.title": "One with Nature",
+ "quest.2EE5B73C916EF27C.quest_desc": [
+  "Obtain a Druidic Tome."
+ ],
+ "reward.65B91284AC10EF26.title": "$3,700 · 2× Hyper Potion",
+ "quest.72FC828992E03969.title": "Enlightenment",
+ "quest.72FC828992E03969.quest_desc": [
+  "Obtain a Villager Bible."
+ ],
+ "reward.78B2AA14E9A8EE5F.title": "$2,700 · 2× Super Potion",
+ "quest.673A5835205D8084.title": "No Longer Short-Staffed",
+ "quest.673A5835205D8084.quest_desc": [
+  "Acquire a Staff casting implement. Use to Cast!"
+ ],
+ "reward.783F58B5F1C27531.title": "$1,800 · 2× Super Potion",
+ "quest.3E154A86F2A3A926.title": "Quite the Walking Stick",
+ "quest.3E154A86F2A3A926.quest_desc": [
+  "Acquire an Artificer's Cane."
+ ],
+ "reward.1A7ECDADE4CA5C3A.title": "$2,700 · 2× Super Potion",
+ "quest.276ACC32BEDBB1F8.title": "Staff of Blood",
+ "quest.276ACC32BEDBB1F8.quest_desc": [
+  "Acquire the Dead King's scepter."
+ ],
+ "reward.6B9A3BDA5F7A990E.title": "$26,700 · 2× Max Revive · 3× Rare Candy",
+ "quest.1FFD59CEDB74B8BB.title": "Mournful Magic",
+ "quest.1FFD59CEDB74B8BB.quest_desc": [
+  "Construct an Ice Staff."
+ ],
+ "reward.115E1432BAE9FF4F.title": "$2,700 · 2× Super Potion",
+ "quest.13A88B52BC18C14D.title": "Shocking Discovery",
+ "quest.13A88B52BC18C14D.quest_desc": [
+  "Transform a Lightning Rod into a Rod O' Lightning... And hopefully survive the process."
+ ],
+ "reward.6544D9542EE3CA45.title": "$2,700 · 2× Super Potion",
+ "quest.291A8DFC4DC2DA68.title": "Ancient Beckonings",
+ "quest.291A8DFC4DC2DA68.quest_desc": [
+  "Forge a fiery staff from Pyrium"
+ ],
+ "reward.29D3C0BF75C14AD2.title": "$26,700 · 2× Max Revive · 3× Rare Candy",
+ "quest.72F5B90804502BDE.title": "A Fool's Folly",
+ "quest.72F5B90804502BDE.quest_desc": [
+  "Anger a wizard by looting a nearby chest"
+ ],
+ "reward.3C4A47B7E6CB0FEB.title": "$1,800 · 2× Super Potion",
+ "quest.7F8F2B7F0E9BEA94.title": "Spell Battery",
+ "quest.7F8F2B7F0E9BEA94.quest_desc": [
+  "Get a Mana Tablet: Iron's Spells draw on the Botania mana you carry, and the tablet holds 500,000."
+ ],
+ "reward.31ECDF4ACFCB2307.title": "$1,300 · 3× Potion",
+ "quest.67498F8577746807.title": "A Deeper Well",
+ "quest.67498F8577746807.quest_desc": [
+  "Wear a Greater Band of Mana: 2,000,000 more mana for your spells."
+ ],
+ "reward.4BBDE451E2415A2C.title": "$14,500 · 2× Rare Candy · 2× Exp. Candy L",
+ "quest.6C81C3259BDDCCA7.title": "Frieren's Staff",
+ "quest.6C81C3259BDDCCA7.quest_desc": [
+  "Hold Frieren's Staff. It learns from every spell you cast with it."
+ ],
+ "reward.183FE9DBA1F4EA46.title": "$2,000 · 2× Super Potion",
+ "quest.55B62F16D71F9D58.title": "First Spell",
+ "quest.55B62F16D71F9D58.quest_desc": [
+  "Cast a spell: staff, spell book or scroll."
+ ],
+ "reward.6ACA53D2070D1813.title": "$1,000 · 3× Potion",
+ "quest.1821922FFEA83F50.title": "Practised Caster",
+ "quest.1821922FFEA83F50.quest_desc": [
+  "Cast 100 spells."
+ ],
+ "reward.6EF544DCBFC34A3F.title": "$8,900 · 3× Hyper Potion · 5× Ultra Ball",
+ "quest.7366AC091CE7578E.title": "Archmage",
+ "quest.7366AC091CE7578E.quest_desc": [
+  "Cast 1,000 spells."
+ ],
+ "reward.12D35C21CA7160BF.title": "$56,900 · 1× Ability Capsule · 5× Rare Candy",
+ "quest.23FD6369E90C6CE3.title": "Mana Flows",
+ "quest.23FD6369E90C6CE3.quest_desc": [
+  "Spend 100,000 Botania mana on spells."
+ ],
+ "reward.1EDC4771E14740E7.title": "$1,700 · 2× Super Potion",
+ "quest.5C5E2E196439F04F.title": "A Million Sparks",
+ "quest.5C5E2E196439F04F.quest_desc": [
+  "Spend 1,000,000 Botania mana on spells."
+ ],
+ "reward.147238FF8056BB9D.title": "$10,000 · 3× Hyper Potion · 5× Ultra Ball",
+ "quest.47CD4BA7309697F9.title": "Mana Tide",
+ "quest.47CD4BA7309697F9.quest_desc": [
+  "Spend 10,000,000 Botania mana on spells."
+ ],
+ "reward.4875A3D7E8C4C2A0.title": "$16,700 · 2× Rare Candy · 2× Exp. Candy L",
+ "quest.39278446C551AD1A.title": "Endless Wellspring",
+ "quest.39278446C551AD1A.quest_desc": [
+  "Spend 100,000,000 Botania mana on spells."
+ ],
+ "reward.1363BF6CDFCA3E86.title": "$78,800 · 1× Ability Patch · 5× Exp. Candy XL",
+ "quest.44C33EE1918C3C20.title": "Full Overcharge",
+ "quest.44C33EE1918C3C20.quest_desc": [
+  "Overcharge a spell all the way: Mana Overcharge pours 250,000 mana into your next spell for x5 power."
+ ],
+ "reward.5D898AA141FF52D1.title": "$12,300 · 2× Rare Candy · 2× Exp. Candy L",
+ "quest.6DE699C9D3A872AB.title": "Unbroken Stream",
+ "quest.6DE699C9D3A872AB.quest_desc": [
+  "Hold Vollzanbel or Judradjim for 30 seconds. Past the first 5 seconds it drinks more mana every moment."
+ ],
+ "reward.221840E80C519BB1.title": "$53,600 · 1× Ability Capsule · 5× Rare Candy"
 }

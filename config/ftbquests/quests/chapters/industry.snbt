@@ -6074,6 +6074,1339 @@
    "hide_dependency_lines": true
   },
   {
+   "id": "337BDA3155BA11C3",
+   "x": 0.0,
+   "y": 85.5,
+   "icon": {
+    "id": "createnuclear:uranium_powder",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:root",
+     "criterion": "",
+     "id": "13974D398C40B834"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "39F989281F219620",
+     "type": "command",
+     "command": "/gaby book pay {p} 337BDA3155BA11C3",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": []
+  },
+  {
+   "id": "11CCD3825DECFEE7",
+   "x": 1.5,
+   "y": 77.4,
+   "icon": {
+    "id": "createnuclear:uranium_powder",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:automatic_uranium",
+     "criterion": "",
+     "id": "707487F859D66EA9"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "68DD152E0B0E36EE",
+     "type": "command",
+     "command": "/gaby book pay {p} 11CCD3825DECFEE7",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "337BDA3155BA11C3"
+   ],
+   "shape": "diamond",
+   "size": 1.2,
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "4DE1618C68DE9924",
+   "x": 1.5,
+   "y": 78.6,
+   "icon": {
+    "id": "createnuclear:nitrate",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:chemistry_101",
+     "criterion": "",
+     "id": "7F573957A4F17193"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "57DD8A8C8082C8FD",
+     "type": "command",
+     "command": "/gaby book pay {p} 4DE1618C68DE9924",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "337BDA3155BA11C3"
+   ]
+  },
+  {
+   "id": "72675C6E0ACE9A9C",
+   "x": 3.0,
+   "y": 78.6,
+   "icon": {
+    "id": "createnuclear:nitrogen_concentrate",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:getting_concentrated",
+     "criterion": "",
+     "id": "4D09A2ED2E1632FF"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "112D53A6C10476A5",
+     "type": "command",
+     "command": "/gaby book pay {p} 72675C6E0ACE9A9C",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "4DE1618C68DE9924"
+   ]
+  },
+  {
+   "id": "717B09095BB0C332",
+   "x": 4.5,
+   "y": 78.6,
+   "icon": {
+    "id": "createnuclear:cooled_nitrogen_concentrate",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:chill_out",
+     "criterion": "",
+     "id": "3AEEFE994DC8F52F"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5E76AE2CD2E7C738",
+     "type": "command",
+     "command": "/gaby book pay {p} 717B09095BB0C332",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "72675C6E0ACE9A9C"
+   ]
+  },
+  {
+   "id": "5AA0AE145BD04760",
+   "x": 6.0,
+   "y": 78.6,
+   "icon": {
+    "id": "createnuclear:nitrogen_bucket",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:absolute_zero",
+     "criterion": "",
+     "id": "269EF0F6F1DED028"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "64BAC88FD067FE8C",
+     "type": "command",
+     "command": "/gaby book pay {p} 5AA0AE145BD04760",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "717B09095BB0C332"
+   ]
+  },
+  {
+   "id": "77E7CBABFC13EADD",
+   "x": 7.5,
+   "y": 78.6,
+   "icon": {
+    "id": "createnuclear:nitrogen_bucket",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:cryogenic_baptism",
+     "criterion": "",
+     "id": "2CFB583F9FD162A2"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4C1B964AACED84F8",
+     "type": "command",
+     "command": "/gaby book pay {p} 77E7CBABFC13EADD",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "5AA0AE145BD04760"
+   ],
+   "shape": "diamond",
+   "size": 1.2,
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "440EE4B000A532F6",
+   "x": 1.5,
+   "y": 80.4,
+   "icon": {
+    "id": "createnuclear:coal_dust",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:coal_dust",
+     "criterion": "",
+     "id": "79DFA1F9AF1687C0"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "709F9F235F955F5C",
+     "type": "command",
+     "command": "/gaby book pay {p} 440EE4B000A532F6",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "337BDA3155BA11C3"
+   ]
+  },
+  {
+   "id": "4A4FB79D3F0F4E56",
+   "x": 3.0,
+   "y": 79.8,
+   "icon": {
+    "id": "createnuclear:graphene",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:graphene",
+     "criterion": "",
+     "id": "4CC65DA6FC3BEB79"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4CF9A23A2DEC94F1",
+     "type": "command",
+     "command": "/gaby book pay {p} 4A4FB79D3F0F4E56",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "440EE4B000A532F6"
+   ]
+  },
+  {
+   "id": "4673BE796FE5AFB6",
+   "x": 4.5,
+   "y": 79.8,
+   "icon": {
+    "id": "createnuclear:graphite_rod",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:graphite_rod",
+     "criterion": "",
+     "id": "7545FE35F8312070"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "33FAEB324D7B0BC8",
+     "type": "command",
+     "command": "/gaby book pay {p} 4673BE796FE5AFB6",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "4A4FB79D3F0F4E56"
+   ]
+  },
+  {
+   "id": "329B99F4A47989E0",
+   "x": 3.0,
+   "y": 81.0,
+   "icon": {
+    "id": "createnuclear:steel_ingot",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:steel_ingot",
+     "criterion": "",
+     "id": "16FD818436AB23BD"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4347CD02EB90E880",
+     "type": "command",
+     "command": "/gaby book pay {p} 329B99F4A47989E0",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "440EE4B000A532F6"
+   ]
+  },
+  {
+   "id": "549EBA3C262AC447",
+   "x": 1.5,
+   "y": 82.2,
+   "icon": {
+    "id": "createnuclear:enriching_campfire",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:craft_enriching_campfire",
+     "criterion": "",
+     "id": "5ECCEFB8B655303D"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4B8A2A7C38106790",
+     "type": "command",
+     "command": "/gaby book pay {p} 549EBA3C262AC447",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "337BDA3155BA11C3"
+   ]
+  },
+  {
+   "id": "110093A9B1A959A5",
+   "x": 1.5,
+   "y": 84.9,
+   "icon": {
+    "id": "createnuclear:raw_lead",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:raw_lead",
+     "criterion": "",
+     "id": "1A63C14F94814A93"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "413BC86524C6BF8D",
+     "type": "command",
+     "command": "/gaby book pay {p} 110093A9B1A959A5",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "337BDA3155BA11C3"
+   ]
+  },
+  {
+   "id": "423908C10F9D1AB2",
+   "x": 3.0,
+   "y": 84.9,
+   "icon": {
+    "id": "createnuclear:lead_ingot",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:lead_ingot",
+     "criterion": "",
+     "id": "7EF0EBDDDDA5C85C"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "48BAC727A7A036B5",
+     "type": "command",
+     "command": "/gaby book pay {p} 423908C10F9D1AB2",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "110093A9B1A959A5"
+   ]
+  },
+  {
+   "id": "2C259ACAC73A6F29",
+   "x": 4.5,
+   "y": 84.0,
+   "icon": {
+    "id": "createnuclear:default_anti_radiation_helmet",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:anti_radiation_armor",
+     "criterion": "",
+     "id": "1411C141D6AE1963"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "348231A7AC52F552",
+     "type": "command",
+     "command": "/gaby book pay {p} 2C259ACAC73A6F29",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "423908C10F9D1AB2"
+   ]
+  },
+  {
+   "id": "59E620A4C35180B1",
+   "x": 6.0,
+   "y": 83.4,
+   "icon": {
+    "id": "createnuclear:default_anti_radiation_helmet",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:avoiding_cancer",
+     "criterion": "",
+     "id": "7D1AF802D3EB1B38"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "19BF131F9022EA66",
+     "type": "command",
+     "command": "/gaby book pay {p} 59E620A4C35180B1",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "2C259ACAC73A6F29"
+   ]
+  },
+  {
+   "id": "3F9F744DA1C6BF31",
+   "x": 6.0,
+   "y": 84.6,
+   "icon": {
+    "id": "createnuclear:default_anti_radiation_helmet",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:dye_anti_radiation_armor",
+     "criterion": "",
+     "id": "5A996EB8B5FC8604"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6D99128A5455DA90",
+     "type": "command",
+     "command": "/gaby book pay {p} 3F9F744DA1C6BF31",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "2C259ACAC73A6F29"
+   ]
+  },
+  {
+   "id": "7FB9655556464B5C",
+   "x": 4.5,
+   "y": 85.8,
+   "icon": {
+    "id": "createnuclear:reinforced_glass",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:reinforced_glass",
+     "criterion": "",
+     "id": "11C5AD231069FF68"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3DDA235DD18AB00C",
+     "type": "command",
+     "command": "/gaby book pay {p} 7FB9655556464B5C",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "423908C10F9D1AB2"
+   ]
+  },
+  {
+   "id": "44EAB4ED773A3436",
+   "x": 1.5,
+   "y": 87.0,
+   "icon": {
+    "id": "createnuclear:raw_thorium",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:raw_thorium",
+     "criterion": "",
+     "id": "55722027DE865C16"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "27131838A6241383",
+     "type": "command",
+     "command": "/gaby book pay {p} 44EAB4ED773A3436",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "337BDA3155BA11C3"
+   ]
+  },
+  {
+   "id": "524254A9C2F93D6B",
+   "x": 3.0,
+   "y": 87.0,
+   "icon": {
+    "id": "createnuclear:thorium_dust",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:thorium_dust",
+     "criterion": "",
+     "id": "435AD39E6AC5FE3E"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3878EA57E748A256",
+     "type": "command",
+     "command": "/gaby book pay {p} 524254A9C2F93D6B",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "44EAB4ED773A3436"
+   ]
+  },
+  {
+   "id": "62FD5403D902F735",
+   "x": 4.5,
+   "y": 87.0,
+   "icon": {
+    "id": "createnuclear:thorium_bucket",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:thorium_liquid",
+     "criterion": "",
+     "id": "6BE64D43AC126316"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "13D1048A678E3958",
+     "type": "command",
+     "command": "/gaby book pay {p} 62FD5403D902F735",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "524254A9C2F93D6B"
+   ]
+  },
+  {
+   "id": "1A5F27CF4F802F4B",
+   "x": 6.0,
+   "y": 87.0,
+   "icon": {
+    "id": "createnuclear:thorium_ingot",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:thorium_ingot",
+     "criterion": "",
+     "id": "36F049B5A5B30221"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4383EF2B79C6CD2D",
+     "type": "command",
+     "command": "/gaby book pay {p} 1A5F27CF4F802F4B",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "62FD5403D902F735"
+   ]
+  },
+  {
+   "id": "51DE2811CE25FC8E",
+   "x": 7.5,
+   "y": 87.0,
+   "icon": {
+    "id": "createnuclear:thorium_rod",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:thorium_rod",
+     "criterion": "",
+     "id": "110659F656960A9E"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3B9E01F642322E29",
+     "type": "command",
+     "command": "/gaby book pay {p} 51DE2811CE25FC8E",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "1A5F27CF4F802F4B"
+   ]
+  },
+  {
+   "id": "14E346884BC09F2A",
+   "x": 1.5,
+   "y": 88.80000000000001,
+   "icon": {
+    "id": "createnuclear:raw_uranium",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:raw_uranium",
+     "criterion": "",
+     "id": "656F508B55D7BFF3"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1CF7F4921D54C8BD",
+     "type": "command",
+     "command": "/gaby book pay {p} 14E346884BC09F2A",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "337BDA3155BA11C3"
+   ]
+  },
+  {
+   "id": "4F3A106FDF59C752",
+   "x": 3.0,
+   "y": 88.80000000000001,
+   "icon": {
+    "id": "createnuclear:uranium_powder",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:uranium_powder",
+     "criterion": "",
+     "id": "7614F4262981BA36"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "271F54AD8A15778F",
+     "type": "command",
+     "command": "/gaby book pay {p} 4F3A106FDF59C752",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "14E346884BC09F2A"
+   ]
+  },
+  {
+   "id": "1D4C3F9065D6F3D0",
+   "x": 4.5,
+   "y": 88.80000000000001,
+   "icon": {
+    "id": "createnuclear:uranium_bucket",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:uranium_liquid",
+     "criterion": "",
+     "id": "1938BBBF53781A12"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "12AD522E74B2016B",
+     "type": "command",
+     "command": "/gaby book pay {p} 1D4C3F9065D6F3D0",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "4F3A106FDF59C752"
+   ]
+  },
+  {
+   "id": "40A9EB09EB48E485",
+   "x": 6.0,
+   "y": 88.80000000000001,
+   "icon": {
+    "id": "createnuclear:yellowcake",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:yellowcake",
+     "criterion": "",
+     "id": "6DCF8634C71F23E0"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3A22D965EFCC49F5",
+     "type": "command",
+     "command": "/gaby book pay {p} 40A9EB09EB48E485",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "1D4C3F9065D6F3D0"
+   ]
+  },
+  {
+   "id": "797CABDB1A93E400",
+   "x": 7.5,
+   "y": 88.2,
+   "icon": {
+    "id": "createnuclear:yellowcake",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:crunchy_uranium",
+     "criterion": "",
+     "id": "66A831E90C4633B0"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "33A15A87FE7D81AA",
+     "type": "command",
+     "command": "/gaby book pay {p} 797CABDB1A93E400",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "40A9EB09EB48E485"
+   ],
+   "shape": "diamond",
+   "size": 1.2,
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "18D51D4398FAF6C2",
+   "x": 7.5,
+   "y": 89.4,
+   "icon": {
+    "id": "createnuclear:enriched_yellowcake",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:enriched_yellowcake",
+     "criterion": "",
+     "id": "34CC7388EC506DE1"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5B276C4AA6D72167",
+     "type": "command",
+     "command": "/gaby book pay {p} 18D51D4398FAF6C2",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "40A9EB09EB48E485"
+   ]
+  },
+  {
+   "id": "3A6E8C96D1F78CEC",
+   "x": 9.0,
+   "y": 89.4,
+   "icon": {
+    "id": "createnuclear:uranium_rod",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:uranium_rod",
+     "criterion": "",
+     "id": "5E84942E6ED4A856"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6FAA554D6C1DB1E4",
+     "type": "command",
+     "command": "/gaby book pay {p} 3A6E8C96D1F78CEC",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "18D51D4398FAF6C2"
+   ]
+  },
+  {
+   "id": "15E5E14823F60A92",
+   "x": 1.5,
+   "y": 93.6,
+   "icon": {
+    "id": "createnuclear:reactor_casing",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:reactor_casing",
+     "criterion": "",
+     "id": "6C5B865C2CD98C14"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7C109E29FF00759E",
+     "type": "command",
+     "command": "/gaby book pay {p} 15E5E14823F60A92",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "337BDA3155BA11C3"
+   ]
+  },
+  {
+   "id": "66CA2B438019DFCF",
+   "x": 3.0,
+   "y": 90.6,
+   "icon": {
+    "id": "createnuclear:reactor_rod_input",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:feeding_the_reactor",
+     "criterion": "",
+     "id": "3A30914E52E4219D"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "21C8C487919F505A",
+     "type": "command",
+     "command": "/gaby book pay {p} 66CA2B438019DFCF",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "15E5E14823F60A92"
+   ]
+  },
+  {
+   "id": "29BEDAC080F0BBB1",
+   "x": 4.5,
+   "y": 90.6,
+   "icon": {
+    "id": "createnuclear:reactor_fluid_input",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:fueling_the_reactor",
+     "criterion": "",
+     "id": "5BA1873AAEB32786"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6709A6314566E8F5",
+     "type": "command",
+     "command": "/gaby book pay {p} 29BEDAC080F0BBB1",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "66CA2B438019DFCF"
+   ]
+  },
+  {
+   "id": "342B307D5331B195",
+   "x": 6.0,
+   "y": 90.6,
+   "icon": {
+    "id": "createnuclear:reactor_output",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:unlimited_power",
+     "criterion": "",
+     "id": "514CA6C14001AA5F"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "76079B55EE0D0DD5",
+     "type": "command",
+     "command": "/gaby book pay {p} 342B307D5331B195",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "29BEDAC080F0BBB1"
+   ]
+  },
+  {
+   "id": "2E426B46C61F04C7",
+   "x": 3.0,
+   "y": 93.0,
+   "icon": {
+    "id": "createnuclear:reactor_controller",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:reactor_controller",
+     "criterion": "",
+     "id": "14700D5C8B7C1937"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2FA8D1186FE8524B",
+     "type": "command",
+     "command": "/gaby book pay {p} 2E426B46C61F04C7",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "15E5E14823F60A92"
+   ]
+  },
+  {
+   "id": "1A09FFDD3E09257A",
+   "x": 4.5,
+   "y": 91.8,
+   "icon": {
+    "id": "createnuclear:autunite",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:no_time_to_die",
+     "criterion": "",
+     "id": "3FAAC0791C25793C"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7E402332F076C470",
+     "type": "command",
+     "command": "/gaby book pay {p} 1A09FFDD3E09257A",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "2E426B46C61F04C7"
+   ]
+  },
+  {
+   "id": "271ACD3E16C3E9B0",
+   "x": 4.5,
+   "y": 93.0,
+   "icon": {
+    "id": "createnuclear:reactor_blueprint_item",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:reactor_blueprint",
+     "criterion": "",
+     "id": "6BF38ED0FF183B3D"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "25AB2CEC2E420566",
+     "type": "command",
+     "command": "/gaby book pay {p} 271ACD3E16C3E9B0",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "2E426B46C61F04C7"
+   ]
+  },
+  {
+   "id": "24444BD14E7983D9",
+   "x": 4.5,
+   "y": 94.2,
+   "icon": {
+    "id": "createnuclear:reactor_controller",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:t1",
+     "criterion": "",
+     "id": "2F02C712E6416FC5"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "23AE75873E127532",
+     "type": "command",
+     "command": "/gaby book pay {p} 24444BD14E7983D9",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "2E426B46C61F04C7"
+   ],
+   "shape": "diamond",
+   "size": 1.2
+  },
+  {
+   "id": "6C7CF28E316654C1",
+   "x": 6.0,
+   "y": 94.2,
+   "icon": {
+    "id": "createnuclear:reactor_controller",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:t2",
+     "criterion": "",
+     "id": "28817468C2FC3115"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "19B65B75C1675C9B",
+     "type": "command",
+     "command": "/gaby book pay {p} 6C7CF28E316654C1",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24444BD14E7983D9"
+   ],
+   "shape": "diamond",
+   "size": 1.2
+  },
+  {
+   "id": "7C1C53705C5EE0F6",
+   "x": 7.5,
+   "y": 94.2,
+   "icon": {
+    "id": "createnuclear:reactor_controller",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:t3",
+     "criterion": "",
+     "id": "52E67A2F83BF1ABD"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4C90C38033A27829",
+     "type": "command",
+     "command": "/gaby book pay {p} 7C1C53705C5EE0F6",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "6C7CF28E316654C1"
+   ],
+   "shape": "diamond",
+   "size": 1.2
+  },
+  {
+   "id": "6D6430007E040954",
+   "x": 3.0,
+   "y": 95.4,
+   "icon": {
+    "id": "createnuclear:reactor_core",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:reactor_core",
+     "criterion": "",
+     "id": "58675F76ED4BDF90"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1B7CF34646FA73D3",
+     "type": "command",
+     "command": "/gaby book pay {p} 6D6430007E040954",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "15E5E14823F60A92"
+   ]
+  },
+  {
+   "id": "796F92774774DE2B",
+   "x": 4.5,
+   "y": 95.4,
+   "icon": {
+    "id": "createnuclear:reactor_cooler",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:reactor_cooler",
+     "criterion": "",
+     "id": "7284AB561BF0E207"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2592F32DC4829529",
+     "type": "command",
+     "command": "/gaby book pay {p} 796F92774774DE2B",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "6D6430007E040954"
+   ]
+  },
+  {
+   "id": "27E9A372CFB7D969",
+   "x": 6.0,
+   "y": 95.4,
+   "icon": {
+    "id": "createnuclear:reactor_frame",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:reactor_frame",
+     "criterion": "",
+     "id": "5116E873747FD48D"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4C9E12A1053DE1BB",
+     "type": "command",
+     "command": "/gaby book pay {p} 27E9A372CFB7D969",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "796F92774774DE2B"
+   ]
+  },
+  {
+   "id": "6C3B9904688FBBBE",
+   "x": 3.0,
+   "y": 96.6,
+   "icon": {
+    "id": "createnuclear:reactor_alarm",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "createnuclear:silence_the_core",
+     "criterion": "",
+     "id": "18C1767DD7118D37"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1B4F0F0729EB39E6",
+     "type": "command",
+     "command": "/gaby book pay {p} 6C3B9904688FBBBE",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "15E5E14823F60A92"
+   ]
+  },
+  {
    "id": "7CEA84644D774ED3",
    "x": 36.0,
    "y": 11.25,

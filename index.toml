@@ -110,7 +110,7 @@ hash = "c69e6b4f6573f844a69d2a2fe2661639f3d89327c10438cc4fa11eae1c2e7c65"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "56fe0d125471ac78abc4fd1832141f9c41e30fe812626c99cac6d74cac1d3b58"
+hash = "20c9c65cd4041fe3ff07161197e4f460f9ac51ac8d7d8a633c532853eaaeb4ed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gyms.snbt"
@@ -118,11 +118,15 @@ hash = "da2f205dae0fb7a2e2a443a9d12f5e6a7ba927fb476e0aeab95df8fca085ece0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industry.snbt"
-hash = "af54af3bf6172039d7f6d6960f68c63d02a979b3be7124593b41975050c5a869"
+hash = "863a520e7dfb90462ded7e67a296517fd993307ebc4bcdec71c28d4e8a91d054"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/magic.snbt"
+hash = "099df0512eaebe629728543a7e28cd39581a80b66db98ac88004259f6615f856"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/minecraft.snbt"
-hash = "9b5d1d4236549e1277edd20e9ab376783e9d1e9f3a9016e19edafae7b49858d7"
+hash = "96e17b77d9ff43e683d04a3b6cf4a2a354dda775567303ab0f4a7bf3d6717baf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/town.snbt"
@@ -134,11 +138,11 @@ hash = "ccdb63e92199fdb87e2ed0b7bc4bfbc31c90a88cd6d84877d2da64d9efc33a46"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "bc8ec1388d8a0e6536364c4c87a83caa70bac8263a0cb0ddd875d2634b3316b5"
+hash = "43c23d29bd0a992e64ed8667bcf2f7886cde912b6015625017df1207da04ba06"
 
 [[files]]
 file = "config/ftbquests/quests/lang/es_es.snbt"
-hash = "f12e2942b3f98bb6b4fc73a6e2440cf91534626d047b585bb132d4cb730b6854"
+hash = "6f19b61d5cf353b504dfa4e2de7a4ec28d99f0e3b3f9ddbcc511f510b94a148c"
 
 [[files]]
 file = "config/global_packs.toml"
@@ -13702,12 +13706,12 @@ metafile = true
 
 [[files]]
 file = "mods/gaby-battleui-0-8-0.pw.toml"
-hash = "771e0372e969130b17e255d72f4393cc0047805394f4733473c723c22fb41d70"
+hash = "d8eb73af1e8a64bf28092d652e91be6920587e7f52acf0469fcd8a67b1854fcf"
 metafile = true
 
 [[files]]
 file = "mods/gaby-core-0-8-0.pw.toml"
-hash = "44685ae9f73236ef60ff667893ff50dcaa195c9f9cb0a3c3f360a2dd982f873c"
+hash = "4cd2af0b90307d59ad8a33fcf79ba9eb5dd8709953acd879a4cc5f95c880c43a"
 metafile = true
 
 [[files]]
@@ -13727,7 +13731,7 @@ metafile = true
 
 [[files]]
 file = "mods/grandteleport-neoforge-1-21-1-neoforge-1-0-1.pw.toml"
-hash = "9f07994eaed0ad301340c90eea2ce23ea2464f27f23806e610815dd7f2564f20"
+hash = "91b4d6b47f43b5ca665353c2574e294158151752e2fc5154bba84f2af40e17f6"
 metafile = true
 
 [[files]]

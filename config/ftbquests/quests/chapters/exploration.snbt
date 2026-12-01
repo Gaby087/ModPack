@@ -5221,9 +5221,1823 @@
    ]
   },
   {
+   "id": "52AA8CFEE59B874D",
+   "x": 0.0,
+   "y": 63.6,
+   "icon": {
+    "id": "simplyswords:runic_tablet",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:simplyswords",
+     "criterion": "",
+     "id": "7810939F2C3CA67D"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "25B67EB22B6F951C",
+     "type": "command",
+     "command": "/gaby book pay {p} 52AA8CFEE59B874D",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": []
+  },
+  {
+   "id": "24E5F33C0D4AAC4E",
+   "x": 1.5,
+   "y": 63.6,
+   "icon": {
+    "id": "simplyswords:runic_longsword",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:runic_weapon",
+     "criterion": "",
+     "id": "3D5A78B5C7C85A17"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7D9BBD12D4B65FDF",
+     "type": "command",
+     "command": "/gaby book pay {p} 24E5F33C0D4AAC4E",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "52AA8CFEE59B874D"
+   ]
+  },
+  {
+   "id": "347FF47C0A88B7E9",
+   "x": 3.0,
+   "y": 66.0,
+   "icon": {
+    "id": "simplyswords:arcanethyst",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:arcanethyst",
+     "criterion": "",
+     "id": "64CD5F1F04265A74"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7F55450EDCE3F91A",
+     "type": "command",
+     "command": "/gaby book pay {p} 347FF47C0A88B7E9",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "339AF8257F63D0BE",
+   "x": 3.0,
+   "y": 67.2,
+   "icon": {
+    "id": "simplyswords:bloodwake",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:bloodwake",
+     "criterion": "",
+     "id": "264F3935E4AD44E6"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1EC2EB4A32246E8F",
+     "type": "command",
+     "command": "/gaby book pay {p} 339AF8257F63D0BE",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "201CFD6237DAA217",
+   "x": 3.0,
+   "y": 68.4,
+   "icon": {
+    "id": "simplyswords:bramblethorn",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:bramblethorn",
+     "criterion": "",
+     "id": "26D638CFD415AAB6"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "59DC4B160E539E1D",
+     "type": "command",
+     "command": "/gaby book pay {p} 201CFD6237DAA217",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "2ECEF71E5D09497E",
+   "x": 3.0,
+   "y": 69.6,
+   "icon": {
+    "id": "simplyswords:brimstone_claymore",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:brimstone",
+     "criterion": "",
+     "id": "493BD6476271C531"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "63EBBE30D99B8699",
+     "type": "command",
+     "command": "/gaby book pay {p} 2ECEF71E5D09497E",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "429B9F962B06872B",
+   "x": 3.0,
+   "y": 70.8,
+   "icon": {
+    "id": "simplyswords:caelestis",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:caelestis",
+     "criterion": "",
+     "id": "35E083A04F262B34"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "22EFECFEF25B6F0B",
+     "type": "command",
+     "command": "/gaby book pay {p} 429B9F962B06872B",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "25F07EAA2EE71E1B",
+   "x": 3.0,
+   "y": 72.0,
+   "icon": {
+    "id": "simplyswords:chompolotl",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:chompolotl",
+     "criterion": "",
+     "id": "201519AADAC5A690"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "146E1004E496538F",
+     "type": "command",
+     "command": "/gaby book pay {p} 25F07EAA2EE71E1B",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "16B6BF66365C359A",
+   "x": 3.0,
+   "y": 73.2,
+   "icon": {
+    "id": "simplyswords:dawnquiver",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:dawnquiver",
+     "criterion": "",
+     "id": "5F19F4BF3DCB1B2D"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1CE145D7F0AF088E",
+     "type": "command",
+     "command": "/gaby book pay {p} 16B6BF66365C359A",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "shape": "gear",
+   "size": 1.5,
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "2D7B73AD9675338C",
+   "x": 3.0,
+   "y": 52.8,
+   "icon": {
+    "id": "simplyswords:decaying_relic",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:decaying_relic",
+     "criterion": "",
+     "id": "1291426EC7B5DF92"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2EF748F7319A3E0D",
+     "type": "command",
+     "command": "/gaby book pay {p} 2D7B73AD9675338C",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "71F3093A013AC3C4",
+   "x": 4.5,
+   "y": 51.6,
+   "icon": {
+    "id": "simplyswords:magiblade",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:magiblade",
+     "criterion": "",
+     "id": "134472B697869BA0"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "31692FC074A85CB0",
+     "type": "command",
+     "command": "/gaby book pay {p} 71F3093A013AC3C4",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "2D7B73AD9675338C"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "6B87259B5BD65C24",
+   "x": 4.5,
+   "y": 52.8,
+   "icon": {
+    "id": "simplyswords:magiscythe",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:magiscythe",
+     "criterion": "",
+     "id": "404216B7346542D7"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "261571E9C7DA87B5",
+     "type": "command",
+     "command": "/gaby book pay {p} 6B87259B5BD65C24",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "2D7B73AD9675338C"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "6D4B6BDD9DB24BC5",
+   "x": 4.5,
+   "y": 54.0,
+   "icon": {
+    "id": "simplyswords:magispear",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:magispear",
+     "criterion": "",
+     "id": "145BC8CEBC0D2697"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "35D8323086D66A17",
+     "type": "command",
+     "command": "/gaby book pay {p} 6D4B6BDD9DB24BC5",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "2D7B73AD9675338C"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "1217052BF164D1A7",
+   "x": 3.0,
+   "y": 55.8,
+   "icon": {
+    "id": "simplyswords:dormant_relic",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:dormant_relic",
+     "criterion": "",
+     "id": "23C2019A436203F0"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4D729B5E13B5D977",
+     "type": "command",
+     "command": "/gaby book pay {p} 1217052BF164D1A7",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "76E53B132397AD5D",
+   "x": 4.5,
+   "y": 55.2,
+   "icon": {
+    "id": "simplyswords:dormant_relic",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:harbinger",
+     "criterion": "",
+     "id": "418CA8A6D0DF9E2D"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4A8D5EEA74345DBB",
+     "type": "command",
+     "command": "/gaby book pay {p} 76E53B132397AD5D",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "1217052BF164D1A7"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "138E0B348B511946",
+   "x": 4.5,
+   "y": 56.4,
+   "icon": {
+    "id": "simplyswords:dormant_relic",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:sunfire",
+     "criterion": "",
+     "id": "1D6A5EBB64C1ABD8"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "184ECEB1541DEA8E",
+     "type": "command",
+     "command": "/gaby book pay {p} 138E0B348B511946",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "1217052BF164D1A7"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "501C83259C13738A",
+   "x": 3.0,
+   "y": 74.4,
+   "icon": {
+    "id": "simplyswords:emberblade",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:emberblade",
+     "criterion": "",
+     "id": "1B5E3633B29B1EAD"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2A7DB3054F042B02",
+     "type": "command",
+     "command": "/gaby book pay {p} 501C83259C13738A",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "289DA1A6E88A9390",
+   "x": 4.5,
+   "y": 66.0,
+   "icon": {
+    "id": "simplyswords:emberlash",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:emberlash",
+     "criterion": "",
+     "id": "51D35FB62D4D425D"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "150770A6580CC0B0",
+     "type": "command",
+     "command": "/gaby book pay {p} 289DA1A6E88A9390",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "18DBAA8BB57E6B4C",
+   "x": 4.5,
+   "y": 67.2,
+   "icon": {
+    "id": "simplyswords:enigma",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:enigma",
+     "criterion": "",
+     "id": "7061DCA8F0CEE34B"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1C2C470FD0D3CCD8",
+     "type": "command",
+     "command": "/gaby book pay {p} 18DBAA8BB57E6B4C",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "5ECC1A85C0D93336",
+   "x": 4.5,
+   "y": 68.4,
+   "icon": {
+    "id": "simplyswords:flamewind",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:flamewind",
+     "criterion": "",
+     "id": "12C2918E343FCCD9"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7074D37CA50F1B49",
+     "type": "command",
+     "command": "/gaby book pay {p} 5ECC1A85C0D93336",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "281B5988F3EB2640",
+   "x": 4.5,
+   "y": 69.6,
+   "icon": {
+    "id": "simplyswords:frostfall",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:frostfall",
+     "criterion": "",
+     "id": "15975BE24A6476A7"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "13E70CC1E8B1ED4F",
+     "type": "command",
+     "command": "/gaby book pay {p} 281B5988F3EB2640",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "32B72C851A9FE82D",
+   "x": 4.5,
+   "y": 70.8,
+   "icon": {
+    "id": "simplyswords:hearthflame",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:hearthflame",
+     "criterion": "",
+     "id": "32C2EA710BEF365D"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4C9DFCE6C1D3DE2E",
+     "type": "command",
+     "command": "/gaby book pay {p} 32B72C851A9FE82D",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "1AB257CD93034092",
+   "x": 4.5,
+   "y": 72.0,
+   "icon": {
+    "id": "simplyswords:hiveheart",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:hiveheart",
+     "criterion": "",
+     "id": "5033FB26E7B279D4"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "59758125015A92E5",
+     "type": "command",
+     "command": "/gaby book pay {p} 1AB257CD93034092",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "61DFFC8353B1D19C",
+   "x": 4.5,
+   "y": 73.2,
+   "icon": {
+    "id": "simplyswords:icewhisper",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:icewhisper",
+     "criterion": "",
+     "id": "572F860C360BAD2D"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5B4CA5A2FA1262C1",
+     "type": "command",
+     "command": "/gaby book pay {p} 61DFFC8353B1D19C",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "215C2A209914406A",
+   "x": 4.5,
+   "y": 74.4,
+   "icon": {
+    "id": "simplyswords:livyatan",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:livyatan",
+     "criterion": "",
+     "id": "2ECAED1743F52929"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6C7905B7D05F1755",
+     "type": "command",
+     "command": "/gaby book pay {p} 215C2A209914406A",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "16F6B63968D916C2",
+   "x": 6.0,
+   "y": 66.0,
+   "icon": {
+    "id": "simplyswords:toxic_longsword",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:longsword_plague",
+     "criterion": "",
+     "id": "26D48948EDAC4BEA"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "280001AFB6D088F1",
+     "type": "command",
+     "command": "/gaby book pay {p} 16F6B63968D916C2",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "18C9A18D3BC58D43",
+   "x": 6.0,
+   "y": 67.2,
+   "icon": {
+    "id": "simplyswords:mjolnir",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:mjolnir",
+     "criterion": "",
+     "id": "23C43CFF2344B92F"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3CD66B85DF93B068",
+     "type": "command",
+     "command": "/gaby book pay {p} 18C9A18D3BC58D43",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "64DF24CCE6A849FA",
+   "x": 6.0,
+   "y": 68.4,
+   "icon": {
+    "id": "simplyswords:molten_edge",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:molten_edge",
+     "criterion": "",
+     "id": "4C366991ACF7E17F"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "35D51D804CC15346",
+     "type": "command",
+     "command": "/gaby book pay {p} 64DF24CCE6A849FA",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "1FB1ABC9B06206C3",
+   "x": 6.0,
+   "y": 69.6,
+   "icon": {
+    "id": "simplyswords:ribboncleaver",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:ribboncleaver",
+     "criterion": "",
+     "id": "1BEF75A9C93F0471"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "577555D14F6E5666",
+     "type": "command",
+     "command": "/gaby book pay {p} 1FB1ABC9B06206C3",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "1F3374D42C4A7AF8",
+   "x": 6.0,
+   "y": 70.8,
+   "icon": {
+    "id": "simplyswords:riftmane",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:riftmane",
+     "criterion": "",
+     "id": "54139EDEC2CC9F61"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3F4EBECCA39CA6AD",
+     "type": "command",
+     "command": "/gaby book pay {p} 1F3374D42C4A7AF8",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "shape": "gear",
+   "size": 1.5,
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "29C8C0B06E74AB10",
+   "x": 6.0,
+   "y": 72.0,
+   "icon": {
+    "id": "simplyswords:shadowsting",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:shadowsting",
+     "criterion": "",
+     "id": "4272DD1B7DB8CAC4"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6FFE47AAB127F919",
+     "type": "command",
+     "command": "/gaby book pay {p} 29C8C0B06E74AB10",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "2B86A8D99B063864",
+   "x": 3.0,
+   "y": 57.6,
+   "icon": {
+    "id": "simplyswords:slumbering_lichblade",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:slumbering_lichblade",
+     "criterion": "",
+     "id": "52A8BD88C4E3B3CC"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6BB38995B0A8A475",
+     "type": "command",
+     "command": "/gaby book pay {p} 2B86A8D99B063864",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "1D7288107F5BEF7B",
+   "x": 4.5,
+   "y": 57.6,
+   "icon": {
+    "id": "simplyswords:slumbering_lichblade",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:awakened_lichblade",
+     "criterion": "",
+     "id": "47DDC18AD35B2030"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "561308241D9BED94",
+     "type": "command",
+     "command": "/gaby book pay {p} 1D7288107F5BEF7B",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "2B86A8D99B063864"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "731C46F8F1227E2A",
+   "x": 6.0,
+   "y": 73.2,
+   "icon": {
+    "id": "simplyswords:soulkeeper",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:soulkeeper",
+     "criterion": "",
+     "id": "48157FF9D6913A15"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2F7770503D4F860F",
+     "type": "command",
+     "command": "/gaby book pay {p} 731C46F8F1227E2A",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "45555657694DC230",
+   "x": 6.0,
+   "y": 74.4,
+   "icon": {
+    "id": "simplyswords:soulpyre",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:soulpyre",
+     "criterion": "",
+     "id": "519059C40D4B28AB"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "229517BEC2833C55",
+     "type": "command",
+     "command": "/gaby book pay {p} 45555657694DC230",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "4DFA6F43A19007B0",
+   "x": 3.0,
+   "y": 58.8,
+   "icon": {
+    "id": "simplyswords:soulrender",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:soulrender",
+     "criterion": "",
+     "id": "2CE2CCE84CD182BE"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1AD522695BBC2E54",
+     "type": "command",
+     "command": "/gaby book pay {p} 4DFA6F43A19007B0",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "5CEDD75861FAFEF2",
+   "x": 4.5,
+   "y": 58.8,
+   "icon": {
+    "id": "simplyswords:soulstalker",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:soulstalker",
+     "criterion": "",
+     "id": "4F5C26D15112C3D8"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2A1E865F618276DE",
+     "type": "command",
+     "command": "/gaby book pay {p} 5CEDD75861FAFEF2",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "4DFA6F43A19007B0"
+   ],
+   "shape": "gear",
+   "size": 1.5,
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "30EC2C50A5B1DBF1",
+   "x": 7.5,
+   "y": 66.0,
+   "icon": {
+    "id": "simplyswords:soulstealer",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:soulstealer",
+     "criterion": "",
+     "id": "55870EFCB4FD2C74"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5336605E128C7CEF",
+     "type": "command",
+     "command": "/gaby book pay {p} 30EC2C50A5B1DBF1",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "5A7AB7B5E2F06F19",
+   "x": 7.5,
+   "y": 67.2,
+   "icon": {
+    "id": "simplyswords:stars_edge",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:stars_edge",
+     "criterion": "",
+     "id": "1D924C957FE5241E"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5F55655FFB7E27A7",
+     "type": "command",
+     "command": "/gaby book pay {p} 5A7AB7B5E2F06F19",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "1818CF20D3BFD220",
+   "x": 7.5,
+   "y": 68.4,
+   "icon": {
+    "id": "simplyswords:stormbringer",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:stormbringer",
+     "criterion": "",
+     "id": "65B6CBCDE3088871"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "791F8C7405AAE235",
+     "type": "command",
+     "command": "/gaby book pay {p} 1818CF20D3BFD220",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "10C62CC5073277E6",
+   "x": 7.5,
+   "y": 69.6,
+   "icon": {
+    "id": "simplyswords:storms_edge",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:storms_edge",
+     "criterion": "",
+     "id": "751EA825DFF0D349"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "26904B39F1C6CC4D",
+     "type": "command",
+     "command": "/gaby book pay {p} 10C62CC5073277E6",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "79B9DA7B2A9886B8",
+   "x": 3.0,
+   "y": 60.0,
+   "icon": {
+    "id": "simplyswords:stormscale",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:stormscale",
+     "criterion": "",
+     "id": "64BE5A454D207132"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2B5729E6D6A5C820",
+     "type": "command",
+     "command": "/gaby book pay {p} 79B9DA7B2A9886B8",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "146F76583CF903B0",
+   "x": 4.5,
+   "y": 60.0,
+   "icon": {
+    "id": "simplyswords:ionbound_stormscale",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:ionbound_stormscale",
+     "criterion": "",
+     "id": "120D7E6304838F45"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "21F605B0F603F293",
+     "type": "command",
+     "command": "/gaby book pay {p} 146F76583CF903B0",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "79B9DA7B2A9886B8"
+   ],
+   "shape": "gear",
+   "size": 1.5,
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "1790BDBF1F4C8AE8",
+   "x": 7.5,
+   "y": 70.8,
+   "icon": {
+    "id": "simplyswords:sword_on_a_stick",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:sword_on_a_stick",
+     "criterion": "",
+     "id": "53837B8D5800EF4F"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4A68078510DB3ADA",
+     "type": "command",
+     "command": "/gaby book pay {p} 1790BDBF1F4C8AE8",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "7C9B13E787717A75",
+   "x": 7.5,
+   "y": 72.0,
+   "icon": {
+    "id": "simplyswords:tempest",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:tempest",
+     "criterion": "",
+     "id": "541D25336DE6929E"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3EECFCA1EAA44EC6",
+     "type": "command",
+     "command": "/gaby book pay {p} 7C9B13E787717A75",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "36A6BF7014367985",
+   "x": 3.0,
+   "y": 61.2,
+   "icon": {
+    "id": "simplyswords:watcher_claymore",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:the_watcher",
+     "criterion": "",
+     "id": "105F8514A0EA4FD8"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "50B6C07EBA476A37",
+     "type": "command",
+     "command": "/gaby book pay {p} 36A6BF7014367985",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "7EC0814760EBDADF",
+   "x": 4.5,
+   "y": 61.2,
+   "icon": {
+    "id": "simplyswords:the_devourer",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:the_devourer",
+     "criterion": "",
+     "id": "1B69CDAFDCC4E56E"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "197E1C8FE040FA41",
+     "type": "command",
+     "command": "/gaby book pay {p} 7EC0814760EBDADF",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "36A6BF7014367985"
+   ],
+   "shape": "gear",
+   "size": 1.5,
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "456D4B68A6885769",
+   "x": 7.5,
+   "y": 73.2,
+   "icon": {
+    "id": "simplyswords:thunderbrand",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:thunderbrand",
+     "criterion": "",
+     "id": "3B156754131B550C"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "465A4BE2F6B48873",
+     "type": "command",
+     "command": "/gaby book pay {p} 456D4B68A6885769",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "25A5A744E8925AF3",
+   "x": 7.5,
+   "y": 74.4,
+   "icon": {
+    "id": "simplyswords:twisted_blade",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:twisted_blade",
+     "criterion": "",
+     "id": "3E16359027E6DD16"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2A1BF74C8D942BDC",
+     "type": "command",
+     "command": "/gaby book pay {p} 25A5A744E8925AF3",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "1A0EE46C77FB744C",
+   "x": 9.0,
+   "y": 66.0,
+   "icon": {
+    "id": "simplyswords:watching_warglaive",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:watching_warglaive",
+     "criterion": "",
+     "id": "533486DC7A7D83FD"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3F8063A092F7E43A",
+     "type": "command",
+     "command": "/gaby book pay {p} 1A0EE46C77FB744C",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "32D440088D19434A",
+   "x": 9.0,
+   "y": 67.2,
+   "icon": {
+    "id": "simplyswords:waxweaver",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:waxweaver",
+     "criterion": "",
+     "id": "2294FB0B51D045FA"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "68F4B2AE9A6292C1",
+     "type": "command",
+     "command": "/gaby book pay {p} 32D440088D19434A",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true,
+   "hide_dependency_lines": true
+  },
+  {
+   "id": "41673D8AEB9C73AF",
+   "x": 3.0,
+   "y": 62.4,
+   "icon": {
+    "id": "simplyswords:whisperwind",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:whisperwind",
+     "criterion": "",
+     "id": "15943D31EF873F3A"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "10649950D17C12C9",
+     "type": "command",
+     "command": "/gaby book pay {p} 41673D8AEB9C73AF",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "3601063E5745480F",
+   "x": 4.5,
+   "y": 62.4,
+   "icon": {
+    "id": "simplyswords:dreadwhisper",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:dreadwhisper",
+     "criterion": "",
+     "id": "29D92B652AA4EB9A"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "26EF5E3A8120CC8E",
+     "type": "command",
+     "command": "/gaby book pay {p} 3601063E5745480F",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "41673D8AEB9C73AF"
+   ],
+   "shape": "gear",
+   "size": 1.5,
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "4634AC61E0829881",
+   "x": 3.0,
+   "y": 63.6,
+   "icon": {
+    "id": "simplyswords:wickpiercer",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:wickpiercer",
+     "criterion": "",
+     "id": "70D1569F77273E63"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5931F8C0E8DFF477",
+     "type": "command",
+     "command": "/gaby book pay {p} 4634AC61E0829881",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "7496A9094FE2E635",
+   "x": 4.5,
+   "y": 63.6,
+   "icon": {
+    "id": "simplyswords:gloampiercer",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:gloampiercer",
+     "criterion": "",
+     "id": "7C3E4BE5712A3DDE"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "39AF9ACC21DFC2D3",
+     "type": "command",
+     "command": "/gaby book pay {p} 7496A9094FE2E635",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "4634AC61E0829881"
+   ],
+   "shape": "gear",
+   "size": 1.5,
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "285F7C5F3F50004B",
+   "x": 3.0,
+   "y": 64.8,
+   "icon": {
+    "id": "simplyswords:wraithfang",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:wraithfang",
+     "criterion": "",
+     "id": "108D634AE03202A7"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3019D1157069CC7A",
+     "type": "command",
+     "command": "/gaby book pay {p} 285F7C5F3F50004B",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "24E5F33C0D4AAC4E"
+   ],
+   "hide_text_until_complete": true
+  },
+  {
+   "id": "143168D84B2941C7",
+   "x": 4.5,
+   "y": 64.8,
+   "icon": {
+    "id": "simplyswords:wraithmaw",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "type": "advancement",
+     "advancement": "simplyswords:wraithmaw",
+     "criterion": "",
+     "id": "65712C7E0E2C65E0"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "40BFB0FF4D66D608",
+     "type": "command",
+     "command": "/gaby book pay {p} 143168D84B2941C7",
+     "elevate_perms": true,
+     "silent": true,
+     "auto": "no_toast"
+    }
+   ],
+   "dependencies": [
+    "285F7C5F3F50004B"
+   ],
+   "shape": "gear",
+   "size": 1.5,
+   "hide_text_until_complete": true
+  },
+  {
    "id": "1DBA49E67135AAD1",
    "x": 0.0,
-   "y": 53.1,
+   "y": 78.9,
    "icon": {
     "id": "unusualend:gloopstone",
     "count": 1
@@ -5253,7 +7067,7 @@
   {
    "id": "77671356B3F52A0A",
    "x": 1.5,
-   "y": 52.2,
+   "y": 78.0,
    "icon": {
     "id": "unusualend:gloopy_urn",
     "count": 1
@@ -5283,7 +7097,7 @@
   {
    "id": "14E1D9F181CA913F",
    "x": 3.0,
-   "y": 51.6,
+   "y": 77.4,
    "icon": {
     "id": "unusualend:end_blob",
     "count": 1
@@ -5313,7 +7127,7 @@
   {
    "id": "396E676DED27F338",
    "x": 4.5,
-   "y": 51.6,
+   "y": 77.4,
    "icon": {
     "id": "unusualend:bouncy_dagger",
     "count": 1
@@ -5343,7 +7157,7 @@
   {
    "id": "5BED1D24FB28A6E7",
    "x": 3.0,
-   "y": 52.8,
+   "y": 78.6,
    "icon": {
     "id": "unusualend:enderbulb_lens",
     "count": 1
@@ -5373,7 +7187,7 @@
   {
    "id": "606C4C382BF8E858",
    "x": 4.5,
-   "y": 52.8,
+   "y": 78.6,
    "icon": {
     "id": "unusualend:leeching_wand",
     "count": 1
@@ -5403,7 +7217,7 @@
   {
    "id": "638C78A51A480B1B",
    "x": 1.5,
-   "y": 54.0,
+   "y": 79.8,
    "icon": {
     "id": "unusualend:prismalite_gem",
     "count": 1
@@ -5433,7 +7247,7 @@
   {
    "id": "1A36E4A9571F6B84",
    "x": 3.0,
-   "y": 54.0,
+   "y": 79.8,
    "icon": {
     "id": "unusualend:pearlescent_infuser",
     "count": 1
@@ -5465,7 +7279,7 @@
   {
    "id": "10784B92A2F3E031",
    "x": 0.0,
-   "y": 59.4,
+   "y": 85.2,
    "icon": {
     "id": "unusualend:warped_end_stone",
     "count": 1
@@ -5495,7 +7309,7 @@
   {
    "id": "18B5580EAD48DCC4",
    "x": 1.5,
-   "y": 56.4,
+   "y": 82.2,
    "icon": {
     "id": "unusualend:raw_bluk",
     "count": 1
@@ -5525,7 +7339,7 @@
   {
    "id": "38365E2D2ADFCFC0",
    "x": 3.0,
-   "y": 55.2,
+   "y": 81.0,
    "icon": {
     "id": "unusualend:bluk_au_chocolat",
     "count": 1
@@ -5558,7 +7372,7 @@
   {
    "id": "563152F1810D970F",
    "x": 3.0,
-   "y": 57.599999999999994,
+   "y": 83.4,
    "icon": {
     "id": "unusualend:bolok_bucket",
     "count": 1
@@ -5588,7 +7402,7 @@
   {
    "id": "1CAD9F19F5A7DAE1",
    "x": 4.5,
-   "y": 56.4,
+   "y": 82.2,
    "icon": {
     "id": "minecraft:warped_nylium",
     "count": 1
@@ -5620,7 +7434,7 @@
   {
    "id": "236D1ABFEA89CE6B",
    "x": 4.5,
-   "y": 57.6,
+   "y": 83.4,
    "icon": {
     "id": "unusualend:bolok_fin",
     "count": 1
@@ -5650,7 +7464,7 @@
   {
    "id": "4FBD0194DA2A449F",
    "x": 4.5,
-   "y": 58.8,
+   "y": 84.6,
    "icon": {
     "id": "unusualend:warped_chestplate",
     "count": 1
@@ -5682,7 +7496,7 @@
   {
    "id": "1CC3679CFCC592D7",
    "x": 1.5,
-   "y": 60.0,
+   "y": 85.8,
    "icon": {
     "id": "unusualend:citrine_chunk",
     "count": 1
@@ -5712,7 +7526,7 @@
   {
    "id": "38CF4C1993207E86",
    "x": 3.0,
-   "y": 60.0,
+   "y": 85.8,
    "icon": {
     "id": "unusualend:crystal_catalyst",
     "count": 1
@@ -5742,7 +7556,7 @@
   {
    "id": "414024D4EF130E9C",
    "x": 1.5,
-   "y": 61.2,
+   "y": 87.0,
    "icon": {
     "id": "unusualend:warped_chest",
     "count": 1
@@ -5772,7 +7586,7 @@
   {
    "id": "4F895C99D849E982",
    "x": 3.0,
-   "y": 61.2,
+   "y": 87.0,
    "icon": {
     "id": "unusualend:bluk_bucket",
     "count": 1
@@ -5802,7 +7616,7 @@
   {
    "id": "51970CAF55EFC078",
    "x": 4.5,
-   "y": 61.2,
+   "y": 87.0,
    "icon": {
     "id": "unusualend:warped_infusion",
     "count": 1
@@ -5834,7 +7648,7 @@
   {
    "id": "10DE0602A8CA3B83",
    "x": 1.5,
-   "y": 62.4,
+   "y": 88.2,
    "icon": {
     "id": "unusualend:glub_bucket",
     "count": 1
@@ -5864,7 +7678,7 @@
   {
    "id": "35002109C363A0F4",
    "x": 3.0,
-   "y": 62.4,
+   "y": 88.2,
    "icon": {
     "id": "unusualend:warped_bubble",
     "count": 1
@@ -5894,7 +7708,7 @@
   {
    "id": "47D52E3456FD76DF",
    "x": 4.5,
-   "y": 62.4,
+   "y": 88.2,
    "icon": {
     "id": "unusualend:warped_balloon",
     "count": 1
@@ -5926,7 +7740,7 @@
   {
    "id": "6CE40A8D5B92C829",
    "x": 0.0,
-   "y": 66.0,
+   "y": 91.80000000000001,
    "icon": {
     "id": "minecraft:chorus_fruit",
     "count": 1
@@ -5954,7 +7768,7 @@
   {
    "id": "6A4B7AD328579B10",
    "x": 1.5,
-   "y": 63.6,
+   "y": 89.4,
    "icon": {
     "id": "unusualend:wandering_stew",
     "count": 1
@@ -5984,7 +7798,7 @@
   {
    "id": "22B27408ED4775F8",
    "x": 3.0,
-   "y": 63.6,
+   "y": 89.4,
    "icon": {
     "id": "unusualend:ender_firefly_egg",
     "count": 1
@@ -6016,7 +7830,7 @@
   {
    "id": "563EAB8743A27E3F",
    "x": 1.5,
-   "y": 65.4,
+   "y": 91.19999999999999,
    "icon": {
     "id": "unusualend:infested_end_stone",
     "count": 1
@@ -6046,7 +7860,7 @@
   {
    "id": "210EAD0C3E82904E",
    "x": 3.0,
-   "y": 64.8,
+   "y": 90.6,
    "icon": {
     "id": "minecraft:end_stone",
     "count": 1
@@ -6076,7 +7890,7 @@
   {
    "id": "5C18A7807053DB7B",
    "x": 3.0,
-   "y": 66.0,
+   "y": 91.8,
    "icon": {
     "id": "unusualend:spirit_grim_helmet",
     "count": 1
@@ -6106,7 +7920,7 @@
   {
    "id": "324D252A99D2C31C",
    "x": 1.5,
-   "y": 67.2,
+   "y": 93.0,
    "icon": {
     "id": "unusualend:chorus_flute",
     "count": 1
@@ -6136,7 +7950,7 @@
   {
    "id": "1DDBBE284398E4A6",
    "x": 1.5,
-   "y": 68.4,
+   "y": 94.2,
    "icon": {
     "id": "unusualend:wandering_pearl",
     "count": 1
@@ -6166,7 +7980,7 @@
   {
    "id": "77907D30818C547C",
    "x": 3.0,
-   "y": 68.4,
+   "y": 94.2,
    "icon": {
     "id": "unusualend:chorus_helmet",
     "count": 1
@@ -6198,7 +8012,7 @@
   {
    "id": "7D58A3CF2F2D9E3F",
    "x": 0.0,
-   "y": 71.1,
+   "y": 96.9,
    "icon": {
     "id": "unusualend:golem_altar",
     "count": 1
@@ -6228,7 +8042,7 @@
   {
    "id": "4A1B5E01F0914FE1",
    "x": 1.5,
-   "y": 70.19999999999999,
+   "y": 96.0,
    "icon": {
     "id": "unusualend:ancient_shard",
     "count": 1
@@ -6258,7 +8072,7 @@
   {
    "id": "3BD7BBDA065173CE",
    "x": 3.0,
-   "y": 69.6,
+   "y": 95.4,
    "icon": {
     "id": "unusualend:purpur_tank",
     "count": 1
@@ -6288,7 +8102,7 @@
   {
    "id": "34FC24B949468818",
    "x": 3.0,
-   "y": 70.8,
+   "y": 96.6,
    "icon": {
     "id": "unusualend:prismatic_mirror",
     "count": 1
@@ -6318,7 +8132,7 @@
   {
    "id": "1ED5807082A5A120",
    "x": 1.5,
-   "y": 72.0,
+   "y": 97.8,
    "icon": {
     "id": "unusualend:golem_orb",
     "count": 1
@@ -6350,7 +8164,7 @@
   {
    "id": "44037CB419E2E1ED",
    "x": 0.0,
-   "y": 73.2,
+   "y": 99.0,
    "icon": {
     "id": "minecraft:elytra",
     "count": 1
@@ -6380,7 +8194,7 @@
   {
    "id": "43B09281FEE6E0FF",
    "x": 0.0,
-   "y": 74.4,
+   "y": 100.2,
    "icon": {
     "id": "unusualend:void_totem",
     "count": 1
@@ -6410,7 +8224,7 @@
   {
    "id": "2E7DE4F5B74FE100",
    "x": 7.5,
-   "y": 54.0,
+   "y": 79.8,
    "icon": {
     "id": "unusualend:pearlescent_ingot",
     "count": 1

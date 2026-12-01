@@ -4366,6 +4366,226 @@
   "Monta una Base de expedición en un dirigible y úsala: reaparecerás en la nave y, a bordo, el Centro Pokémon de la tablet cura sin espera y abre tu PC, sin licencias."
  ],
  "reward.5C4583DB06F12E43.title": "$4.000 · 2× Hiperpoción",
+ "quest.337BDA3155BA11C3.title": "Iniciando la aventura nuclear",
+ "quest.337BDA3155BA11C3.quest_desc": [
+  "Desbloquea lo básico de la energía nuclear y consigue tu primer polvo de uranio"
+ ],
+ "reward.39F989281F219620.title": "$3.000 · 2× Superpoción",
+ "quest.11CCD3825DECFEE7.title": "Automatizando Uranio",
+ "quest.11CCD3825DECFEE7.quest_desc": [
+  "Obtén polvo de uranio mediante el sistema automatizado de procesamiento\n§7(Logro Oculto)"
+ ],
+ "reward.68DD152E0B0E36EE.title": "$12.300 · 2× Caramelo raro · 2× Caramelo experiencia L",
+ "quest.4DE1618C68DE9924.title": "¡Lo estás machacando!",
+ "quest.4DE1618C68DE9924.quest_desc": [
+  "Pica mena de nitrato o tritura piedra caliza para obtener nitrato"
+ ],
+ "reward.57DD8A8C8082C8FD.title": "$3.700 · 2× Hiperpoción",
+ "quest.72675C6E0ACE9A9C.title": "A concentrarse",
+ "quest.72675C6E0ACE9A9C.quest_desc": [
+  "Funde nitrato en un alto horno para obtener concentrado de nitrógeno"
+ ],
+ "reward.112D53A6C10476A5.title": "$4.300 · 2× Hiperpoción",
+ "quest.717B09095BB0C332.title": "Enfría los ánimos",
+ "quest.717B09095BB0C332.quest_desc": [
+  "Enfría concentrado de nitrógeno para prepararlo para la licuefacción"
+ ],
+ "reward.5E76AE2CD2E7C738.title": "$5.000 · 2× Hiperpoción",
+ "quest.5AA0AE145BD04760.title": "Cero absoluto",
+ "quest.5AA0AE145BD04760.quest_desc": [
+  "Mezcla concentrado de nitrógeno enfriado para obtener nitrógeno líquido"
+ ],
+ "reward.64BAC88FD067FE8C.title": "$5.700 · 2× Hiperpoción",
+ "quest.77E7CBABFC13EADD.title": "Ya no siento los pies",
+ "quest.77E7CBABFC13EADD.quest_desc": [
+  "Nada en nitrógeno líquido por primera vez\n§7(Logro Oculto)"
+ ],
+ "reward.4C1B964AACED84F8.title": "$21.200 · 3× Caramelo raro · 3× Revivir máximo",
+ "quest.440EE4B000A532F6.title": "Cenizas",
+ "quest.440EE4B000A532F6.quest_desc": [
+  "Tritura carbón o carbón vegetal para conseguir polvo de carbón, esencial para fabricar objetos"
+ ],
+ "reward.709F9F235F955F5C.title": "$3.700 · 2× Hiperpoción",
+ "quest.4A4FB79D3F0F4E56.title": "Grafeno",
+ "quest.4A4FB79D3F0F4E56.quest_desc": [
+  "Comprime polvo de carbón para producir grafeno"
+ ],
+ "reward.4CF9A23A2DEC94F1.title": "$4.300 · 2× Hiperpoción",
+ "quest.4673BE796FE5AFB6.title": "No te olvides de esos",
+ "quest.4673BE796FE5AFB6.quest_desc": [
+  "Combina grafeno y lingotes de acero en un ensamblador mecánico para hacer varillas de grafito"
+ ],
+ "reward.33FAEB324D7B0BC8.title": "$5.000 · 2× Hiperpoción",
+ "quest.329B99F4A47989E0.title": "Lingote de acero",
+ "quest.329B99F4A47989E0.quest_desc": [
+  "Mezcla carbón en polvo con hierro para obtener lingotes de acero"
+ ],
+ "reward.4347CD02EB90E880.title": "$4.300 · 2× Hiperpoción",
+ "quest.549EBA3C262AC447.title": "¿Y esto echa humo?",
+ "quest.549EBA3C262AC447.quest_desc": [
+  "Fabrica una Fogata Enriquecedora"
+ ],
+ "reward.4B8A2A7C38106790.title": "$3.700 · 2× Hiperpoción",
+ "quest.110093A9B1A959A5.title": "Plomo en bruto",
+ "quest.110093A9B1A959A5.quest_desc": [
+  "Obtén plomo bruto minando mineral de plomo"
+ ],
+ "reward.413BC86524C6BF8D.title": "$3.700 · 2× Hiperpoción",
+ "quest.423908C10F9D1AB2.title": "Lingote de plomo",
+ "quest.423908C10F9D1AB2.quest_desc": [
+  "Funde plomo bruto para conseguir un lingote de plomo"
+ ],
+ "reward.48BAC727A7A036B5.title": "$4.300 · 2× Hiperpoción",
+ "quest.2C259ACAC73A6F29.title": "Equipo Anti-radiación",
+ "quest.2C259ACAC73A6F29.quest_desc": [
+  "Crea tu primera pieza de equipo anti-radiación para protegerte de la radiación"
+ ],
+ "reward.348231A7AC52F552.title": "$5.000 · 2× Hiperpoción",
+ "quest.59E620A4C35180B1.title": "Más vale ir bien cubierto",
+ "quest.59E620A4C35180B1.quest_desc": [
+  "Equípate una armadura antirradiación por primera vez"
+ ],
+ "reward.19BF131F9022EA66.title": "$5.700 · 2× Hiperpoción",
+ "quest.3F9F744DA1C6BF31.title": "Embellece mi traje",
+ "quest.3F9F744DA1C6BF31.quest_desc": [
+  "Tiñe tu traje anti-radiación en el color que más te guste"
+ ],
+ "reward.6D99128A5455DA90.title": "$5.700 · 2× Hiperpoción",
+ "quest.7FB9655556464B5C.title": "Vidrio reforzado",
+ "quest.7FB9655556464B5C.quest_desc": [
+  "Fabrica vidrio reforzado por primera vez"
+ ],
+ "reward.3DDA235DD18AB00C.title": "$5.000 · 2× Hiperpoción",
+ "quest.44EAB4ED773A3436.title": "El brillo del torio",
+ "quest.44EAB4ED773A3436.quest_desc": [
+  "Pica mena de torio para obtener torio en bruto para procesarlo"
+ ],
+ "reward.27131838A6241383.title": "$3.700 · 2× Hiperpoción",
+ "quest.524254A9C2F93D6B.title": "Torio en polvo",
+ "quest.524254A9C2F93D6B.quest_desc": [
+  "Tritura torio en bruto hasta hacerlo polvo para refinarlo"
+ ],
+ "reward.3878EA57E748A256.title": "$4.300 · 2× Hiperpoción",
+ "quest.62FD5403D902F735.title": "Torio fundido",
+ "quest.62FD5403D902F735.quest_desc": [
+  "Consigue torio líquido mezclando polvo de torio"
+ ],
+ "reward.13D1048A678E3958.title": "$5.000 · 2× Hiperpoción",
+ "quest.1A5F27CF4F802F4B.title": "Torio compactado",
+ "quest.1A5F27CF4F802F4B.quest_desc": [
+  "Compacta torio líquido para crear un lingote de torio"
+ ],
+ "reward.4383EF2B79C6CD2D.title": "$5.700 · 2× Hiperpoción",
+ "quest.51DE2811CE25FC8E.title": "Vaya palo más azul",
+ "quest.51DE2811CE25FC8E.quest_desc": [
+  "Fabrica una barra de torio por primera vez"
+ ],
+ "reward.3B9E01F642322E29.title": "$6.400 · 2× Caramelo experiencia L",
+ "quest.14E346884BC09F2A.title": "El poder bruto",
+ "quest.14E346884BC09F2A.quest_desc": [
+  "Minar mineral de uranio para obtener uranio bruto para su posterior procesamiento"
+ ],
+ "reward.1CF7F4921D54C8BD.title": "$3.700 · 2× Hiperpoción",
+ "quest.4F3A106FDF59C752.title": "Uranio en polvo",
+ "quest.4F3A106FDF59C752.quest_desc": [
+  "Tritura uranio crudo en polvo para prepararlo para su posterior refinamiento"
+ ],
+ "reward.271F54AD8A15778F.title": "$4.300 · 2× Hiperpoción",
+ "quest.1D4C3F9065D6F3D0.title": "Convirtiendo sólido en líquido",
+ "quest.1D4C3F9065D6F3D0.quest_desc": [
+  "Obtén algo de uranio líquido al batir polvo de uranio"
+ ],
+ "reward.12AD522E74B2016B.title": "$5.000 · 2× Hiperpoción",
+ "quest.40A9EB09EB48E485.title": "El proceso de yellowcake",
+ "quest.40A9EB09EB48E485.quest_desc": [
+  "Compacta uranio líquido para crear yellowcake"
+ ],
+ "reward.3A22D965EFCC49F5.title": "$5.700 · 2× Hiperpoción",
+ "quest.797CABDB1A93E400.title": "¿Qué te esperabas?",
+ "quest.797CABDB1A93E400.quest_desc": [
+  "Tío... ¿pero qué has hecho?\n§7(Logro Oculto)"
+ ],
+ "reward.33A15A87FE7D81AA.title": "$21.200 · 3× Caramelo raro · 3× Revivir máximo",
+ "quest.18D51D4398FAF6C2.title": "Enriqueciendo el yellowcake",
+ "quest.18D51D4398FAF6C2.quest_desc": [
+  "Usa un ventilador para enriquecer el yellowcake y hacerlo más potente"
+ ],
+ "reward.5B276C4AA6D72167.title": "$6.400 · 2× Caramelo experiencia L",
+ "quest.3A6E8C96D1F78CEC.title": "El poder del átomo",
+ "quest.3A6E8C96D1F78CEC.quest_desc": [
+  "Crea tu primer barra de uranio usando yellowcake enriquecido en un fabricador mecánico"
+ ],
+ "reward.6FAA554D6C1DB1E4.title": "$7.000 · 2× Caramelo experiencia L",
+ "quest.15E5E14823F60A92.title": "El Poder del Reactor",
+ "quest.15E5E14823F60A92.quest_desc": [
+  "Fabrica una carcasa de reactor para comenzar a construir tu reactor nuclear"
+ ],
+ "reward.7C109E29FF00759E.title": "$3.700 · 2× Hiperpoción",
+ "quest.66CA2B438019DFCF.title": "Alimentando al reactor",
+ "quest.66CA2B438019DFCF.quest_desc": [
+  "Fabrica una entrada de barras del reactor para introducir barras de calentamiento y refrigeración en tu reactor"
+ ],
+ "reward.21C8C487919F505A.title": "$4.300 · 2× Hiperpoción",
+ "quest.29BEDAC080F0BBB1.title": "Repostando el reactor",
+ "quest.29BEDAC080F0BBB1.quest_desc": [
+  "Fabrica una entrada de fluidos del reactor para introducir refrigerante líquido en tu reactor"
+ ],
+ "reward.6709A6314566E8F5.title": "$5.000 · 2× Hiperpoción",
+ "quest.342B307D5331B195.title": "¡Poder ilimitado!",
+ "quest.342B307D5331B195.quest_desc": [
+  "Fabrica una Salida del Reactor para extraer la energía producida por tu reactor"
+ ],
+ "reward.76079B55EE0D0DD5.title": "$5.700 · 2× Hiperpoción",
+ "quest.2E426B46C61F04C7.title": "Controlador del Núcleo",
+ "quest.2E426B46C61F04C7.quest_desc": [
+  "Fabrica un controlador de reactor para gestionar y regular tu reactor"
+ ],
+ "reward.2FA8D1186FE8524B.title": "$4.300 · 2× Hiperpoción",
+ "quest.1A09FFDD3E09257A.title": "Sin tiempo para morir",
+ "quest.1A09FFDD3E09257A.quest_desc": [
+  "Detén el reactor antes del ¡KABUUM!"
+ ],
+ "reward.7E402332F076C470.title": "$5.000 · 2× Hiperpoción",
+ "quest.271ACD3E16C3E9B0.title": "Plano para el poder",
+ "quest.271ACD3E16C3E9B0.quest_desc": [
+  "Diseña un plano de reactor para diseñar la organización del combustible de tu reactor"
+ ],
+ "reward.25AB2CEC2E420566.title": "$5.000 · 2× Hiperpoción",
+ "quest.24444BD14E7983D9.title": "Controlador del reactor T1",
+ "quest.24444BD14E7983D9.quest_desc": [
+  "Construye un reactor nuclear de nivel 1"
+ ],
+ "reward.23AE75873E127532.title": "$16.700 · 2× Caramelo raro · 2× Caramelo experiencia L",
+ "quest.6C7CF28E316654C1.title": "Controlador del reactor T2",
+ "quest.6C7CF28E316654C1.quest_desc": [
+  "Construye un reactor nuclear de nivel 2"
+ ],
+ "reward.19B65B75C1675C9B.title": "$19.000 · 2× Caramelo raro · 2× Caramelo experiencia L",
+ "quest.7C1C53705C5EE0F6.title": "Controlador del reactor T3",
+ "quest.7C1C53705C5EE0F6.quest_desc": [
+  "Construye un reactor nuclear de nivel 3"
+ ],
+ "reward.4C90C38033A27829.title": "$21.200 · 3× Caramelo raro · 3× Revivir máximo",
+ "quest.6D6430007E040954.title": "Núcleo de poder",
+ "quest.6D6430007E040954.quest_desc": [
+  "Fabrica el núcleo del reactor para aprovechar toda la energía de tu reactor nuclear"
+ ],
+ "reward.1B7CF34646FA73D3.title": "$4.300 · 2× Hiperpoción",
+ "quest.796F92774774DE2B.title": "Enfriando el reactor",
+ "quest.796F92774774DE2B.quest_desc": [
+  "Crea un reactor enfriador para enfriar el reactor"
+ ],
+ "reward.2592F32DC4829529.title": "$5.000 · 2× Hiperpoción",
+ "quest.27E9A372CFB7D969.title": "Marco del reactor",
+ "quest.27E9A372CFB7D969.quest_desc": [
+  "Crea un marco de reactor para construir tu reactor nuclear"
+ ],
+ "reward.4C9E12A1053DE1BB.title": "$5.700 · 2× Hiperpoción",
+ "quest.6C3B9904688FBBBE.title": "¡Menudo escándalo!",
+ "quest.6C3B9904688FBBBE.quest_desc": [
+  "Haz sonar la alarma por primera vez"
+ ],
+ "reward.1B4F0F0729EB39E6.title": "$4.300 · 2× Hiperpoción",
  "quest.7CEA84644D774ED3.title": "Aprendiz de Modern Foundry",
  "quest.7CEA84644D774ED3.quest_desc": [
   "Craftea 'Materials and You', el libro introductorio a Modern Foundry"
@@ -4841,6 +5061,36 @@
   "Aventura, exploración y combate."
  ],
  "reward.190CE70B0FA94854.title": "$300 · 3× Poción",
+ "quest.22D012C934AA9BF5.title": "Overworld Wide Web",
+ "quest.22D012C934AA9BF5.quest_desc": [
+  "Coloca un buzón"
+ ],
+ "reward.150B8E30CE5431E8.title": "$1.500 · 3× Poción",
+ "quest.1821D49E5704A08F.title": "Entorno zorrunamente hostil",
+ "quest.1821D49E5704A08F.quest_desc": [
+  "Consigue una carta hecha jirones"
+ ],
+ "reward.34998CAD1B183CCC.title": "$2.500 · 2× Superpoción",
+ "quest.7C6190B6CDEF0D10.title": "Las palomas y los murciélagos",
+ "quest.7C6190B6CDEF0D10.quest_desc": [
+  "Envía correo usando tanto una paloma como un murciélago desde el mismo buzón"
+ ],
+ "reward.70084382F614A277.title": "$2.500 · 2× Superpoción",
+ "quest.2B37B1D79E7E216C.title": "¿Cuál es mi propósito?",
+ "quest.2B37B1D79E7E216C.quest_desc": [
+  "Envía un paquete lleno de bloques"
+ ],
+ "reward.7BC9C54D6B7F9ADE.title": "$2.500 · 2× Superpoción",
+ "quest.79860E21E4A42DF5.title": "Aterrizaje suave",
+ "quest.79860E21E4A42DF5.quest_desc": [
+  "Cae sobre una caja de papel desde una altura de 100 bloques o más"
+ ],
+ "reward.5804018559AB203D.title": "$1.500 · 3× Poción",
+ "quest.6DA21C42D115AD70.title": "Fallo del sistema",
+ "quest.6DA21C42D115AD70.quest_desc": [
+  "Pon un pie en una central postal derrumbada"
+ ],
+ "reward.6CE611A66F900A52.title": "$1.500 · 3× Poción",
  "quest.5325F963CA920F8A.title": "Discreción 100",
  "quest.5325F963CA920F8A.quest_desc": [
   "Camina agachado cerca de un sensor de sculk o de un warden para evitar que te detecte."
@@ -5081,6 +5331,26 @@
   "El mundo está lleno de amigos y comida."
  ],
  "reward.424FCDED29A3E261.title": "$300 · 3× Poción",
+ "quest.324114196D806A96.title": "Solo no lo ahúmes",
+ "quest.324114196D806A96.quest_desc": [
+  "Coloca un palomar"
+ ],
+ "reward.29B4992C8A9003E1.title": "$1.200 · 3× Poción",
+ "quest.4268113C8080AB02.title": "Y aun así lo hiciste...",
+ "quest.4268113C8080AB02.quest_desc": [
+  "Ahúma un palomar"
+ ],
+ "reward.6F27D54C81905817.title": "$2.000 · 2× Superpoción",
+ "quest.18B021F2B4C5CE3E.title": "De la tierra al diamante",
+ "quest.18B021F2B4C5CE3E.quest_desc": [
+  "Encuentra un diamante en los desechos de un palomar"
+ ],
+ "reward.7F9F574DABFDCF17.title": "$20.000 · 2× Revivir máximo · 3× Caramelo raro",
+ "quest.16ABCB32E68B20D9.title": "Ahí dentro está hecho un asco",
+ "quest.16ABCB32E68B20D9.quest_desc": [
+  "Encuentra una paloma en un lugar... peculiar"
+ ],
+ "reward.469B93EFAFBEAD09.title": "$2.000 · 2× Superpoción",
  "quest.4620F9C21826BC32.title": "Hay un amigo en mí",
  "quest.4620F9C21826BC32.quest_desc": [
   "Haz que un allay te traiga algún objeto."
@@ -5728,7 +5998,7 @@
  "quest.29B7C6C4A8F53674.quest_desc": [
   "¿Eres la tormenta que se acerca? Desata Judgement Cut End con Yamato."
  ],
- "reward.15AFDE816CAC5BB8.title": "$70.400 · 1× Parche habilidad · 5× Caramelo experiencia XL · 1× Disco de música",
+ "reward.15AFDE816CAC5BB8.title": "$70.400 · 1× Parche habilidad · 5× Caramelo experiencia XL · 1× Bury The Light (feat. Victor Borba)",
  "quest.1592837CB00AAA71.title": "Noches de Terror",
  "quest.1592837CB00AAA71.quest_desc": [
   "Completa una Noche de Terror: actívalas en tu tablet, derrota a 10 de sus monstruos y llega al amanecer."
@@ -6576,6 +6846,291 @@
   "Consigue un pico fantasmal de un minero espectral."
  ],
  "reward.670FEC67EA637CAD.title": "$1.500 · 3× Poción",
+ "quest.52AA8CFEE59B874D.title": "Simply Swords",
+ "quest.52AA8CFEE59B874D.quest_desc": [
+  "Los poderes rúnicos te aguardan."
+ ],
+ "reward.25B67EB22B6F951C.title": "$1.300 · 3× Poción",
+ "quest.24E5F33C0D4AAC4E.title": "Grabado rúnico",
+ "quest.24E5F33C0D4AAC4E.quest_desc": [
+  "Consigue un arma rúnica."
+ ],
+ "reward.7D9BBD12D4B65FDF.title": "$2.700 · 2× Superpoción",
+ "quest.347FF47C0A88B7E9.title": "Potencia arcana",
+ "quest.347FF47C0A88B7E9.quest_desc": [
+  "Encuentra el arma única Arcanethyst."
+ ],
+ "reward.7F55450EDCE3F91A.title": "$4.000 · 2× Hiperpoción",
+ "quest.339AF8257F63D0BE.title": "Tiñe los mares de rojo",
+ "quest.339AF8257F63D0BE.quest_desc": [
+  "Encuentra el arma única Bloodwake."
+ ],
+ "reward.1EC2EB4A32246E8F.title": "$4.000 · 2× Hiperpoción",
+ "quest.201CFD6237DAA217.title": "Esporas a tutiplén",
+ "quest.201CFD6237DAA217.quest_desc": [
+  "Encuentra el arma única Bramblethorn."
+ ],
+ "reward.59DC4B160E539E1D.title": "$4.000 · 2× Hiperpoción",
+ "quest.2ECEF71E5D09497E.title": "Protección contra explosiones no incluida",
+ "quest.2ECEF71E5D09497E.quest_desc": [
+  "Encuentra el arma única Brimstone Claymore."
+ ],
+ "reward.63EBBE30D99B8699.title": "$4.000 · 2× Hiperpoción",
+ "quest.429B9F962B06872B.title": "Ventana a otro reino",
+ "quest.429B9F962B06872B.quest_desc": [
+  "Encuentra el arma única Caelestis."
+ ],
+ "reward.22EFECFEF25B6F0B.title": "$4.000 · 2× Hiperpoción",
+ "quest.25F07EAA2EE71E1B.title": "Banda coleante",
+ "quest.25F07EAA2EE71E1B.quest_desc": [
+  "Encuentra el arma única Chomp'olotl."
+ ],
+ "reward.146E1004E496538F.title": "$4.000 · 2× Hiperpoción",
+ "quest.16B6BF66365C359A.title": "Dispara el alba",
+ "quest.16B6BF66365C359A.quest_desc": [
+  "Encuentra el arma única Dawnquiver."
+ ],
+ "reward.1CE145D7F0AF088E.title": "$40.100 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.2D7B73AD9675338C.title": "Reliquia antigua",
+ "quest.2D7B73AD9675338C.quest_desc": [
+  "Consigue el arma única Decaying relic."
+ ],
+ "reward.2EF748F7319A3E0D.title": "$4.000 · 2× Hiperpoción",
+ "quest.71F3093A013AC3C4.title": "Tecnología ancestral",
+ "quest.71F3093A013AC3C4.quest_desc": [
+  "Consigue el arma única Magiblade."
+ ],
+ "reward.31692FC074A85CB0.title": "$5.400 · 2× Hiperpoción",
+ "quest.6B87259B5BD65C24.title": "Tecnología ancestral",
+ "quest.6B87259B5BD65C24.quest_desc": [
+  "Consigue el arma única Magiscythe."
+ ],
+ "reward.261571E9C7DA87B5.title": "$5.400 · 2× Hiperpoción",
+ "quest.6D4B6BDD9DB24BC5.title": "Tecnología ancestral",
+ "quest.6D4B6BDD9DB24BC5.quest_desc": [
+  "Consigue el arma única Magispear."
+ ],
+ "reward.35D8323086D66A17.title": "$5.400 · 2× Hiperpoción",
+ "quest.1217052BF164D1A7.title": "Pilas no incluidas",
+ "quest.1217052BF164D1A7.quest_desc": [
+  "Encuentra el arma única Dormant Relic."
+ ],
+ "reward.4D729B5E13B5D977.title": "$4.000 · 2× Hiperpoción",
+ "quest.76E53B132397AD5D.title": "Desde el abismo",
+ "quest.76E53B132397AD5D.quest_desc": [
+  "Consigue el arma única Harbinger."
+ ],
+ "reward.4A8D5EEA74345DBB.title": "$5.400 · 2× Hiperpoción",
+ "quest.138E0B348B511946.title": "Santificado",
+ "quest.138E0B348B511946.quest_desc": [
+  "Consigue el arma única Sunfire."
+ ],
+ "reward.184ECEB1541DEA8E.title": "$5.400 · 2× Hiperpoción",
+ "quest.501C83259C13738A.title": "La ira en la pira",
+ "quest.501C83259C13738A.quest_desc": [
+  "Encuentra el arma única Emberblade."
+ ],
+ "reward.2A7DB3054F042B02.title": "$4.000 · 2× Hiperpoción",
+ "quest.289DA1A6E88A9390.title": "Peligro de incendio",
+ "quest.289DA1A6E88A9390.quest_desc": [
+  "Encuentra el arma única Emberlash."
+ ],
+ "reward.150770A6580CC0B0.title": "$4.000 · 2× Hiperpoción",
+ "quest.18DBAA8BB57E6B4C.title": "Controlador del clima",
+ "quest.18DBAA8BB57E6B4C.quest_desc": [
+  "Consigue el arma única Enigma."
+ ],
+ "reward.1C2C470FD0D3CCD8.title": "$4.000 · 2× Hiperpoción",
+ "quest.5ECC1A85C0D93336.title": "¿Esta cosa está viva?",
+ "quest.5ECC1A85C0D93336.quest_desc": [
+  "Encuentra el arma única Flamewind."
+ ],
+ "reward.7074D37CA50F1B49.title": "$4.000 · 2× Hiperpoción",
+ "quest.281B5988F3EB2640.title": "Hielo al cubo",
+ "quest.281B5988F3EB2640.quest_desc": [
+  "Encuentra el arma única Frostfall."
+ ],
+ "reward.13E70CC1E8B1ED4F.title": "$4.000 · 2× Hiperpoción",
+ "quest.32B72C851A9FE82D.title": "Forjada en llamas",
+ "quest.32B72C851A9FE82D.quest_desc": [
+  "Encuentra el arma única Hearthflame."
+ ],
+ "reward.4C9DFCE6C1D3DE2E.title": "$4.000 · 2× Hiperpoción",
+ "quest.1AB257CD93034092.title": "¡LAS ABEJAS NO!",
+ "quest.1AB257CD93034092.quest_desc": [
+  "Encuentra el arma única Hiveheart."
+ ],
+ "reward.59758125015A92E5.title": "$4.000 · 2× Hiperpoción",
+ "quest.61DFFC8353B1D19C.title": "Escucha bien",
+ "quest.61DFFC8353B1D19C.quest_desc": [
+  "Encuentra el arma única Icewhisper."
+ ],
+ "reward.5B4CA5A2FA1262C1.title": "$4.000 · 2× Hiperpoción",
+ "quest.215C2A209914406A.title": "Caminando sobre hielo fino",
+ "quest.215C2A209914406A.quest_desc": [
+  "Encuentra el arma única Livyatan."
+ ],
+ "reward.6C7905B7D05F1755.title": "$4.000 · 2× Hiperpoción",
+ "quest.16F6B63968D916C2.title": "Mejor no lo toques",
+ "quest.16F6B63968D916C2.quest_desc": [
+  "Encuentra el arma única Longsword of the Plague."
+ ],
+ "reward.280001AFB6D088F1.title": "$4.000 · 2× Hiperpoción",
+ "quest.18C9A18D3BC58D43.title": "Esto vuelve, ¿no?",
+ "quest.18C9A18D3BC58D43.quest_desc": [
+  "Encuentra el arma única Mjolnir."
+ ],
+ "reward.3CD66B85DF93B068.title": "$4.000 · 2× Hiperpoción",
+ "quest.64DF24CCE6A849FA.title": "No quema tanto como parece",
+ "quest.64DF24CCE6A849FA.quest_desc": [
+  "Encuentra el arma única Molten Edge."
+ ],
+ "reward.35D51D804CC15346.title": "$4.000 · 2× Hiperpoción",
+ "quest.1FB1ABC9B06206C3.title": "Se requieren bíceps",
+ "quest.1FB1ABC9B06206C3.quest_desc": [
+  "Encuentra el arma única Ribboncleaver."
+ ],
+ "reward.577555D14F6E5666.title": "$4.000 · 2× Hiperpoción",
+ "quest.1F3374D42C4A7AF8.title": "Mantén la posición",
+ "quest.1F3374D42C4A7AF8.quest_desc": [
+  "Encuentra el arma única Riftmane."
+ ],
+ "reward.3F4EBECCA39CA6AD.title": "$40.100 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.29C8C0B06E74AB10.title": "Desde las sombras",
+ "quest.29C8C0B06E74AB10.quest_desc": [
+  "Encuentra el arma única Shadowsting."
+ ],
+ "reward.6FFE47AAB127F919.title": "$4.000 · 2× Hiperpoción",
+ "quest.2B86A8D99B063864.title": "¡Despierta!",
+ "quest.2B86A8D99B063864.quest_desc": [
+  "Encuentra el arma única Slumbering Lichblade."
+ ],
+ "reward.6BB38995B0A8A475.title": "$4.000 · 2× Hiperpoción",
+ "quest.1D7288107F5BEF7B.title": "¡Al fin despierta!",
+ "quest.1D7288107F5BEF7B.quest_desc": [
+  "Consigue el arma única Awakened Lichblade."
+ ],
+ "reward.561308241D9BED94.title": "$5.400 · 2× Hiperpoción",
+ "quest.731C46F8F1227E2A.title": "Guardián de almas",
+ "quest.731C46F8F1227E2A.quest_desc": [
+  "Encuentra el arma única Soulkeeper."
+ ],
+ "reward.2F7770503D4F860F.title": "$4.000 · 2× Hiperpoción",
+ "quest.45555657694DC230.title": "Incinerador de almas",
+ "quest.45555657694DC230.quest_desc": [
+  "Encuentra el arma única Soul Pyre."
+ ],
+ "reward.229517BEC2833C55.title": "$4.000 · 2× Hiperpoción",
+ "quest.4DFA6F43A19007B0.title": "Desgarrador de almas",
+ "quest.4DFA6F43A19007B0.quest_desc": [
+  "Encuentra el arma única Soulrender."
+ ],
+ "reward.1AD522695BBC2E54.title": "$4.000 · 2× Hiperpoción",
+ "quest.5CEDD75861FAFEF2.title": "Aquello que acecha detrás",
+ "quest.5CEDD75861FAFEF2.quest_desc": [
+  "Encuentra el arma única Soulstalker."
+ ],
+ "reward.2A1E865F618276DE.title": "$53.600 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.30EC2C50A5B1DBF1.title": "Ladrón de almas",
+ "quest.30EC2C50A5B1DBF1.quest_desc": [
+  "Encuentra el arma única Soulstealer."
+ ],
+ "reward.5336605E128C7CEF.title": "$4.000 · 2× Hiperpoción",
+ "quest.5A7AB7B5E2F06F19.title": "Furia cósmica",
+ "quest.5A7AB7B5E2F06F19.quest_desc": [
+  "Encuentra el arma única Star's Edge."
+ ],
+ "reward.5F55655FFB7E27A7.title": "$4.000 · 2× Hiperpoción",
+ "quest.1818CF20D3BFD220.title": "Portador de tormentas",
+ "quest.1818CF20D3BFD220.quest_desc": [
+  "Encuentra el arma única Stormbringer."
+ ],
+ "reward.791F8C7405AAE235.title": "$4.000 · 2× Hiperpoción",
+ "quest.10C62CC5073277E6.title": "El rayo cae dos veces",
+ "quest.10C62CC5073277E6.quest_desc": [
+  "Encuentra el arma única Storm's Edge."
+ ],
+ "reward.26904B39F1C6CC4D.title": "$4.000 · 2× Hiperpoción",
+ "quest.79B9DA7B2A9886B8.title": "Con los pies en la tierra",
+ "quest.79B9DA7B2A9886B8.quest_desc": [
+  "Encuentra el arma única Stormscale."
+ ],
+ "reward.2B5729E6D6A5C820.title": "$4.000 · 2× Hiperpoción",
+ "quest.146F76583CF903B0.title": "Un rayo embotellado",
+ "quest.146F76583CF903B0.quest_desc": [
+  "Encuentra el arma única Ionbound Stormscale."
+ ],
+ "reward.21F605B0F603F293.title": "$53.600 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.1790BDBF1F4C8AE8.title": "Maravilla de la ingeniería",
+ "quest.1790BDBF1F4C8AE8.quest_desc": [
+  "Consigue el arma única Sword on a Stick."
+ ],
+ "reward.4A68078510DB3ADA.title": "$4.000 · 2× Hiperpoción",
+ "quest.7C9B13E787717A75.title": "Alerta meteorológica",
+ "quest.7C9B13E787717A75.quest_desc": [
+  "Encuentra el arma única Tempest."
+ ],
+ "reward.3EECFCA1EAA44EC6.title": "$4.000 · 2× Hiperpoción",
+ "quest.36A6BF7014367985.title": "Siempre vigilando",
+ "quest.36A6BF7014367985.quest_desc": [
+  "Encuentra el arma única The Watcher."
+ ],
+ "reward.50B6C07EBA476A37.title": "$4.000 · 2× Hiperpoción",
+ "quest.7EC0814760EBDADF.title": "Lo consume todo",
+ "quest.7EC0814760EBDADF.quest_desc": [
+  "Encuentra el arma única The Devourer."
+ ],
+ "reward.197E1C8FE040FA41.title": "$53.600 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.456D4B68A6885769.title": "Hora de tronar",
+ "quest.456D4B68A6885769.quest_desc": [
+  "Encuentra el arma única Thunderbrand."
+ ],
+ "reward.465A4BE2F6B48873.title": "$4.000 · 2× Hiperpoción",
+ "quest.25A5A744E8925AF3.title": "Retorciendo las cosas",
+ "quest.25A5A744E8925AF3.quest_desc": [
+  "Encuentra el arma única Twisted Blade."
+ ],
+ "reward.2A1BF74C8D942BDC.title": "$4.000 · 2× Hiperpoción",
+ "quest.1A0EE46C77FB744C.title": "Ojos bien abiertos",
+ "quest.1A0EE46C77FB744C.quest_desc": [
+  "Encuentra el arma única Watching Warglaive."
+ ],
+ "reward.3F8063A092F7E43A.title": "$4.000 · 2× Hiperpoción",
+ "quest.32D440088D19434A.title": "Dar cera",
+ "quest.32D440088D19434A.quest_desc": [
+  "Encuentra el arma única Waxweaver."
+ ],
+ "reward.68F4B2AE9A6292C1.title": "$4.000 · 2× Hiperpoción",
+ "quest.41673D8AEB9C73AF.title": "¿Lo oyes?",
+ "quest.41673D8AEB9C73AF.quest_desc": [
+  "Encuentra el arma única Whisperwind."
+ ],
+ "reward.10649950D17C12C9.title": "$4.000 · 2× Hiperpoción",
+ "quest.3601063E5745480F.title": "El viento devuelve el grito",
+ "quest.3601063E5745480F.quest_desc": [
+  "Encuentra el arma única Dreadwhisper."
+ ],
+ "reward.26EF5E3A8120CC8E.title": "$53.600 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.4634AC61E0829881.title": "Pulir cera",
+ "quest.4634AC61E0829881.quest_desc": [
+  "Encuentra el arma única Wickpiercer."
+ ],
+ "reward.5931F8C0E8DFF477.title": "$4.000 · 2× Hiperpoción",
+ "quest.7496A9094FE2E635.title": "La mecha se apaga",
+ "quest.7496A9094FE2E635.quest_desc": [
+  "Encuentra el arma única Gloampiercer."
+ ],
+ "reward.39AF9ACC21DFC2D3.title": "$53.600 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.285F7C5F3F50004B.title": "Furia espectral",
+ "quest.285F7C5F3F50004B.quest_desc": [
+  "Encuentra el arma única Wraithfang."
+ ],
+ "reward.3019D1157069CC7A.title": "$4.000 · 2× Hiperpoción",
+ "quest.143168D84B2941C7.title": "Hambre más allá de la muerte",
+ "quest.143168D84B2941C7.quest_desc": [
+  "Encuentra el arma única Wraithmaw."
+ ],
+ "reward.40BFB0FF4D66D608.title": "$53.600 · 1× Cápsula habilidad · 5× Caramelo raro",
  "quest.1DBA49E67135AAD1.title": "¡Ácaros, señor Steve! ¡Millones de ellos!",
  "quest.1DBA49E67135AAD1.quest_desc": [
   "Explora las Tierras de Piedra Viscosa"
@@ -7236,5 +7791,474 @@
   "Dinero apostado en L.G.G.: 5.000.000.",
   "Un logro de la Tarjeta de Entrenador: también sale en ella."
  ],
- "reward.55D287432AFE38B8.title": "Por la gloria"
+ "reward.55D287432AFE38B8.title": "Por la gloria",
+ "chapter.72992D91381C77D9.title": "Magia",
+ "chapter.72992D91381C77D9.chapter_subtitle": [
+  "El maná de Botania y los hechizos que alimenta: Iron's Spells y el báculo de Frieren."
+ ],
+ "quest.2A985B6FD18BBA1D.title": "Botania",
+ "quest.2A985B6FD18BBA1D.quest_desc": [
+  "Magia, tecnología. Naturalmente"
+ ],
+ "reward.5E9F5A1BC2E5BB29.title": "$700 · 3× Poción",
+ "quest.251EE553EC270B48.title": "Alma amante del ruido",
+ "quest.251EE553EC270B48.quest_desc": [
+  "Crea un cacófono para irritar levemente a tus enemigos"
+ ],
+ "reward.565557CF6A345FD7.title": "$1.300 · 3× Poción",
+ "quest.782F24DB12D4CE10.title": "El cielo del inicio",
+ "quest.782F24DB12D4CE10.quest_desc": [
+  "Recoge una flor místicas en el mundo"
+ ],
+ "reward.75C853AFA23CBFAB.title": "$1.300 · 3× Poción",
+ "quest.2E47D82D21B19586.title": "Llegada al alba",
+ "quest.2E47D82D21B19586.quest_desc": [
+  "Haz una flordía en una botica de pétalos"
+ ],
+ "reward.689A9BF685E57444.title": "$2.000 · 2× Superpoción",
+ "quest.466B0D73037A5F5A.title": "Ola vívida",
+ "quest.466B0D73037A5F5A.quest_desc": [
+  "Actualiza una pila de maná diluida a una normal"
+ ],
+ "reward.3C1914ED7EECB36E.title": "$2.000 · 2× Superpoción",
+ "quest.1A2E39E5F5FC3563.title": "Artes íntimas",
+ "quest.1A2E39E5F5FC3563.quest_desc": [
+  "Crea cualquier ornamento y llévalo puesto"
+ ],
+ "reward.1DCD2A8B2D032787.title": "$2.700 · 2× Superpoción",
+ "quest.1E94C520CAA4A8D5.title": "Segmentos azules",
+ "quest.1E94C520CAA4A8D5.quest_desc": [
+  "Crea un halo de ensamblaje para facilitar la fabricación"
+ ],
+ "reward.6CB0AD11D5DB12B7.title": "$2.700 · 2× Superpoción",
+ "quest.2BA22DCD4D632986.title": "Cosas sueltas",
+ "quest.2BA22DCD4D632986.quest_desc": [
+  "Crea un encantador de maná para tener mejor control sobre los encantamientos"
+ ],
+ "reward.2A271FB788D38D05.title": "$2.700 · 2× Superpoción",
+ "quest.74016FB079DFDF82.title": "Fusión",
+ "quest.74016FB079DFDF82.quest_desc": [
+  "Crea una endollama para potenciar la producción de maná."
+ ],
+ "reward.13AD276C43513460.title": "$2.700 · 2× Superpoción",
+ "quest.395F1622539B562E.title": "Cómo dominar el mundo",
+ "quest.395F1622539B562E.quest_desc": [
+  "Crea una vagoneta con pila de maná para transportar maná a larga distancia"
+ ],
+ "reward.3CC344F506066CF9.title": "$2.700 · 2× Superpoción",
+ "quest.113DC55C3F3772A8.title": "Herejía podrida y chocolate",
+ "quest.113DC55C3F3772A8.quest_desc": [
+  "Infunde y come una galleta de maná"
+ ],
+ "reward.387E252146EFE758.title": "$2.700 · 2× Superpoción",
+ "quest.1323783CBB4FB7B2.title": "Bosque de la imaginación",
+ "quest.1323783CBB4FB7B2.quest_desc": [
+  "Crea una túnica de tejido de maná para potenciar tus varas"
+ ],
+ "reward.655D7ECEE816A667.title": "$2.700 · 2× Superpoción",
+ "quest.6FEE033B2801F8C3.title": "Muñeca de lilas",
+ "quest.6FEE033B2801F8C3.quest_desc": [
+  "Usa altar rúnico para crear una runa"
+ ],
+ "reward.79A2499E65599F72.title": "$2.700 · 2× Superpoción",
+ "quest.25373F5F486DBF0F.title": "Melancolía infantil",
+ "quest.25373F5F486DBF0F.quest_desc": [
+  "Fabrica un fermentador botánico y úsalo para crear un fermento de cualquier tipo"
+ ],
+ "reward.5CB424D599526531.title": "$3.300 · 2× Hiperpoción",
+ "quest.4CA88463E5254F74.title": "Rockbell",
+ "quest.4CA88463E5254F74.quest_desc": [
+  "Crea una vara de las tierras"
+ ],
+ "reward.29D42C6458924D43.title": "$3.300 · 2× Hiperpoción",
+ "quest.2387B9BB4542FECF.title": "M'aider Stranded Girl",
+ "quest.2387B9BB4542FECF.quest_desc": [
+  "Crea y dispara una pistola de maná"
+ ],
+ "reward.16EA648858AA71A9.title": "$3.300 · 2× Hiperpoción",
+ "quest.1D5629C2F46C7C03.title": "Romeo y Cenicienta",
+ "quest.1D5629C2F46C7C03.quest_desc": [
+  "Crea un polidisíaco; deja que el amor flote en el aire"
+ ],
+ "reward.21F65CA17B1E1A72.title": "$3.300 · 2× Hiperpoción",
+ "quest.4169F32B79678B45.title": "Danzador en la oscuridad",
+ "quest.4169F32B79678B45.quest_desc": [
+  "Conjura un lingote de terracero usando una placa de aglomeración terrestre"
+ ],
+ "reward.6F91863B33CE6F3F.title": "$3.300 · 2× Hiperpoción",
+ "quest.1118DE1019EB7EF6.title": "Llamando al mundo",
+ "quest.1118DE1019EB7EF6.quest_desc": [
+  "Abre un portal al Alfheim"
+ ],
+ "reward.58E4282999394278.title": "$4.000 · 2× Hiperpoción",
+ "quest.3CAE175B1A15AFD2.title": "Chica del mar profundo",
+ "quest.3CAE175B1A15AFD2.quest_desc": [
+  "Crea una burbumpana para poder construir una base submarina"
+ ],
+ "reward.297F8F1854D5E23D.title": "$4.700 · 2× Hiperpoción",
+ "quest.1E98A5035EC14A25.title": "Aire de imitación",
+ "quest.1E98A5035EC14A25.quest_desc": [
+  "Recoge una botella del Fin"
+ ],
+ "reward.160F642F29F8103B.title": "$4.700 · 2× Hiperpoción",
+ "quest.24240E0060F62BE8.title": "Deja caer PetaZetas",
+ "quest.24240E0060F62BE8.quest_desc": [
+  "Crea un bloque que haga uso de la red de corporea"
+ ],
+ "reward.4F22CB87F0DBC307.title": "$5.400 · 2× Hiperpoción",
+ "quest.7402D1180D6258B0.title": "Salón de baile del fin del mundo",
+ "quest.7402D1180D6258B0.quest_desc": [
+  "Crea algunos luminizadores y úsalos para transportarte"
+ ],
+ "reward.4D572896315B2ACE.title": "$5.400 · 2× Hiperpoción",
+ "quest.3C3C19737FE00D08.title": "Muerte y búsqueda",
+ "quest.3C3C19737FE00D08.quest_desc": [
+  "Convoca y mata un guardián de Gaia con un ritual de Gaia"
+ ],
+ "reward.297FCAD1C8A49A5E.title": "$4.700 · 2× Hiperpoción",
+ "quest.459FD0E80EB31411.title": "Agujero de dónut",
+ "quest.459FD0E80EB31411.quest_desc": [
+  "Crea un dientevida y desafía tu mente con él"
+ ],
+ "reward.383CAC63FC807B52.title": "$5.400 · 2× Hiperpoción",
+ "quest.289DD3A6925B99F9.title": "Bajo los fragmentos",
+ "quest.289DD3A6925B99F9.quest_desc": [
+  "Crea una carga de tormenta de maná y enciéndela en un lugar lejano"
+ ],
+ "reward.2CD777DB9659AF26.title": "$5.400 · 2× Hiperpoción",
+ "quest.14C0800B1550E993.title": "¿Puedo quitarme mis pant.....?",
+ "quest.14C0800B1550E993.quest_desc": [
+  "Usa un agregador de vida para transportar un generador de monstruos"
+ ],
+ "reward.488D01CF24BD644A.title": "$5.400 · 2× Hiperpoción",
+ "quest.40866BC367AED26E.title": "Tirador de corazones",
+ "quest.40866BC367AED26E.quest_desc": [
+  "Crea y adorna una tiara de los Flügel con alas de los Flügel"
+ ],
+ "reward.7C149915790F31B9.title": "$5.400 · 2× Hiperpoción",
+ "quest.540B8A5F4F4A1455.title": "Cataclismo Heisei",
+ "quest.540B8A5F4F4A1455.quest_desc": [
+  "Crea un sueño de Heisei para crear el caos en las criaturas"
+ ],
+ "reward.67A7D8717D88D074.title": "$4.700 · 2× Hiperpoción",
+ "quest.6523DA7476C5543E.title": "After-Excursión escolar",
+ "quest.6523DA7476C5543E.quest_desc": [
+  "Crea un kekimuro para producir grandes cantidades de maná"
+ ],
+ "reward.66B626782199516E.title": "$4.700 · 2× Hiperpoción",
+ "quest.499903D41E8FBCEB.title": "Paranoia remota",
+ "quest.499903D41E8FBCEB.quest_desc": [
+  "Equipate con con un arma de terracero"
+ ],
+ "reward.19A991D270AA38BA.title": "$4.000 · 2× Hiperpoción",
+ "quest.2D6F1FAF16DF9296.title": "Conduce la vida",
+ "quest.2D6F1FAF16DF9296.quest_desc": [
+  "Haz una chispa para transferir maná"
+ ],
+ "reward.5FAA3317F11FC5C8.title": "$2.700 · 2× Superpoción",
+ "quest.26125AD5EA578719.title": "Seamos amigos",
+ "quest.26125AD5EA578719.quest_desc": [
+  "Haz una patatita y acaríciala"
+ ],
+ "reward.70BB7513B07B4A1A.title": "$2.700 · 2× Superpoción",
+ "quest.2E36938B2F8CC3C2.title": "Un ideólogo lógico realista",
+ "quest.2E36938B2F8CC3C2.quest_desc": [
+  "Abre un Lexica Botania y mira el índice"
+ ],
+ "reward.37C4F150E3014F8B.title": "$1.300 · 3× Poción",
+ "quest.4D9E19FD63B5BC19.title": "Desafíos de Botania",
+ "quest.4D9E19FD63B5BC19.quest_desc": [
+  "Desafíos para el botánico avanzado"
+ ],
+ "reward.16598D7231612568.title": "$5.000 · 2× Hiperpoción",
+ "quest.28D90D7DFC026FB8.title": "Por eso horneé pan",
+ "quest.28D90D7DFC026FB8.quest_desc": [
+  "Envía pan a los elfos"
+ ],
+ "reward.2B8122AA39B0316A.title": "$60.300 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.4BB2704D350E8853.title": "Rey",
+ "quest.4BB2704D350E8853.quest_desc": [
+  "Mata a uno de cada monstruo generado por una botinia"
+ ],
+ "reward.1F1179F14E01407A.title": "$60.300 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.55221B1886362025.title": "A merced de un sueño",
+ "quest.55221B1886362025.quest_desc": [
+  "Convoca y mata a un guardián de Gaia potenciado con un ritual de Gaia II"
+ ],
+ "reward.5698788D05ACBC85.title": "$60.300 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.236F1FBE54918EA8.title": "Angel de la muerte",
+ "quest.236F1FBE54918EA8.quest_desc": [
+  "Se recompensado con el ojo de los Flügel"
+ ],
+ "reward.4F803AA7133536CD.title": "$68.700 · 1× Parche habilidad · 5× Caramelo experiencia XL",
+ "quest.372DA1DCE4B8972A.title": "Inocencia",
+ "quest.372DA1DCE4B8972A.quest_desc": [
+  "Se recompensado con la fruta de Grisaia"
+ ],
+ "reward.2D58822A79C6A5FB.title": "$68.700 · 1× Parche habilidad · 5× Caramelo experiencia XL",
+ "quest.5525495E79B52AD0.title": "Falsa, falsa psicotropía",
+ "quest.5525495E79B52AD0.quest_desc": [
+  "Se reconpensado con la llave de la ley real por una hazañas heróica"
+ ],
+ "reward.7AD994CE869DB6A7.title": "$68.700 · 1× Parche habilidad · 5× Caramelo experiencia XL",
+ "quest.3BF143B92B406702.title": "Aritmética",
+ "quest.3BF143B92B406702.quest_desc": [
+  "Se recompensado con el anillo de Loki"
+ ],
+ "reward.1E31D33DA7AC7110.title": "$68.700 · 1× Parche habilidad · 5× Caramelo experiencia XL",
+ "quest.7A2BF372E07511B8.title": "Mano a mano",
+ "quest.7A2BF372E07511B8.quest_desc": [
+  "Coloca más de 255 bloques adicionales a la vez con el anillo de Loki"
+ ],
+ "reward.1A0DE45B236719EB.title": "$78.800 · 1× Parche habilidad · 5× Caramelo experiencia XL",
+ "quest.2EEF610D34A2177C.title": "Memoria perdida en el tiempo",
+ "quest.2EEF610D34A2177C.quest_desc": [
+  "Se recompensado con el anillo de Odín"
+ ],
+ "reward.43DF5C27E1BCA1E3.title": "$68.700 · 1× Parche habilidad · 5× Caramelo experiencia XL",
+ "quest.24E2D37DCB818796.title": "Decorador",
+ "quest.24E2D37DCB818796.quest_desc": [
+  "Usa el Rosanator"
+ ],
+ "reward.24E24B540B2FEF6B.title": "$68.700 · 1× Parche habilidad · 5× Caramelo experiencia XL",
+ "quest.58C02B86D05DC887.title": "Monocapa",
+ "quest.58C02B86D05DC887.quest_desc": [
+  "Se recompensado con el anillo de Thor"
+ ],
+ "reward.1033EC8C27634D7E.title": "$68.700 · 1× Parche habilidad · 5× Caramelo experiencia XL",
+ "quest.22714D86F95D947E.title": "Mitología del Fin",
+ "quest.22714D86F95D947E.quest_desc": [
+  "Mata un guardián de Gaia sin llevar armadura en algún momento de la lucha."
+ ],
+ "reward.12BB913A8089D2F9.title": "$60.300 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.5F782B216C43BF6B.title": "Descompasado",
+ "quest.5F782B216C43BF6B.quest_desc": [
+  "Eleva el terreno al cielo con una lasca de Laputa de poder XX"
+ ],
+ "reward.305FBCFE8B60648D.title": "$60.300 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.6365A73A9AEA9919.title": "Déjà vu",
+ "quest.6365A73A9AEA9919.quest_desc": [
+  "Descubre el motivo de flor del día o el motivo de belladona"
+ ],
+ "reward.63F68E6A51B5FED2.title": "$60.300 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.2BB4CD2DE9DB3D10.title": "Troceador de talento",
+ "quest.2BB4CD2DE9DB3D10.quest_desc": [
+  "Cava a través del mundo con un destructor de Terra de rango SS"
+ ],
+ "reward.2F03FC31A5684714.title": "$60.300 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.13B9CD7B62142510.title": "Chica invasora",
+ "quest.13B9CD7B62142510.quest_desc": [
+  "Requiere de forma exitosa 65.536 de un tipo de objeto de índice de corporea"
+ ],
+ "reward.36C501EFE9302451.title": "$60.300 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.55334B2DA13B4C16.title": "Bendición",
+ "quest.55334B2DA13B4C16.quest_desc": [
+  "Celebra el cumpleaños de la patatita el 19 de julio"
+ ],
+ "reward.339932FED4539957.title": "$60.300 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.13DBFD2CC13D8040.title": "Iron's Spells 'n  Spellbooks",
+ "quest.13DBFD2CC13D8040.quest_desc": [
+  "Hay más de lo que parece en este mundo..."
+ ],
+ "reward.62EF5056BC33EEDD.title": "$1.000 · 3× Poción",
+ "quest.66F0D22DF4F5BD2A.title": "Gajes del Oficio",
+ "quest.66F0D22DF4F5BD2A.quest_desc": [
+  "Adquiere algún tipo de Tinta"
+ ],
+ "reward.4DEB3CB657B55263.title": "$1.800 · 2× Superpoción",
+ "quest.4B6B0D2D990DC89D.title": "Premium!",
+ "quest.4B6B0D2D990DC89D.quest_desc": [
+  "Adquiere tinta de tipo Legendaria"
+ ],
+ "reward.51CFB9E837764E6B.title": "$26.700 · 2× Revivir máximo · 3× Caramelo raro",
+ "quest.4E490DEEE110B299.title": "Escribano pintoresco",
+ "quest.4E490DEEE110B299.quest_desc": [
+  "Crea una mesa de inscripción\n\n§7El comienzo de un viaje mágico."
+ ],
+ "reward.70396E8B6D1FD787.title": "$1.800 · 2× Superpoción",
+ "quest.66E76E19189957F5.title": "Bibliotecario New Age",
+ "quest.66E76E19189957F5.quest_desc": [
+  "Crea una forja de pergaminos\n\n§7¿El papel se puede forjar?"
+ ],
+ "reward.376E9008B5BF6675.title": "$8.900 · 3× Hiperpoción · 5× Ultra Ball",
+ "quest.339906C17286FFF2.title": "Sip, sabe a púrpura!",
+ "quest.339906C17286FFF2.quest_desc": [
+  "Crea un yunque arcano\n\n§7¿Mago? ¿Pergamino?"
+ ],
+ "reward.375273FFCEC878FA.title": "$36.800 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.26961FF80353F47C.title": "¡Y así comienza una búsqueda!",
+ "quest.26961FF80353F47C.quest_desc": [
+  "Crea una brújula descarriada y descubre adónde te lleva..."
+ ],
+ "reward.4680B19C880B192A.title": "$6.100 · 3× Hiperpoción · 5× Ultra Ball",
+ "quest.67386F4D45E815FF.title": "Exploración de mazmorras",
+ "quest.67386F4D45E815FF.quest_desc": [
+  "Entra a las Catacumbas"
+ ],
+ "reward.45A379286E3EB31F.title": "$2.700 · 2× Superpoción",
+ "quest.3261D1728F86D056.title": "Un Hechizero lo hizo!",
+ "quest.3261D1728F86D056.quest_desc": [
+  "Comienza tu viaje con un libro de hechizos."
+ ],
+ "reward.69590E4690183BB5.title": "$1.800 · 2× Superpoción",
+ "quest.5B04EEA1C2166B02.title": "Maquinaria desaparecida",
+ "quest.5B04EEA1C2166B02.quest_desc": [
+  "Consigue un manual de instrucciones de Blaze."
+ ],
+ "reward.4B738B5E20C19F65.title": "$2.700 · 2× Superpoción",
+ "quest.3D0EC50DDF558D08.title": "Cetro de Sangre",
+ "quest.3D0EC50DDF558D08.quest_desc": [
+  "Consigue el Cetro del Rey Muerto."
+ ],
+ "reward.683F0C4A97307681.title": "$26.700 · 2× Revivir máximo · 3× Caramelo raro",
+ "quest.6577D30E3CD677F2.title": "Grimorio de Invocación",
+ "quest.6577D30E3CD677F2.quest_desc": [
+  "Obtén el libro de hechizos único de los aldeanos."
+ ],
+ "reward.3DE9F563507F130B.title": "$26.700 · 2× Revivir máximo · 3× Caramelo raro",
+ "quest.26ECF2A873E4E11B.title": "Estudios Renovados",
+ "quest.26ECF2A873E4E11B.quest_desc": [
+  "Elabora un libro de hechizo de hierro"
+ ],
+ "reward.23D51C26DE1ACF04.title": "$2.700 · 2× Superpoción",
+ "quest.4F974287B7434D30.title": "Acostumbrate!",
+ "quest.4F974287B7434D30.quest_desc": [
+  "Elabora un libro de hechizos del aprendiz."
+ ],
+ "reward.738F45D098652A68.title": "$3.700 · 2× Hiperpoción",
+ "quest.15BCD40742A6702F.title": "Príncipe encantador",
+ "quest.15BCD40742A6702F.quest_desc": [
+  "Crea un libro de hechizos encantado."
+ ],
+ "reward.3A7B8DFF44E7DB41.title": "$15.100 · 2× Caramelo raro · 2× Caramelo experiencia L",
+ "quest.5A270CD31744657B.title": "Un trocito de ti",
+ "quest.5A270CD31744657B.quest_desc": [
+  "Fabrica el Libro de hechizos vampírico"
+ ],
+ "reward.494496675B889403.title": "$53.600 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.272B365DA25BA719.title": "Poder Filtrado!",
+ "quest.272B365DA25BA719.quest_desc": [
+  "Elabora el libro de hechizos de piel de dragón"
+ ],
+ "reward.3027E3864CA07B92.title": "$53.600 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.6B834C0BD61AD240.title": "Frío al tacto",
+ "quest.6B834C0BD61AD240.quest_desc": [
+  "Fabrica el libro marcado por la escarcha"
+ ],
+ "reward.7407EB01386FAE58.title": "$53.600 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.7DEDE1ABE2122757.title": "Conocimiento ancestral",
+ "quest.7DEDE1ABE2122757.quest_desc": [
+  "Restaura el Códice Ancestral."
+ ],
+ "reward.44258AD3FAA75C3A.title": "$53.600 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.773D118C8A97D52D.title": "¿Cuánto tiempo lleva esto aquí?",
+ "quest.773D118C8A97D52D.quest_desc": [
+  "Consigue un libro de hechizos putrefacto."
+ ],
+ "reward.77612DB74B149EA7.title": "$2.700 · 2× Superpoción",
+ "quest.2EE5B73C916EF27C.title": "¿Druida? ¿Veterinario?",
+ "quest.2EE5B73C916EF27C.quest_desc": [
+  "Consigue un Libro del Druida"
+ ],
+ "reward.65B91284AC10EF26.title": "$3.700 · 2× Hiperpoción",
+ "quest.72FC828992E03969.title": "Iluminación",
+ "quest.72FC828992E03969.quest_desc": [
+  "Consigue un Libro Sagrado del Aldeano."
+ ],
+ "reward.78B2AA14E9A8EE5F.title": "$2.700 · 2× Superpoción",
+ "quest.673A5835205D8084.title": "Ya no vas corto de báculo",
+ "quest.673A5835205D8084.quest_desc": [
+  "Consigue un báculo para lanzar hechizos. ¡Úsalo para conjurar!"
+ ],
+ "reward.783F58B5F1C27531.title": "$1.800 · 2× Superpoción",
+ "quest.3E154A86F2A3A926.title": "Menudo bastón de paseo",
+ "quest.3E154A86F2A3A926.quest_desc": [
+  "Consigue un bastón de artífice."
+ ],
+ "reward.1A7ECDADE4CA5C3A.title": "$2.700 · 2× Superpoción",
+ "quest.276ACC32BEDBB1F8.title": "Báculo de sangre",
+ "quest.276ACC32BEDBB1F8.quest_desc": [
+  "Consigue el cetro del Rey Muerto."
+ ],
+ "reward.6B9A3BDA5F7A990E.title": "$26.700 · 2× Revivir máximo · 3× Caramelo raro",
+ "quest.1FFD59CEDB74B8BB.title": "Magia lúgubre",
+ "quest.1FFD59CEDB74B8BB.quest_desc": [
+  "Fabrica un báculo de hielo."
+ ],
+ "reward.115E1432BAE9FF4F.title": "$2.700 · 2× Superpoción",
+ "quest.13A88B52BC18C14D.title": "Un descubrimiento electrizante",
+ "quest.13A88B52BC18C14D.quest_desc": [
+  "Transforma un pararrayos en una vara de rayos... y, con suerte, sobrevive al proceso."
+ ],
+ "reward.6544D9542EE3CA45.title": "$2.700 · 2× Superpoción",
+ "quest.291A8DFC4DC2DA68.title": "Llamadas ancestrales",
+ "quest.291A8DFC4DC2DA68.quest_desc": [
+  "Forja un báculo ígneo a partir de Pyrium"
+ ],
+ "reward.29D3C0BF75C14AD2.title": "$26.700 · 2× Revivir máximo · 3× Caramelo raro",
+ "quest.72F5B90804502BDE.title": "Locura de necios",
+ "quest.72F5B90804502BDE.quest_desc": [
+  "Enfada a un mago saqueando un cofre cercano"
+ ],
+ "reward.3C4A47B7E6CB0FEB.title": "$1.800 · 2× Superpoción",
+ "quest.7F8F2B7F0E9BEA94.title": "Batería de hechizos",
+ "quest.7F8F2B7F0E9BEA94.quest_desc": [
+  "Consigue una Tableta de maná: los hechizos de Iron's usan el maná de Botania que llevas encima, y la tableta guarda 500.000."
+ ],
+ "reward.31ECDF4ACFCB2307.title": "$1.300 · 3× Poción",
+ "quest.67498F8577746807.title": "Un pozo más hondo",
+ "quest.67498F8577746807.quest_desc": [
+  "Lleva un Gran anillo de maná: 2.000.000 de maná más para tus hechizos."
+ ],
+ "reward.4BBDE451E2415A2C.title": "$14.500 · 2× Caramelo raro · 2× Caramelo experiencia L",
+ "quest.6C81C3259BDDCCA7.title": "El báculo de Frieren",
+ "quest.6C81C3259BDDCCA7.quest_desc": [
+  "Consigue el báculo de Frieren. Aprende de cada hechizo que lanzas con él."
+ ],
+ "reward.183FE9DBA1F4EA46.title": "$2.000 · 2× Superpoción",
+ "quest.55B62F16D71F9D58.title": "Primer hechizo",
+ "quest.55B62F16D71F9D58.quest_desc": [
+  "Lanza un hechizo: con báculo, libro o pergamino."
+ ],
+ "reward.6ACA53D2070D1813.title": "$1.000 · 3× Poción",
+ "quest.1821922FFEA83F50.title": "Lanzador experto",
+ "quest.1821922FFEA83F50.quest_desc": [
+  "Lanza 100 hechizos."
+ ],
+ "reward.6EF544DCBFC34A3F.title": "$8.900 · 3× Hiperpoción · 5× Ultra Ball",
+ "quest.7366AC091CE7578E.title": "Archimago",
+ "quest.7366AC091CE7578E.quest_desc": [
+  "Lanza 1.000 hechizos."
+ ],
+ "reward.12D35C21CA7160BF.title": "$56.900 · 1× Cápsula habilidad · 5× Caramelo raro",
+ "quest.23FD6369E90C6CE3.title": "El maná fluye",
+ "quest.23FD6369E90C6CE3.quest_desc": [
+  "Gasta 100.000 de maná de Botania en hechizos."
+ ],
+ "reward.1EDC4771E14740E7.title": "$1.700 · 2× Superpoción",
+ "quest.5C5E2E196439F04F.title": "Un millón de chispas",
+ "quest.5C5E2E196439F04F.quest_desc": [
+  "Gasta 1.000.000 de maná de Botania en hechizos."
+ ],
+ "reward.147238FF8056BB9D.title": "$10.000 · 3× Hiperpoción · 5× Ultra Ball",
+ "quest.47CD4BA7309697F9.title": "Marea de maná",
+ "quest.47CD4BA7309697F9.quest_desc": [
+  "Gasta 10.000.000 de maná de Botania en hechizos."
+ ],
+ "reward.4875A3D7E8C4C2A0.title": "$16.700 · 2× Caramelo raro · 2× Caramelo experiencia L",
+ "quest.39278446C551AD1A.title": "Manantial sin fin",
+ "quest.39278446C551AD1A.quest_desc": [
+  "Gasta 100.000.000 de maná de Botania en hechizos."
+ ],
+ "reward.1363BF6CDFCA3E86.title": "$78.800 · 1× Parche habilidad · 5× Caramelo experiencia XL",
+ "quest.44C33EE1918C3C20.title": "Sobrecarga total",
+ "quest.44C33EE1918C3C20.quest_desc": [
+  "Sobrecarga un hechizo al máximo: Sobrecarga de maná vuelca 250.000 de maná en tu siguiente hechizo para un poder x5."
+ ],
+ "reward.5D898AA141FF52D1.title": "$12.300 · 2× Caramelo raro · 2× Caramelo experiencia L",
+ "quest.6DE699C9D3A872AB.title": "Torrente sin pausa",
+ "quest.6DE699C9D3A872AB.quest_desc": [
+  "Mantén Vollzanbel o Judradjim durante 30 segundos. Pasados los 5 primeros, bebe cada vez más maná."
+ ],
+ "reward.221840E80C519BB1.title": "$53.600 · 1× Cápsula habilidad · 5× Caramelo raro"
 }
