@@ -1,12 +1,12 @@
 name = "Cobblemon Modpack"
 author = "Gaby"
-version = "0.38.11"
+version = "0.38.12"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "32df2bc6286ff784debea5824db336820c09e4f75b6b01b42ae3154d2b9a26fa"
+hash = "098a7118a914a3e22417e38ad7c5dba03eb5a5a281faeef93eb68de4749c5212"
 
 [versions]
 minecraft = "1.21.1"

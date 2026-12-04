@@ -70,7 +70,7 @@ hash = "d95b4b1bc275a03703b3ff02c6a0dca1b44a76e8228b5429b363c7e19a47f854"
 
 [[files]]
 file = "config/fancymenu/assets/gaby_cover.png"
-hash = "0e8e2cde7a5b85ff9fb98d0788ed804afa6ffccd9d0ead518533880496fff16c"
+hash = "c21200f0e5b3d98221ce5caa2a523fefcfe6abbfcc8df6b394ca7d27a29edd74"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
@@ -13706,12 +13706,12 @@ metafile = true
 
 [[files]]
 file = "mods/gaby-battleui-0-8-0.pw.toml"
-hash = "71fa5f630882a4b1dd537bc8dfea3cb61b9c6b51af19317cc08dcf3c5da6da99"
+hash = "8c0463fb004d460f677df5c56e46b2bb44cad06cbc0e7bcaf9c1c352e3296d7b"
 metafile = true
 
 [[files]]
 file = "mods/gaby-core-0-8-0.pw.toml"
-hash = "586d1e8a5a35cbba25f6ab34a0da3fe3865e765070896fd4e3462b7e76a4b3c1"
+hash = "5f0e2cb94e4ab8912c509921f691a9889c9e072148f8e53dcec9db629e80b786"
 metafile = true
 
 [[files]]
@@ -13731,7 +13731,7 @@ metafile = true
 
 [[files]]
 file = "mods/grandteleport-neoforge-1-21-1-neoforge-1-0-1.pw.toml"
-hash = "8844304f0fb46cfe0fc57ccd422044083fad52ebb1d082f66d2e29708a4080e1"
+hash = "e8708bbd8d17acf14c09873b219dd8b3969e9aa8b18f443d140e77c9879c27c2"
 metafile = true
 
 [[files]]
