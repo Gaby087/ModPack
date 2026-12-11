@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:soul_sand"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:glowstone_dust",
+      "chance": 0.125
+    },
+    {
+      "id": "minecraft:wither_skeleton_skull",
+      "chance": 0.001
+    }
+  ],
+  "processingTime": 125
+}
