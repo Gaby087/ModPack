@@ -3,6 +3,6 @@ filename = "gaby_battleui-0.8.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Gaby087/ModPack/releases/download/v0.38.11-20261211-1810/gaby_battleui-0.8.0.jar"
+url = "https://github.com/Gaby087/ModPack/releases/download/v0.38.13-20261212-2023/gaby_battleui-0.8.0.jar"
 hash-format = "sha1"
 hash = "43064752f9b531ef6a8b372885277536f7618d92"

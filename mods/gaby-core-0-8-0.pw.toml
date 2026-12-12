@@ -3,6 +3,6 @@ filename = "gaby_core-0.8.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Gaby087/ModPack/releases/download/v0.38.11-20261211-1810/gaby_core-0.8.0.jar"
+url = "https://github.com/Gaby087/ModPack/releases/download/v0.38.13-20261212-2023/gaby_core-0.8.0.jar"
 hash-format = "sha1"
-hash = "610f6146a0f7e736fa9f6685aece3c08c626ce97"
+hash = "655eb79e0d8e3492f04531c75762ec85ed676f67"
